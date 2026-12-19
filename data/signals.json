@@ -3541,7 +3541,7 @@
   "id": "2026-12-19 20:03-BCH-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797714000000,
+  "checked_ms": 1797717600000,
   "symbol": "BCH",
   "pair": "BCHUSDT",
   "basket": "futures",
@@ -3568,7 +3568,7 @@
   ],
   "expires_ms": 1797963266474,
   "valid_until_ms": 1797876000000,
-  "when": "Сейчас выставить sell-лимитки 184–187 (цена 181.6, нужен рост +1,3–3%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00 или если 4h закроется выше 190.8.",
+  "when": "Держать выставленные sell-лимитки 184–187 (цена 183.2, нужен рост +0.4–2%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00 или если 4h закроется выше 190.8.",
   "entry_mode": "limit",
   "trade_type": "swing",
   "quality": 80,
@@ -3589,13 +3589,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 181.0
+  "last_px": 183.1
  },
  {
   "id": "2026-12-19 20:03-MNT-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797714000000,
+  "checked_ms": 1797717600000,
   "symbol": "MNT",
   "pair": "HL:MNT",
   "basket": "swing",
@@ -3622,10 +3622,10 @@
   ],
   "expires_ms": 1798568066474,
   "valid_until_ms": 1797876000000,
-  "when": "Сейчас выставить sell-лимитки 0.206–0.211 (цена 0.1996, нужен рост +3,2–5,7%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00.",
+  "when": "Держать выставленные sell-лимитки 0.206–0.211 (цена 0.203, нужен рост +1.5–4%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 79,
+  "quality": 73,
   "setup": "trend_pullback",
   "confluence": [
    "D1 BOS down 0.2115, ADX 1d 46.7 / 4h 37.2 −DI",
@@ -3648,6 +3648,111 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.19938
+  "last_px": 0.20302
+ },
+ {
+  "id": "2026-12-19 23:10-BTC-short",
+  "report_id": "2026-12-19 23:10",
+  "created_ms": 1797715106301,
+  "checked_ms": 1797715106301,
+  "symbol": "BTC",
+  "pair": "BTCUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   47900.0,
+   48400.0
+  ],
+  "stop": 49350.0,
+  "targets": [
+   45450.0,
+   43750.0,
+   42500.0
+  ],
+  "rr": 2.25,
+  "confidence": 61,
+  "votes": [
+   "Claude",
+   "Gemini",
+   "ChatGPT",
+   "Muse",
+   "GPT-OSS"
+  ],
+  "expires_ms": 1797974306301,
+  "valid_until_ms": 1797876000000,
+  "when": "Сейчас выставить sell-лимитки 47 900–48 400 (цена 47 300, нужен рост +1.3–2.3%). В рынок не шортить. Снять к 21 дек 20:00 или раньше, если 1ч закроется выше 48 750 до входа.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 78,
+  "setup": "trend_pullback",
+  "confluence": [
+   "дневка LH+LL, ADX 1d 47.3 (−DI), цена под EMA50 57 932",
+   "4h Фибо 0.786 нисходящего импульса на 47 690",
+   "equal highs 48 228 (2 касания) и сопротивление 48 756",
+   "отскок на объёме vol_x 0.08 (4h), OI +2.6% при funding 0.01%"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "Gemini"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
+ },
+ {
+  "id": "2026-12-19 23:10-ASTER-short",
+  "report_id": "2026-12-19 23:10",
+  "created_ms": 1797715106301,
+  "checked_ms": 1797715106301,
+  "symbol": "ASTER",
+  "pair": "ASTERUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   0.408,
+   0.412
+  ],
+  "stop": 0.4205,
+  "targets": [
+   0.387,
+   0.3774,
+   0.3655
+  ],
+  "rr": 2.19,
+  "confidence": 60,
+  "votes": [
+   "Muse",
+   "Qwen",
+   "Claude",
+   "Gemini"
+  ],
+  "expires_ms": 1797974306301,
+  "valid_until_ms": 1797847200000,
+  "when": "Сейчас выставить sell-лимитки 0.408–0.412 (цена 0.4051, нужен рост +0.7–1.7%). В рынок не шортить. Снять, если входа нет к 21 дек 12:00.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 70,
+  "setup": "breakout_retest",
+  "confluence": [
+   "пробой 0.4085 не удержался (holding=false, vol 0.61x)",
+   "sweep хаёв 0.4043 на текущей свече",
+   "сопротивление 0.4074 (3 касания), верх диапазона 0.4177",
+   "дневной тренд down, ADX 1d 51.3 (−DI), цена под EMA50 0.4929"
+  ],
+  "votes_against": [
+   "ChatGPT"
+  ],
+  "votes_authors": [
+   "Muse",
+   "Qwen"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
