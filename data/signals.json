@@ -3541,7 +3541,7 @@
   "id": "2026-12-19 20:03-BCH-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797789600000,
+  "checked_ms": 1797793200000,
   "symbol": "BCH",
   "pair": "BCHUSDT",
   "basket": "futures",
@@ -3571,7 +3571,7 @@
   "when": "Держать выставленные sell-лимитки 184–187 (цена 183.2, нужен рост +0.4–2%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00 или если 4h закроется выше 190.8.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 78,
+  "quality": 72,
   "setup": "trend_pullback",
   "confluence": [
    "D1 тренд down, ADX 34.1 −DI, цена ниже EMA50 209.1",
@@ -3594,7 +3594,7 @@
     "вход"
    ]
   ],
-  "last_px": 184.9,
+  "last_px": 184.4,
   "entry_px": 185.5,
   "entry_ms": 1797717600000,
   "stop0": 192.0,
@@ -3604,7 +3604,7 @@
   "id": "2026-12-19 20:03-MNT-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797789600000,
+  "checked_ms": 1797793200000,
   "symbol": "MNT",
   "pair": "HL:MNT",
   "basket": "swing",
@@ -3631,10 +3631,10 @@
   ],
   "expires_ms": 1798568066474,
   "valid_until_ms": 1797876000000,
-  "when": "Держать выставленные sell-лимитки 0.206–0.211 (цена 0.2011, нужен рост +2.4–4.9%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00.",
+  "when": "Держать выставленные sell-лимитки 0.206–0.211 (цена 0.2016, нужен рост +2.2–4.7%). В рынок не шортить. Снять, если входа нет к 21 дек 20:00.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 75,
+  "quality": 70,
   "setup": "trend_pullback",
   "confluence": [
    "D1 BOS down 0.2115, ADX 1d 46.7 / 4h 37.2 −DI",
@@ -3657,13 +3657,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.20179
+  "last_px": 0.20164
  },
  {
   "id": "2026-12-19 23:10-BTC-short",
   "report_id": "2026-12-19 23:10",
   "created_ms": 1797715106301,
-  "checked_ms": 1797789600000,
+  "checked_ms": 1797793200000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -3689,10 +3689,10 @@
   ],
   "expires_ms": 1797974306301,
   "valid_until_ms": 1797876000000,
-  "when": "Держать выставленные sell-лимитки 47 900–48 400 (цена 46 512, нужен рост +3.0–4.1%). В рынок не шортить. Снять к 21 дек 20:00 или раньше, если 1ч закроется выше 48 750 до входа.",
+  "when": "Держать выставленные sell-лимитки 47 900–48 400 (цена 46 720, нужен рост +2.5–3.6%). В рынок не шортить. Снять к 21 дек 20:00 или раньше, если 1ч закроется выше 48 750 до входа.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 81,
+  "quality": 76,
   "setup": "trend_pullback",
   "confluence": [
    "дневка LH+LL, ADX 1d 47.3 (−DI), цена под EMA50 57 932",
@@ -3710,7 +3710,7 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 46834.5
+  "last_px": 46724.38
  },
  {
   "id": "2026-12-19 23:10-ASTER-short",
@@ -3784,5 +3784,61 @@
   "exit_by_ms": 1798588800000,
   "r": -0.0,
   "closed_ms": 1797786000000
+ },
+ {
+  "id": "2026-12-20 20:03-FET-short",
+  "report_id": "2026-12-20 20:03",
+  "created_ms": 1797790592077,
+  "checked_ms": 1797790592077,
+  "symbol": "FET",
+  "pair": "FETUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   0.0873,
+   0.0888
+  ],
+  "stop": 0.0928,
+  "targets": [
+   0.0779,
+   0.0745,
+   0.0705
+  ],
+  "rr": 2.14,
+  "confidence": 60,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "GPT-OSS",
+   "Qwen"
+  ],
+  "expires_ms": 1798049792077,
+  "valid_until_ms": 1797876000000,
+  "when": "Сейчас выставить sell-лимитки 0.0873–0.0888 (цена 0.0839, нужен откат вверх +4.1–5.8%). В рынок не шортить. Снять к 21 дек 20:00 или раньше, если 4h закроется выше 0.0917.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 82,
+  "setup": "smc_bos",
+  "confluence": [
+   "4h CHoCH down 0.0862 + медвежий OB 0.088–0.0917",
+   "FVG 0.0862–0.088 и EMA50 4h 0.0872 / зона 0.0871 (5 касаний)",
+   "POC 4h 0.08885 внутри зоны входа",
+   "1d ADX 38.7 (-DI), −26.5% за 30д, funding +0.01%"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
