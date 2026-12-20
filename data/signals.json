@@ -3541,7 +3541,7 @@
   "id": "2026-12-19 20:03-BCH-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797732000000,
+  "checked_ms": 1797735600000,
   "symbol": "BCH",
   "pair": "BCHUSDT",
   "basket": "futures",
@@ -3594,7 +3594,7 @@
     "вход"
    ]
   ],
-  "last_px": 183.8,
+  "last_px": 182.1,
   "entry_px": 185.5,
   "entry_ms": 1797717600000,
   "stop0": 192.0,
@@ -3604,7 +3604,7 @@
   "id": "2026-12-19 20:03-MNT-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797732000000,
+  "checked_ms": 1797735600000,
   "symbol": "MNT",
   "pair": "HL:MNT",
   "basket": "swing",
@@ -3657,13 +3657,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.20297
+  "last_px": 0.20092
  },
  {
   "id": "2026-12-19 23:10-BTC-short",
   "report_id": "2026-12-19 23:10",
   "created_ms": 1797715106301,
-  "checked_ms": 1797732000000,
+  "checked_ms": 1797735600000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -3710,13 +3710,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 46989.63
+  "last_px": 46722.42
  },
  {
   "id": "2026-12-19 23:10-ASTER-short",
   "report_id": "2026-12-19 23:10",
   "created_ms": 1797715106301,
-  "checked_ms": 1797732000000,
+  "checked_ms": 1797735600000,
   "symbol": "ASTER",
   "pair": "ASTERUSDT",
   "basket": "futures",
@@ -3769,7 +3769,7 @@
     "вход"
    ]
   ],
-  "last_px": 0.4072,
+  "last_px": 0.4065,
   "entry_px": 0.41,
   "entry_ms": 1797724800000,
   "stop0": 0.4205,
