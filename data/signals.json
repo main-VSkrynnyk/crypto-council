@@ -3541,7 +3541,7 @@
   "id": "2026-12-19 20:03-BCH-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797836400000,
+  "checked_ms": 1797840000000,
   "symbol": "BCH",
   "pair": "BCHUSDT",
   "basket": "futures",
@@ -3594,7 +3594,7 @@
     "вход"
    ]
   ],
-  "last_px": 180.8,
+  "last_px": 180.7,
   "entry_px": 185.5,
   "entry_ms": 1797717600000,
   "stop0": 192.0,
@@ -3604,7 +3604,7 @@
   "id": "2026-12-19 20:03-MNT-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797836400000,
+  "checked_ms": 1797840000000,
   "symbol": "MNT",
   "pair": "HL:MNT",
   "basket": "swing",
@@ -3657,13 +3657,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.20138
+  "last_px": 0.20075
  },
  {
   "id": "2026-12-19 23:10-BTC-short",
   "report_id": "2026-12-19 23:10",
   "created_ms": 1797715106301,
-  "checked_ms": 1797836400000,
+  "checked_ms": 1797840000000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -3715,7 +3715,7 @@
     "изменена: стоп 49350.0 → 47700.0; цели 45450.0/43750.0/42500.0 → 43800.0/42500.0/40850.0; вход 47900.0–48400.0 → 46300.0–46600.0"
    ]
   ],
-  "last_px": 45749.1
+  "last_px": 45885.1
  },
  {
   "id": "2026-12-19 23:10-ASTER-short",
@@ -3858,7 +3858,7 @@
   "id": "2026-12-21 08:03-ONDO-short",
   "report_id": "2026-12-21 08:03",
   "created_ms": 1797834182298,
-  "checked_ms": 1797834182298,
+  "checked_ms": 1797840000000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "swing",
@@ -3910,6 +3910,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 0.1853
  }
 ]
