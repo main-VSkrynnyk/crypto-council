@@ -3541,7 +3541,7 @@
   "id": "2026-12-19 20:03-BCH-short",
   "report_id": "2026-12-19 20:03",
   "created_ms": 1797704066474,
-  "checked_ms": 1797973200000,
+  "checked_ms": 1797976800000,
   "symbol": "BCH",
   "pair": "BCHUSDT",
   "basket": "futures",
@@ -3598,7 +3598,7 @@
     "безубыток: стоп 192.0 → 185.5"
    ]
   ],
-  "last_px": 178.0,
+  "last_px": 183.8,
   "entry_px": 185.5,
   "entry_ms": 1797717600000,
   "stop0": 192.0,
@@ -3672,7 +3672,7 @@
   "id": "2026-12-19 23:10-BTC-short",
   "report_id": "2026-12-19 23:10",
   "created_ms": 1797715106301,
-  "checked_ms": 1797973200000,
+  "checked_ms": 1797976800000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -3717,14 +3717,20 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "pending",
+  "status": "cancelled",
   "events": [
    [
     1797834182298,
     "изменена: стоп 49350.0 → 47700.0; цели 45450.0/43750.0/42500.0 → 43800.0/42500.0/40850.0; вход 47900.0–48400.0 → 46300.0–46600.0"
+   ],
+   [
+    1797974960185,
+    "отменена советом"
    ]
   ],
-  "last_px": 45474.3
+  "last_px": 47314.19,
+  "closed_ms": 1797974960185,
+  "cancel_reason": "Цена 47 280 ушла выше зоны 46 300–46 600 на 1.5%, до стопа 47 700 осталось 0.9%. Проверьте биржу: рост шёл через зону, и лимитка могла исполниться, хотя в журнале она pending. Если исполнилась, стоп 47 700 не расширять."
  },
  {
   "id": "2026-12-19 23:10-ASTER-short",
@@ -3937,7 +3943,7 @@
   "id": "2026-12-22 08:03-GRAM-short",
   "report_id": "2026-12-22 08:03",
   "created_ms": 1797920143176,
-  "checked_ms": 1797973200000,
+  "checked_ms": 1797976800000,
   "symbol": "GRAM",
   "pair": "GRAMUSDT",
   "basket": "futures",
@@ -3964,10 +3970,10 @@
   ],
   "expires_ms": 1798179343176,
   "valid_until_ms": 1798030800000,
-  "when": "Держать выставленные sell-лимитки 0.750–0.758 (цена 0.709, нужен отскок +5.8–6.9%). По рынку не шортить. Снять 23 дек в 15:00, если входа нет.",
+  "when": "Держать выставленные sell-лимитки 0.750–0.758 (цена 0.739, нужен рост на 1.5–2.6%). По рынку не шортить. Снять 23 декабря в 15:00, если входа нет.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 82,
+  "quality": 77,
   "setup": "trend_pullback",
   "confluence": [
    "LH+LL на 4h и 1d, BOS down 0.735",
@@ -3990,6 +3996,63 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.716
+  "last_px": 0.739
+ },
+ {
+  "id": "2026-12-22 23:17-ONDO-short",
+  "report_id": "2026-12-22 23:17",
+  "created_ms": 1797974960185,
+  "checked_ms": 1797974960185,
+  "symbol": "ONDO",
+  "pair": "ONDOUSDT",
+  "basket": "swing",
+  "action": "short",
+  "entry": [
+   0.172,
+   0.176
+  ],
+  "stop": 0.1875,
+  "targets": [
+   0.1405,
+   0.117,
+   0.0875
+  ],
+  "rr": 2.48,
+  "confidence": 62,
+  "votes": [
+   "Claude",
+   "Gemini",
+   "Nemotron",
+   "ChatGPT",
+   "Muse",
+   "Qwen"
+  ],
+  "expires_ms": 1798838960185,
+  "valid_until_ms": 1798135200000,
+  "when": "Сейчас выставить sell-лимитки 0.172–0.176 (цена 0.1544, нужен отскок на 11–14%). По рынку не шортить. Снять 24 декабря в 20:00, если входа нет.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 82,
+  "setup": "trend_pullback",
+  "confluence": [
+   "BOS down на 1d (0.1947) один бар назад",
+   "ADX 4h 52.3 и 1d 39.5 с -DI",
+   "Фибо 0.382 = 0.1731 и EMA20 4h 0.1738 внутри зоны входа",
+   "Верх FVG 4h 0.1756",
+   "Слабее BTC на 26.2 п.п. за 7 дней"
+  ],
+  "votes_against": [
+   "GPT-OSS"
+  ],
+  "votes_authors": [
+   "Claude",
+   "Gemini",
+   "Nemotron"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
