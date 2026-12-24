@@ -42,11 +42,12 @@ agents:
     lens: trend
   - name: Nemotron
     provider: openrouter
-    models: ["nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-super-vl:free"]
+    models: ["nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-super-vl:free", "nvidia/nemotron-3.5-lightning:free"]
     lens: levels
-  - name: Muse                 # Meta Muse Ember 1.1 (ERNIE убрали с бесплатного тарифа OpenRouter, дек 2026)
-    provider: openrouter
-    models: ["meta/muse-ember-1.1:free", "nvidia/nemotron-3.5-super-vl:free", "google/gemma-4-31b-it:free"]
+  # Модели у разных ИИ не должны совпадать (даже запасные): иначе одна модель голосует дважды. Проверяется тестом.
+  - name: Gemma                # открытая Gemma 4 через Google (ERNIE и Muse убрали с бесплатного тарифа OpenRouter, дек 2026)
+    provider: gemini
+    models: [gemma-4-31b-it, gemma-4-26b-a4b-it]
     lens: breakout
   - name: GPT-OSS              # открытая модель OpenAI
     provider: groq
@@ -55,7 +56,7 @@ agents:
     lens: derivatives
   - name: Qwen                 # Alibaba Qwen 3.8
     provider: groq
-    models: [qwen/qwen3.8-27b, openai/gpt-oss-20b]
+    models: [qwen/qwen3.8-27b]
     lite: true
     lens: reversal
 

@@ -68,6 +68,21 @@ def _codex(system: str, user: str, model: str) -> str:
     return text
 
 
+MAX_SECONDS = 480  # предел на один ответ: 24.12 бесплатная модель «думала» 30 минут и вернула пустоту
+
+
+def _post(url: str, body: dict, key: str | None) -> httpx.Response:
+    """POST с общим пределом времени: timeout у httpx считает только паузы между байтами."""
+    end = time.monotonic() + MAX_SECONDS
+    with httpx.stream("POST", url, json=body, headers={"Authorization": f"Bearer {key}"}, timeout=300) as r:
+        chunks = []
+        for c in r.iter_bytes():
+            chunks.append(c)
+            if time.monotonic() > end:
+                raise LLMError(f"{body['model']}: дольше {MAX_SECONDS // 60} минут, не ждём")
+    return httpx.Response(r.status_code, content=b"".join(chunks))
+
+
 def _api(provider: str, system: str, user: str, model: str) -> str:
     url, env = API[provider]
     key = os.getenv(env) or (os.getenv("GITHUB_TOKEN") if provider == "github" else None)
@@ -82,7 +97,7 @@ def _api(provider: str, system: str, user: str, model: str) -> str:
         # рассуждающая модель: без лимита она тратит весь бюджет на «мысли» и отдаёт пустой ответ
         body.update(reasoning_effort="low", max_completion_tokens=3500)
     for i in range(3):
-        r = httpx.post(url, json=body, headers={"Authorization": f"Bearer {key}"}, timeout=300)
+        r = _post(url, body, key)
         if r.status_code in (429, 500, 502, 503) and i < 2:
             time.sleep(62 if r.status_code == 429 and provider in ("groq", "openrouter") else 10 * (i + 1))
             continue

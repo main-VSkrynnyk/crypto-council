@@ -155,5 +155,18 @@ class TestAgentJunk(unittest.TestCase):
         self.assertEqual(d["critique"], [])
         council.tally({"A": d["revised_ideas"]}, {"A": d}, {"B": council._clean({"critique": ["ok"]})}, {})
 
+
+class TestIndependentVotes(unittest.TestCase):
+    def test_no_shared_models(self):
+        """17–24.12: Muse и Nemotron отвечали одной запасной моделью → один голос считался дважды."""
+        import yaml
+        from pathlib import Path
+        cfg = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text())
+        seen = {}
+        for a in cfg["agents"]:
+            for m in a["models"]:
+                self.assertNotIn((a["provider"], m), seen, f"{a['name']} и {seen.get((a['provider'], m))} делят модель {m}")
+                seen[(a["provider"], m)] = a["name"]
+
 if __name__ == "__main__":
     unittest.main()
