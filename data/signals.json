@@ -4048,10 +4048,10 @@
   ],
   "expires_ms": 1798838960185,
   "valid_until_ms": 1798135200000,
-  "when": "Держать выставленные sell-лимитки 0.172–0.176 (цена 0.1658, нужен рост на 3.7–6.2%) до сегодня, 24 декабря, 20:00. По рынку не шортить. Не исполнились — снять и не продлевать автоматически.",
+  "when": "Держать sell-лимитки 0.172–0.176 (цена 0.1644, нужен рост 4.6–7.1%) до сегодня, 24 декабря, 20:00. Не исполнились — снять.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 80,
+  "quality": 82,
   "setup": "trend_pullback",
   "confluence": [
    "BOS down на 1d (0.1947) один бар назад",
@@ -4106,10 +4106,10 @@
   ],
   "expires_ms": 1798956979315,
   "valid_until_ms": 1798221600000,
-  "when": "Держать выставленные sell-лимитки 0.652–0.660 (цена 0.631, нужен рост на 3.3–4.6%). По рынку не шортить. Снять 25 декабря в 20:00, если входа нет.",
+  "when": "Держать sell-лимитки 0.652–0.660 (цена 0.630, нужен рост 3.5–4.8%) до 25 декабря 20:00. По рынку не шортить.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 79,
+  "quality": 64,
   "setup": "trend_pullback",
   "confluence": [
    "тренд вниз на дневке (ADX 33.2, -DI) и на 4h",
@@ -4130,5 +4130,63 @@
   "status": "pending",
   "events": [],
   "last_px": 0.634
+ },
+ {
+  "id": "2026-12-24 15:40-STRK-long",
+  "report_id": "2026-12-24 15:40",
+  "created_ms": 1798120605026,
+  "checked_ms": 1798120605026,
+  "symbol": "STRK",
+  "pair": "STRKUSDT",
+  "basket": "early_alts",
+  "action": "long",
+  "entry": [
+   0.0529,
+   0.0539
+  ],
+  "stop": 0.0497,
+  "targets": [
+   0.0609,
+   0.0672,
+   0.0729
+  ],
+  "rr": 2.03,
+  "confidence": 62,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "Gemma",
+   "GPT-OSS"
+  ],
+  "expires_ms": 1799935005026,
+  "valid_until_ms": 1798365600000,
+  "when": "Сейчас выставить buy-лимитки 0.0529–0.0539 (цена 0.0605, нужен откат 11–13%), держать до 27 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 91,
+  "setup": "trend_pullback",
+  "confluence": [
+   "4h BOS up 0.0579 на объёме 1.7x",
+   "OB 0.05352–0.05539, FVG 0.0514–0.05354 и EMA20 4h 0.05384",
+   "ADX 33.1 на 4h и 36.2 на дневке с +DI",
+   "Сила к BTC: +39.6 за 7 дней, +114 за 30 дней",
+   "OI +5% при нейтральном funding"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "Gemma",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
