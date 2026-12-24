@@ -1,0 +1,7314 @@
+{
+ "id": "2026-12-24 08:03",
+ "context": {
+  "time_utc": "2026-12-24T06:03+00:00",
+  "global": {
+   "total_mcap_usd": 1789819993868.112,
+   "mcap_change_24h_pct": -1.7487545042279622,
+   "btc_dominance": 53.97338675959025,
+   "eth_dominance": 10.602278773232195
+  },
+  "fear_greed": {
+   "now": 13,
+   "label": "Extreme Fear",
+   "week_ago": 10
+  },
+  "btc": {
+   "price": 47635.6,
+   "ch24": 1.2,
+   "ch7d": 6.2,
+   "ch30d": -20.8,
+   "d1": {
+    "rsi": 43.0,
+    "trend": "down",
+    "atr%": 5.85,
+    "vol_x": 0.1,
+    "ema50": 55920.9,
+    "ema200": 67817.7,
+    "macd": "+",
+    "hi20": 51100.2,
+    "lo20": 40832.9
+   },
+   "h4": {
+    "rsi": 59.4,
+    "trend": "range",
+    "atr%": 1.98,
+    "vol_x": 0.4,
+    "ema20": 46605.4,
+    "ema50": 46405.3,
+    "macd": "+",
+    "hi20": 49588.0,
+    "lo20": 44468.0
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2331.2,
+    "perp_vol_m": 1916.6,
+    "oi_ch%": 2.1,
+    "oi_ch_hours": 7.2
+   }
+  },
+  "top_chains_tvl": [
+   {
+    "chain": "Ethereum",
+    "token": "ETH",
+    "tvl_bn": 32.75
+   },
+   {
+    "chain": "Base",
+    "token": null,
+    "tvl_bn": 4.06
+   },
+   {
+    "chain": "Solana",
+    "token": "SOL",
+    "tvl_bn": 4.06
+   },
+   {
+    "chain": "Tron",
+    "token": "TRX",
+    "tvl_bn": 3.97
+   },
+   {
+    "chain": "BSC",
+    "token": "BNB",
+    "tvl_bn": 3.63
+   },
+   {
+    "chain": "Hyperliquid L1",
+    "token": "HYPE",
+    "tvl_bn": 2.32
+   },
+   {
+    "chain": "Arbitrum",
+    "token": "ARB",
+    "tvl_bn": 1.09
+   },
+   {
+    "chain": "Robinhood Chain",
+    "token": null,
+    "tvl_bn": 0.99
+   }
+  ],
+  "coins_scanned": 94,
+  "now_kyiv": "2026-12-24 08:03",
+  "btc_filter": {
+   "block": "long",
+   "why": "BTC против лонгов (дневка down, 4h range) — новые лонги альтов не открываем"
+  },
+  "filters": {
+   "btc": "включён",
+   "stop_atr": "включён"
+  }
+ },
+ "baskets": {
+  "spot_long": [
+   "PEPE"
+  ],
+  "swing": [
+   "MNT",
+   "ONDO",
+   "ARB",
+   "LTC",
+   "币安人生"
+  ],
+  "futures": [
+   "TRUMP",
+   "JUP",
+   "LTC"
+  ],
+  "early_alts": [
+   "STRK",
+   "VVV",
+   "ARB",
+   "ALGO",
+   "WLD"
+  ],
+  "structure_setups": [
+   "JST",
+   "TRX",
+   "PUMP",
+   "XRP",
+   "VVV",
+   "LTC",
+   "TAO"
+  ]
+ },
+ "table": [
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "rank": 1,
+   "price": 47635.6,
+   "mcap_m": 958669,
+   "vol24_m": 22293,
+   "ch24": 1.2,
+   "ch7d": 6.2,
+   "ch30d": -20.8,
+   "ath_dd": -62.2,
+   "d1": {
+    "rsi": 43.0,
+    "trend": "down",
+    "atr%": 5.85,
+    "vol_x": 0.1,
+    "ema50": 55920.9,
+    "ema200": 67817.7,
+    "macd": "+",
+    "hi20": 51100.2,
+    "lo20": 40832.9
+   },
+   "h4": {
+    "rsi": 59.4,
+    "trend": "range",
+    "atr%": 1.98,
+    "vol_x": 0.4,
+    "ema20": 46605.4,
+    "ema50": 46405.3,
+    "macd": "+",
+    "hi20": 49588.0,
+    "lo20": 44468.0
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2331.2,
+    "perp_vol_m": 1916.6,
+    "oi_ch%": 2.1,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "rank": 2,
+   "price": 1542.6,
+   "mcap_m": 188631,
+   "vol24_m": 8005,
+   "ch24": 1.4,
+   "ch7d": 10.6,
+   "ch30d": -9.1,
+   "ath_dd": -68.8,
+   "d1": {
+    "rsi": 49.4,
+    "trend": "range",
+    "atr%": 6.17,
+    "vol_x": 0.13,
+    "ema50": 1688.4,
+    "ema200": 2004.1,
+    "macd": "+",
+    "hi20": 1590.0,
+    "lo20": 1243.2
+   },
+   "h4": {
+    "rsi": 57.2,
+    "trend": "up",
+    "atr%": 2.19,
+    "vol_x": 0.41,
+    "ema20": 1513.5,
+    "ema50": 1497.5,
+    "macd": "+",
+    "hi20": 1584.6,
+    "lo20": 1446.3
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1014.8,
+    "perp_vol_m": 597.8,
+    "oi_ch%": 2.6,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "BNB",
+   "name": "BNB",
+   "rank": 5,
+   "price": 457.0,
+   "mcap_m": 60082,
+   "vol24_m": 360,
+   "ch24": 1.7,
+   "ch7d": 5.5,
+   "ch30d": -17.3,
+   "ath_dd": -66.7,
+   "d1": {
+    "rsi": 42.4,
+    "trend": "down",
+    "atr%": 4.96,
+    "vol_x": 0.1,
+    "ema50": 524.7,
+    "ema200": 617.3,
+    "macd": "+",
+    "hi20": 472.3,
+    "lo20": 404.0
+   },
+   "h4": {
+    "rsi": 58.5,
+    "trend": "range",
+    "atr%": 1.62,
+    "vol_x": 0.38,
+    "ema20": 449.8,
+    "ema50": 447.7,
+    "macd": "+",
+    "hi20": 472.3,
+    "lo20": 435.1
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 20.5,
+    "perp_vol_m": 3.4,
+    "oi_ch%": 0.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "XRP",
+   "name": "XRP",
+   "rank": 6,
+   "price": 0.7853,
+   "mcap_m": 50037,
+   "vol24_m": 1270,
+   "ch24": 2.6,
+   "ch7d": 5.6,
+   "ch30d": -17.4,
+   "ath_dd": -78.5,
+   "d1": {
+    "rsi": 43.2,
+    "trend": "down",
+    "atr%": 5.57,
+    "vol_x": 0.16,
+    "ema50": 0.9055,
+    "ema200": 1.136,
+    "macd": "+",
+    "hi20": 0.8344,
+    "lo20": 0.6996
+   },
+   "h4": {
+    "rsi": 58.8,
+    "trend": "range",
+    "atr%": 1.88,
+    "vol_x": 0.46,
+    "ema20": 0.7683,
+    "ema50": 0.7695,
+    "macd": "+",
+    "hi20": 0.8013,
+    "lo20": 0.7355
+   },
+   "perp": {
+    "funding8h%": -0.0014,
+    "oi_m": 70.3,
+    "perp_vol_m": 45.1,
+    "oi_ch%": 13.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SOL",
+   "name": "Solana",
+   "rank": 7,
+   "price": 59.51,
+   "mcap_m": 35507,
+   "vol24_m": 2752,
+   "ch24": 2.0,
+   "ch7d": 7.4,
+   "ch30d": -16.6,
+   "ath_dd": -79.7,
+   "d1": {
+    "rsi": 44.0,
+    "trend": "down",
+    "atr%": 6.38,
+    "vol_x": 0.15,
+    "ema50": 68.96,
+    "ema200": 83.02,
+    "macd": "+",
+    "hi20": 63.27,
+    "lo20": 52.97
+   },
+   "h4": {
+    "rsi": 55.2,
+    "trend": "range",
+    "atr%": 2.25,
+    "vol_x": 0.47,
+    "ema20": 58.78,
+    "ema50": 58.45,
+    "macd": "+",
+    "hi20": 62.49,
+    "lo20": 56.29
+   },
+   "perp": {
+    "funding8h%": 0.0052,
+    "oi_m": 279.8,
+    "perp_vol_m": 98.8,
+    "oi_ch%": 0.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "TRX",
+   "name": "TRON",
+   "rank": 9,
+   "price": 0.2857,
+   "mcap_m": 27142,
+   "vol24_m": 305,
+   "ch24": 0.7,
+   "ch7d": 2.1,
+   "ch30d": -7.6,
+   "ath_dd": -33.8,
+   "d1": {
+    "rsi": 52.8,
+    "trend": "range",
+    "atr%": 1.71,
+    "vol_x": 0.08,
+    "ema50": 0.2919,
+    "ema200": 0.3188,
+    "macd": "+",
+    "hi20": 0.2859,
+    "lo20": 0.2539
+   },
+   "h4": {
+    "rsi": 67.0,
+    "trend": "up",
+    "atr%": 0.6,
+    "vol_x": 0.19,
+    "ema20": 0.2825,
+    "ema50": 0.2808,
+    "macd": "+",
+    "hi20": 0.2859,
+    "lo20": 0.2768
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 7.7,
+    "perp_vol_m": 2.0,
+    "oi_ch%": 0.1,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "rank": 10,
+   "price": 69.24,
+   "mcap_m": 16284,
+   "vol24_m": 703,
+   "ch24": 4.7,
+   "ch7d": 5.1,
+   "ch30d": 8.9,
+   "ath_dd": -29.3,
+   "d1": {
+    "rsi": 58.5,
+    "trend": "range",
+    "atr%": 6.31,
+    "vol_x": 0.09,
+    "ema50": 67.6,
+    "ema200": null,
+    "macd": "+",
+    "hi20": 69.85,
+    "lo20": 54.64
+   },
+   "h4": {
+    "rsi": 62.1,
+    "trend": "up",
+    "atr%": 2.52,
+    "vol_x": 0.27,
+    "ema20": 66.93,
+    "ema50": 65.63,
+    "macd": "+",
+    "hi20": 69.85,
+    "lo20": 63.43
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1315.2,
+    "perp_vol_m": 273.1,
+    "oi_ch%": 2.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "rank": 11,
+   "price": 722.5,
+   "mcap_m": 12355,
+   "vol24_m": 863,
+   "ch24": 1.3,
+   "ch7d": 10.3,
+   "ch30d": -4.9,
+   "ath_dd": -77.4,
+   "d1": {
+    "rsi": 48.1,
+    "trend": "range",
+    "atr%": 11.94,
+    "vol_x": 0.14,
+    "ema50": 827.0,
+    "ema200": 863.5,
+    "macd": "+",
+    "hi20": 928.7,
+    "lo20": 588.3
+   },
+   "h4": {
+    "rsi": 58.4,
+    "trend": "up",
+    "atr%": 4.78,
+    "vol_x": 0.31,
+    "ema20": 686.1,
+    "ema50": 678.3,
+    "macd": "+",
+    "hi20": 845.0,
+    "lo20": 588.3
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 273.0,
+    "perp_vol_m": 427.3,
+    "oi_ch%": -1.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "DOGE",
+   "name": "Dogecoin",
+   "rank": 13,
+   "price": 0.05004,
+   "mcap_m": 7868,
+   "vol24_m": 384,
+   "ch24": 1.4,
+   "ch7d": 11.4,
+   "ch30d": -11.1,
+   "ath_dd": -93.2,
+   "d1": {
+    "rsi": 48.0,
+    "trend": "range",
+    "atr%": 6.4,
+    "vol_x": 0.18,
+    "ema50": 0.05597,
+    "ema200": 0.07366,
+    "macd": "+",
+    "hi20": 0.0526,
+    "lo20": 0.04156
+   },
+   "h4": {
+    "rsi": 57.7,
+    "trend": "up",
+    "atr%": 2.25,
+    "vol_x": 0.58,
+    "ema20": 0.04906,
+    "ema50": 0.04843,
+    "macd": "+",
+    "hi20": 0.0526,
+    "lo20": 0.04669
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 17.5,
+    "perp_vol_m": 3.6,
+    "oi_ch%": 2.5,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "rank": 15,
+   "price": 373.9,
+   "mcap_m": 7067,
+   "vol24_m": 60,
+   "ch24": 0.7,
+   "ch7d": 5.3,
+   "ch30d": -23.5,
+   "ath_dd": -53.0,
+   "d1": {
+    "rsi": 47.7,
+    "trend": "range",
+    "atr%": 8.35,
+    "vol_x": 0.17,
+    "ema50": 417.4,
+    "ema200": 450.0,
+    "macd": "+",
+    "hi20": 392.9,
+    "lo20": 237.5
+   },
+   "h4": {
+    "rsi": 52.8,
+    "trend": "range",
+    "atr%": 3.07,
+    "vol_x": 0.41,
+    "ema20": 369.9,
+    "ema50": 365.4,
+    "macd": "-",
+    "hi20": 391.4,
+    "lo20": 350.2
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 44.5,
+    "perp_vol_m": 18.0,
+    "oi_ch%": -0.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "LINK",
+   "name": "Chainlink",
+   "rank": 16,
+   "price": 7.755,
+   "mcap_m": 6034,
+   "vol24_m": 123,
+   "ch24": 1.2,
+   "ch7d": 7.0,
+   "ch30d": -14.2,
+   "ath_dd": -85.3,
+   "d1": {
+    "rsi": 46.5,
+    "trend": "range",
+    "atr%": 5.89,
+    "vol_x": 0.1,
+    "ema50": 8.624,
+    "ema200": 9.804,
+    "macd": "+",
+    "hi20": 8.117,
+    "lo20": 6.71
+   },
+   "h4": {
+    "rsi": 53.2,
+    "trend": "range",
+    "atr%": 2.04,
+    "vol_x": 0.34,
+    "ema20": 7.708,
+    "ema50": 7.64,
+    "macd": "-",
+    "hi20": 8.117,
+    "lo20": 7.479
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 26.0,
+    "perp_vol_m": 3.0,
+    "oi_ch%": 1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "WBT",
+   "name": "WhiteBIT Coin",
+   "rank": 17,
+   "price": 48.91,
+   "mcap_m": 5794,
+   "vol24_m": 85,
+   "ch24": 1.0,
+   "ch7d": 5.3,
+   "ch30d": -14.2,
+   "ath_dd": -44.4
+  },
+  {
+   "symbol": "ADA",
+   "name": "Cardano",
+   "rank": 18,
+   "price": 0.1287,
+   "mcap_m": 4841,
+   "vol24_m": 214,
+   "ch24": 2.0,
+   "ch7d": 5.3,
+   "ch30d": -13.1,
+   "ath_dd": -95.8,
+   "d1": {
+    "rsi": 44.7,
+    "trend": "down",
+    "atr%": 7.21,
+    "vol_x": 0.15,
+    "ema50": 0.1465,
+    "ema200": 0.1858,
+    "macd": "+",
+    "hi20": 0.155,
+    "lo20": 0.1128
+   },
+   "h4": {
+    "rsi": 53.2,
+    "trend": "range",
+    "atr%": 2.92,
+    "vol_x": 0.28,
+    "ema20": 0.1274,
+    "ema50": 0.1275,
+    "macd": "+",
+    "hi20": 0.155,
+    "lo20": 0.1218
+   },
+   "perp": {
+    "funding8h%": 0.0022,
+    "oi_m": 18.1,
+    "perp_vol_m": 2.3,
+    "oi_ch%": -0.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "XLM",
+   "name": "Stellar",
+   "rank": 21,
+   "price": 0.1155,
+   "mcap_m": 4129,
+   "vol24_m": 63,
+   "ch24": 2.5,
+   "ch7d": 0.1,
+   "ch30d": -11.0,
+   "ath_dd": -86.8,
+   "d1": {
+    "rsi": 43.2,
+    "trend": "down",
+    "atr%": 5.84,
+    "vol_x": 0.06,
+    "ema50": 0.1307,
+    "ema200": 0.158,
+    "macd": "+",
+    "hi20": 0.1281,
+    "lo20": 0.1004
+   },
+   "h4": {
+    "rsi": 53.3,
+    "trend": "range",
+    "atr%": 1.88,
+    "vol_x": 0.43,
+    "ema20": 0.1142,
+    "ema50": 0.1158,
+    "macd": "+",
+    "hi20": 0.1183,
+    "lo20": 0.11
+   },
+   "perp": {
+    "funding8h%": -0.0052,
+    "oi_m": 3.1,
+    "perp_vol_m": 0.4,
+    "oi_ch%": 0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "BCH",
+   "name": "Bitcoin Cash",
+   "rank": 22,
+   "price": 183.5,
+   "mcap_m": 3691,
+   "vol24_m": 61,
+   "ch24": 1.6,
+   "ch7d": 1.8,
+   "ch30d": -9.0,
+   "ath_dd": -95.2,
+   "d1": {
+    "rsi": 45.0,
+    "trend": "down",
+    "atr%": 6.13,
+    "vol_x": 0.09,
+    "ema50": 204.3,
+    "ema200": 248.7,
+    "macd": "+",
+    "hi20": 193.6,
+    "lo20": 149.3
+   },
+   "h4": {
+    "rsi": 54.6,
+    "trend": "range",
+    "atr%": 2.15,
+    "vol_x": 0.31,
+    "ema20": 181.1,
+    "ema50": 181.4,
+    "macd": "+",
+    "hi20": 190.4,
+    "lo20": 172.3
+   },
+   "perp": {
+    "funding8h%": -0.0092,
+    "oi_m": 3.2,
+    "perp_vol_m": 0.5,
+    "oi_ch%": -0.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "LTC",
+   "name": "Litecoin",
+   "rank": 23,
+   "price": 42.26,
+   "mcap_m": 3295,
+   "vol24_m": 146,
+   "ch24": 1.7,
+   "ch7d": 5.8,
+   "ch30d": 1.9,
+   "ath_dd": -89.7,
+   "d1": {
+    "rsi": 53.2,
+    "trend": "range",
+    "atr%": 5.63,
+    "vol_x": 0.07,
+    "ema50": 43.7,
+    "ema200": 49.57,
+    "macd": "+",
+    "hi20": 44.41,
+    "lo20": 31.13
+   },
+   "h4": {
+    "rsi": 52.0,
+    "trend": "up",
+    "atr%": 2.16,
+    "vol_x": 0.21,
+    "ema20": 42.12,
+    "ema50": 41.63,
+    "macd": "cross_up",
+    "hi20": 43.69,
+    "lo20": 41.0
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 13.6,
+    "perp_vol_m": 2.8,
+    "oi_ch%": 0.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "rank": 24,
+   "price": 0.08151,
+   "mcap_m": 3288,
+   "vol24_m": 9,
+   "ch24": 0.2,
+   "ch7d": 11.2,
+   "ch30d": 5.1,
+   "ath_dd": -58.0,
+   "d1": {
+    "rsi": 57.7,
+    "trend": "range",
+    "atr%": 6.78,
+    "vol_x": 0.33,
+    "ema50": 0.0803,
+    "ema200": 0.105,
+    "macd": "+",
+    "hi20": 0.08635,
+    "lo20": 0.06113
+   },
+   "h4": {
+    "rsi": 56.7,
+    "trend": "up",
+    "atr%": 2.99,
+    "vol_x": 0.58,
+    "ema20": 0.07994,
+    "ema50": 0.07766,
+    "macd": "-",
+    "hi20": 0.08635,
+    "lo20": 0.07451
+   },
+   "perp": {
+    "funding8h%": -0.0496,
+    "oi_m": 4.9,
+    "perp_vol_m": 0.9,
+    "oi_ch%": 3.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "rank": 27,
+   "price": 2.221,
+   "mcap_m": 2921,
+   "vol24_m": 237,
+   "ch24": 3.6,
+   "ch7d": -3.4,
+   "ch30d": -26.0,
+   "ath_dd": -89.1,
+   "d1": {
+    "rsi": 34.6,
+    "trend": "down",
+    "atr%": 10.07,
+    "vol_x": 0.06,
+    "ema50": 2.915,
+    "ema200": 2.928,
+    "macd": "+",
+    "hi20": 3.043,
+    "lo20": 2.031
+   },
+   "h4": {
+    "rsi": 49.7,
+    "trend": "range",
+    "atr%": 3.02,
+    "vol_x": 0.26,
+    "ema20": 2.207,
+    "ema50": 2.285,
+    "macd": "+",
+    "hi20": 2.338,
+    "lo20": 2.031
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 62.1,
+    "perp_vol_m": 23.2,
+    "oi_ch%": 0.3,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "UNI",
+   "name": "Uniswap",
+   "rank": 28,
+   "price": 4.424,
+   "mcap_m": 2679,
+   "vol24_m": 164,
+   "ch24": 4.6,
+   "ch7d": 12.9,
+   "ch30d": -8.9,
+   "ath_dd": -90.1,
+   "d1": {
+    "rsi": 51.4,
+    "trend": "range",
+    "atr%": 7.19,
+    "vol_x": 0.11,
+    "ema50": 4.826,
+    "ema200": 5.174,
+    "macd": "+",
+    "hi20": 4.62,
+    "lo20": 3.472
+   },
+   "h4": {
+    "rsi": 58.5,
+    "trend": "up",
+    "atr%": 2.6,
+    "vol_x": 0.32,
+    "ema20": 4.321,
+    "ema50": 4.244,
+    "macd": "+",
+    "hi20": 4.556,
+    "lo20": 4.163
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 14.5,
+    "perp_vol_m": 3.0,
+    "oi_ch%": 3.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "AVAX",
+   "name": "Avalanche",
+   "rank": 29,
+   "price": 5.866,
+   "mcap_m": 2620,
+   "vol24_m": 122,
+   "ch24": 2.9,
+   "ch7d": 1.1,
+   "ch30d": -13.6,
+   "ath_dd": -96.0,
+   "d1": {
+    "rsi": 44.6,
+    "trend": "down",
+    "atr%": 5.89,
+    "vol_x": 0.13,
+    "ema50": 6.593,
+    "ema200": 7.709,
+    "macd": "+",
+    "hi20": 6.222,
+    "lo20": 5.009
+   },
+   "h4": {
+    "rsi": 54.1,
+    "trend": "range",
+    "atr%": 2.09,
+    "vol_x": 0.28,
+    "ema20": 5.788,
+    "ema50": 5.817,
+    "macd": "+",
+    "hi20": 6.222,
+    "lo20": 5.54
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 9.9,
+    "perp_vol_m": 0.9,
+    "oi_ch%": 1.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SUI",
+   "name": "Sui",
+   "rank": 34,
+   "price": 0.5726,
+   "mcap_m": 2381,
+   "vol24_m": 173,
+   "ch24": 2.1,
+   "ch7d": 6.5,
+   "ch30d": -14.7,
+   "ath_dd": -89.3,
+   "d1": {
+    "rsi": 42.8,
+    "trend": "down",
+    "atr%": 6.68,
+    "vol_x": 0.08,
+    "ema50": 0.6637,
+    "ema200": 0.806,
+    "macd": "+",
+    "hi20": 0.6249,
+    "lo20": 0.5129
+   },
+   "h4": {
+    "rsi": 51.7,
+    "trend": "range",
+    "atr%": 2.37,
+    "vol_x": 0.26,
+    "ema20": 0.5689,
+    "ema50": 0.5718,
+    "macd": "+",
+    "hi20": 0.5969,
+    "lo20": 0.5445
+   },
+   "perp": {
+    "funding8h%": -0.0087,
+    "oi_m": 13.1,
+    "perp_vol_m": 3.5,
+    "oi_ch%": 0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "GRAM",
+   "name": "Gram (prev. Toncoin)",
+   "rank": 37,
+   "price": 0.719,
+   "mcap_m": 2106,
+   "vol24_m": 25,
+   "ch24": 0.1,
+   "ch7d": -3.3,
+   "ch30d": -27.1,
+   "ath_dd": -91.3,
+   "d1": {
+    "rsi": 37.8,
+    "trend": "down",
+    "atr%": 7.08,
+    "vol_x": 0.08,
+    "ema50": 0.9026,
+    "ema200": null,
+    "macd": "+",
+    "hi20": 0.819,
+    "lo20": 0.674
+   },
+   "h4": {
+    "rsi": 43.1,
+    "trend": "down",
+    "atr%": 2.26,
+    "vol_x": 0.26,
+    "ema20": 0.7285,
+    "ema50": 0.7399,
+    "macd": "+",
+    "hi20": 0.767,
+    "lo20": 0.706
+   },
+   "perp": {
+    "funding8h%": 0.0064,
+    "oi_m": 6.3,
+    "perp_vol_m": 0.4,
+    "oi_ch%": -0.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "HBAR",
+   "name": "Hedera",
+   "rank": 38,
+   "price": 0.046,
+   "mcap_m": 2040,
+   "vol24_m": 38,
+   "ch24": 1.3,
+   "ch7d": 3.2,
+   "ch30d": -12.7,
+   "ath_dd": -91.9,
+   "d1": {
+    "rsi": 41.9,
+    "trend": "down",
+    "atr%": 6.57,
+    "vol_x": 0.09,
+    "ema50": 0.05408,
+    "ema200": 0.06997,
+    "macd": "+",
+    "hi20": 0.05537,
+    "lo20": 0.04185
+   },
+   "h4": {
+    "rsi": 51.7,
+    "trend": "range",
+    "atr%": 2.04,
+    "vol_x": 0.27,
+    "ema20": 0.04563,
+    "ema50": 0.04618,
+    "macd": "+",
+    "hi20": 0.04756,
+    "lo20": 0.04378
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 4.1,
+    "perp_vol_m": 0.7,
+    "oi_ch%": 0.6,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "rank": 39,
+   "price": 171.3,
+   "mcap_m": 2008,
+   "vol24_m": 93,
+   "ch24": 5.7,
+   "ch7d": 10.9,
+   "ch30d": -9.8,
+   "ath_dd": -77.4,
+   "d1": {
+    "rsi": 53.2,
+    "trend": "range",
+    "atr%": 6.96,
+    "vol_x": 0.17,
+    "ema50": 181.4,
+    "ema200": 219.1,
+    "macd": "+",
+    "hi20": 182.8,
+    "lo20": 133.1
+   },
+   "h4": {
+    "rsi": 58.1,
+    "trend": "up",
+    "atr%": 2.61,
+    "vol_x": 0.38,
+    "ema20": 166.9,
+    "ema50": 164.4,
+    "macd": "+",
+    "hi20": 174.8,
+    "lo20": 157.7
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 19.4,
+    "perp_vol_m": 3.3,
+    "oi_ch%": -0.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SHIB",
+   "name": "Shiba Inu",
+   "rank": 41,
+   "price": 3.2e-06,
+   "mcap_m": 1884,
+   "vol24_m": 35,
+   "ch24": 0.7,
+   "ch7d": 2.2,
+   "ch30d": -12.6,
+   "ath_dd": -96.3,
+   "d1": {
+    "rsi": 42.8,
+    "trend": "down",
+    "atr%": 5.4,
+    "vol_x": 0.1,
+    "ema50": 3.636e-06,
+    "ema200": 4.533e-06,
+    "macd": "+",
+    "hi20": 3.42e-06,
+    "lo20": 2.76e-06
+   },
+   "h4": {
+    "rsi": 52.8,
+    "trend": "range",
+    "atr%": 1.92,
+    "vol_x": 0.18,
+    "ema20": 3.177e-06,
+    "ema50": 3.191e-06,
+    "macd": "+",
+    "hi20": 3.32e-06,
+    "lo20": 3.07e-06
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.8,
+    "perp_vol_m": 0.2,
+    "oi_ch%": 0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "QNT",
+   "name": "Quant",
+   "rank": 43,
+   "price": 119.0,
+   "mcap_m": 1730,
+   "vol24_m": 40,
+   "ch24": 1.0,
+   "ch7d": 3.8,
+   "ch30d": -22.4,
+   "ath_dd": -72.2,
+   "d1": {
+    "rsi": 44.1,
+    "trend": "down",
+    "atr%": 8.19,
+    "vol_x": 0.09,
+    "ema50": 136.8,
+    "ema200": 124.8,
+    "macd": "+",
+    "hi20": 132.8,
+    "lo20": 106.9
+   },
+   "h4": {
+    "rsi": 50.4,
+    "trend": "range",
+    "atr%": 2.81,
+    "vol_x": 0.32,
+    "ema20": 118.8,
+    "ema50": 118.8,
+    "macd": "cross_up",
+    "hi20": 126.0,
+    "lo20": 113.8
+   }
+  },
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "rank": 44,
+   "price": 0.1274,
+   "mcap_m": 1730,
+   "vol24_m": 284,
+   "ch24": 6.0,
+   "ch7d": 19.3,
+   "ch30d": 25.1,
+   "ath_dd": -91.6,
+   "d1": {
+    "rsi": 59.8,
+    "trend": "range",
+    "atr%": 9.09,
+    "vol_x": 0.12,
+    "ema50": 0.1223,
+    "ema200": 0.1337,
+    "macd": "+",
+    "hi20": 0.139,
+    "lo20": 0.0791
+   },
+   "h4": {
+    "rsi": 60.3,
+    "trend": "up",
+    "atr%": 3.49,
+    "vol_x": 0.31,
+    "ema20": 0.1226,
+    "ema50": 0.1181,
+    "macd": "+",
+    "hi20": 0.1342,
+    "lo20": 0.1147
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 46.6,
+    "perp_vol_m": 21.2,
+    "oi_ch%": -0.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "OKB",
+   "name": "OKB",
+   "rank": 45,
+   "price": 82.21,
+   "mcap_m": 1726,
+   "vol24_m": 12,
+   "ch24": 1.5,
+   "ch7d": 3.0,
+   "ch30d": -2.0,
+   "ath_dd": -64.1
+  },
+  {
+   "symbol": "PEPE",
+   "name": "Pepe",
+   "rank": 47,
+   "price": 3.9e-06,
+   "mcap_m": 1646,
+   "vol24_m": 176,
+   "ch24": 1.9,
+   "ch7d": 3.5,
+   "ch30d": 11.9,
+   "ath_dd": -86.0,
+   "d1": {
+    "rsi": 54.6,
+    "trend": "range",
+    "atr%": 7.09,
+    "vol_x": 0.05,
+    "ema50": 3.818e-06,
+    "ema200": 3.736e-06,
+    "macd": "+",
+    "hi20": 4.3e-06,
+    "lo20": 2.64e-06
+   },
+   "h4": {
+    "rsi": 48.8,
+    "trend": "range",
+    "atr%": 2.46,
+    "vol_x": 0.22,
+    "ema20": 3.916e-06,
+    "ema50": 3.872e-06,
+    "macd": "-",
+    "hi20": 4.16e-06,
+    "lo20": 3.81e-06
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 13.8,
+    "perp_vol_m": 4.5,
+    "oi_ch%": -0.3,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "rank": 49,
+   "price": 32.39,
+   "mcap_m": 1606,
+   "vol24_m": 50,
+   "ch24": 9.6,
+   "ch7d": 28.7,
+   "ch30d": 29.1,
+   "ath_dd": -6.4,
+   "d1": {
+    "rsi": 67.3,
+    "trend": "up",
+    "atr%": 8.43,
+    "vol_x": 0.19,
+    "ema50": 25.07,
+    "ema200": 21.34,
+    "macd": "+",
+    "hi20": 32.79,
+    "lo20": 20.42
+   },
+   "h4": {
+    "rsi": 67.7,
+    "trend": "up",
+    "atr%": 3.58,
+    "vol_x": 0.31,
+    "ema20": 30.31,
+    "ema50": 28.58,
+    "macd": "+",
+    "hi20": 32.79,
+    "lo20": 28.22
+   },
+   "perp": {
+    "funding8h%": 0.0089,
+    "oi_m": 62.6,
+    "perp_vol_m": 12.5,
+    "oi_ch%": 0.1,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "AAVE",
+   "name": "Aave",
+   "rank": 53,
+   "price": 92.53,
+   "mcap_m": 1430,
+   "vol24_m": 109,
+   "ch24": 2.3,
+   "ch7d": 3.2,
+   "ch30d": -5.0,
+   "ath_dd": -86.0,
+   "d1": {
+    "rsi": 48.2,
+    "trend": "range",
+    "atr%": 6.75,
+    "vol_x": 0.17,
+    "ema50": 100.8,
+    "ema200": 109.7,
+    "macd": "+",
+    "hi20": 100.0,
+    "lo20": 70.83
+   },
+   "h4": {
+    "rsi": 51.7,
+    "trend": "up",
+    "atr%": 2.3,
+    "vol_x": 0.36,
+    "ema20": 91.94,
+    "ema50": 91.85,
+    "macd": "+",
+    "hi20": 95.9,
+    "lo20": 88.58
+   },
+   "perp": {
+    "funding8h%": 0.0084,
+    "oi_m": 39.1,
+    "perp_vol_m": 3.1,
+    "oi_ch%": 0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "JST",
+   "name": "JUST",
+   "rank": 54,
+   "price": 0.1714,
+   "mcap_m": 1372,
+   "vol24_m": 22,
+   "ch24": 1.9,
+   "ch7d": 7.3,
+   "ch30d": 17.8,
+   "ath_dd": -11.5,
+   "d1": {
+    "rsi": 69.4,
+    "trend": "up",
+    "atr%": 3.58,
+    "vol_x": 0.1,
+    "ema50": 0.1508,
+    "ema200": 0.127,
+    "macd": "+",
+    "hi20": 0.1715,
+    "lo20": 0.133
+   },
+   "h4": {
+    "rsi": 79.4,
+    "trend": "up",
+    "atr%": 1.56,
+    "vol_x": 0.34,
+    "ema20": 0.166,
+    "ema50": 0.162,
+    "macd": "+",
+    "hi20": 0.1715,
+    "lo20": 0.1586
+   }
+  },
+  {
+   "symbol": "HTX",
+   "name": "HTX DAO",
+   "rank": 57,
+   "price": 1.31e-06,
+   "mcap_m": 1161,
+   "vol24_m": 117,
+   "ch24": -0.2,
+   "ch7d": 0.2,
+   "ch30d": -11.4,
+   "ath_dd": -65.2
+  },
+  {
+   "symbol": "RAIN",
+   "name": "Rain",
+   "rank": 59,
+   "price": 0.001589,
+   "mcap_m": 1135,
+   "vol24_m": 7,
+   "ch24": -4.1,
+   "ch7d": -6.4,
+   "ch30d": -48.0,
+   "ath_dd": -91.8
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "rank": 60,
+   "price": 4.05,
+   "mcap_m": 1119,
+   "vol24_m": 19,
+   "ch24": 2.5,
+   "ch7d": -9.3,
+   "ch30d": 24.0,
+   "ath_dd": -24.0
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "rank": 61,
+   "price": 1.552,
+   "mcap_m": 1101,
+   "vol24_m": 13,
+   "ch24": 1.6,
+   "ch7d": 12.2,
+   "ch30d": -4.6,
+   "ath_dd": -62.8,
+   "d1": {
+    "rsi": 52.6,
+    "trend": "range",
+    "atr%": 7.71,
+    "vol_x": 0.11,
+    "ema50": 1.633,
+    "ema200": 1.938,
+    "macd": "+",
+    "hi20": 1.807,
+    "lo20": 1.17
+   },
+   "h4": {
+    "rsi": 47.7,
+    "trend": "range",
+    "atr%": 2.93,
+    "vol_x": 0.17,
+    "ema20": 1.563,
+    "ema50": 1.534,
+    "macd": "-",
+    "hi20": 1.719,
+    "lo20": 1.478
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 3.2,
+    "perp_vol_m": 0.6,
+    "oi_ch%": -1.7,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "rank": 62,
+   "price": 0.04416,
+   "mcap_m": 1026,
+   "vol24_m": 34,
+   "ch24": -0.7,
+   "ch7d": 4.4,
+   "ch30d": 12.8,
+   "ath_dd": -56.2,
+   "d1": {
+    "rsi": 46.6,
+    "trend": "down",
+    "atr%": 9.41,
+    "vol_x": 0.37,
+    "ema50": 0.04941,
+    "ema200": 0.0596,
+    "macd": "+",
+    "hi20": 0.04979,
+    "lo20": 0.03926
+   },
+   "h4": {
+    "rsi": 49.4,
+    "trend": "down",
+    "atr%": 3.88,
+    "vol_x": 0.35,
+    "ema20": 0.04422,
+    "ema50": 0.04429,
+    "macd": "+",
+    "hi20": 0.04873,
+    "lo20": 0.04155
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 3.7,
+    "perp_vol_m": 1.0,
+    "oi_ch%": -2.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ASTER",
+   "name": "Aster",
+   "rank": 63,
+   "price": 0.4033,
+   "mcap_m": 1019,
+   "vol24_m": 63,
+   "ch24": 1.5,
+   "ch7d": 2.8,
+   "ch30d": -19.9,
+   "ath_dd": -83.3,
+   "d1": {
+    "rsi": 42.2,
+    "trend": "down",
+    "atr%": 6.2,
+    "vol_x": 0.1,
+    "ema50": 0.4758,
+    "ema200": 0.5965,
+    "macd": "+",
+    "hi20": 0.4243,
+    "lo20": 0.333
+   },
+   "h4": {
+    "rsi": 56.1,
+    "trend": "range",
+    "atr%": 2.02,
+    "vol_x": 0.46,
+    "ema20": 0.3983,
+    "ema50": 0.3975,
+    "macd": "+",
+    "hi20": 0.4138,
+    "lo20": 0.3808
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 8.6,
+    "perp_vol_m": 2.3,
+    "oi_ch%": -0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "rank": 64,
+   "price": 0.2589,
+   "mcap_m": 1000,
+   "vol24_m": 145,
+   "ch24": 6.4,
+   "ch7d": 32.9,
+   "ch30d": 7.9,
+   "ath_dd": -97.8,
+   "d1": {
+    "rsi": 58.3,
+    "trend": "range",
+    "atr%": 8.49,
+    "vol_x": 0.11,
+    "ema50": 0.2647,
+    "ema200": 0.3375,
+    "macd": "+",
+    "hi20": 0.2734,
+    "lo20": 0.1749
+   },
+   "h4": {
+    "rsi": 62.2,
+    "trend": "up",
+    "atr%": 3.79,
+    "vol_x": 0.27,
+    "ema20": 0.2475,
+    "ema50": 0.237,
+    "macd": "+",
+    "hi20": 0.2686,
+    "lo20": 0.2284
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 28.7,
+    "perp_vol_m": 12.3,
+    "oi_ch%": 4.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "rank": 65,
+   "price": 0.1086,
+   "mcap_m": 986,
+   "vol24_m": 54,
+   "ch24": -0.3,
+   "ch7d": 12.0,
+   "ch30d": 34.9,
+   "ath_dd": -97.0,
+   "d1": {
+    "rsi": 57.2,
+    "trend": "up",
+    "atr%": 9.47,
+    "vol_x": 0.05,
+    "ema50": 0.09733,
+    "ema200": 0.09857,
+    "macd": "+",
+    "hi20": 0.1405,
+    "lo20": 0.0893
+   },
+   "h4": {
+    "rsi": 57.2,
+    "trend": "up",
+    "atr%": 3.36,
+    "vol_x": 0.33,
+    "ema20": 0.1057,
+    "ema50": 0.1036,
+    "macd": "+",
+    "hi20": 0.1116,
+    "lo20": 0.0941
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 4.3,
+    "perp_vol_m": 1.4,
+    "oi_ch%": -0.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "rank": 66,
+   "price": 0.002802,
+   "mcap_m": 976,
+   "vol24_m": 113,
+   "ch24": 11.7,
+   "ch7d": 10.3,
+   "ch30d": 11.4,
+   "ath_dd": -68.2,
+   "d1": {
+    "rsi": 55.2,
+    "trend": "range",
+    "atr%": 8.5,
+    "vol_x": 0.2,
+    "ema50": 0.002892,
+    "ema200": 0.003088,
+    "macd": "+",
+    "hi20": 0.002936,
+    "lo20": 0.002041
+   },
+   "h4": {
+    "rsi": 58.8,
+    "trend": "up",
+    "atr%": 3.57,
+    "vol_x": 0.36,
+    "ema20": 0.002683,
+    "ema50": 0.002639,
+    "macd": "+",
+    "hi20": 0.00286,
+    "lo20": 0.002462
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 63.7,
+    "perp_vol_m": 28.4,
+    "oi_ch%": 0.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "DOT",
+   "name": "Polkadot",
+   "rank": 67,
+   "price": 0.559,
+   "mcap_m": 960,
+   "vol24_m": 46,
+   "ch24": 3.1,
+   "ch7d": 2.6,
+   "ch30d": -18.0,
+   "ath_dd": -99.0,
+   "d1": {
+    "rsi": 41.3,
+    "trend": "down",
+    "atr%": 7.01,
+    "vol_x": 0.07,
+    "ema50": 0.6664,
+    "ema200": 0.8865,
+    "macd": "+",
+    "hi20": 0.605,
+    "lo20": 0.46
+   },
+   "h4": {
+    "rsi": 51.4,
+    "trend": "range",
+    "atr%": 2.48,
+    "vol_x": 0.29,
+    "ema20": 0.5545,
+    "ema50": 0.5589,
+    "macd": "+",
+    "hi20": 0.583,
+    "lo20": 0.519
+   },
+   "perp": {
+    "funding8h%": 0.0018,
+    "oi_m": 4.1,
+    "perp_vol_m": 0.4,
+    "oi_ch%": 0.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ONDO",
+   "name": "Ondo",
+   "rank": 70,
+   "price": 0.1658,
+   "mcap_m": 808,
+   "vol24_m": 103,
+   "ch24": 7.2,
+   "ch7d": -19.7,
+   "ch30d": -42.6,
+   "ath_dd": -92.2,
+   "d1": {
+    "rsi": 29.8,
+    "trend": "down",
+    "atr%": 11.73,
+    "vol_x": 0.2,
+    "ema50": 0.2605,
+    "ema200": 0.3417,
+    "macd": "-",
+    "hi20": 0.2391,
+    "lo20": 0.1403
+   },
+   "h4": {
+    "rsi": 43.9,
+    "trend": "down",
+    "atr%": 4.51,
+    "vol_x": 0.19,
+    "ema20": 0.1667,
+    "ema50": 0.1839,
+    "macd": "+",
+    "hi20": 0.1928,
+    "lo20": 0.1403
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 12.3,
+    "perp_vol_m": 16.0,
+    "oi_ch%": 3.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ICP",
+   "name": "Internet Computer",
+   "rank": 69,
+   "price": 1.441,
+   "mcap_m": 807,
+   "vol24_m": 24,
+   "ch24": 0.4,
+   "ch7d": 3.1,
+   "ch30d": -30.6,
+   "ath_dd": -99.8,
+   "d1": {
+    "rsi": 37.7,
+    "trend": "down",
+    "atr%": 7.92,
+    "vol_x": 0.07,
+    "ema50": 1.85,
+    "ema200": 2.307,
+    "macd": "+",
+    "hi20": 1.688,
+    "lo20": 1.311
+   },
+   "h4": {
+    "rsi": 47.7,
+    "trend": "down",
+    "atr%": 2.29,
+    "vol_x": 0.23,
+    "ema20": 1.444,
+    "ema50": 1.464,
+    "macd": "cross_up",
+    "hi20": 1.521,
+    "lo20": 1.407
+   },
+   "perp": {
+    "funding8h%": -0.0089,
+    "oi_m": 1.5,
+    "perp_vol_m": 1.2,
+    "oi_ch%": 3.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ETC",
+   "name": "Ethereum Classic",
+   "rank": 71,
+   "price": 4.96,
+   "mcap_m": 789,
+   "vol24_m": 14,
+   "ch24": 0.6,
+   "ch7d": 9.9,
+   "ch30d": -15.2,
+   "ath_dd": -97.0,
+   "d1": {
+    "rsi": 47.6,
+    "trend": "range",
+    "atr%": 6.29,
+    "vol_x": 0.05,
+    "ema50": 5.518,
+    "ema200": 6.917,
+    "macd": "+",
+    "hi20": 5.25,
+    "lo20": 3.96
+   },
+   "h4": {
+    "rsi": 55.4,
+    "trend": "range",
+    "atr%": 2.1,
+    "vol_x": 0.24,
+    "ema20": 4.897,
+    "ema50": 4.852,
+    "macd": "+",
+    "hi20": 5.14,
+    "lo20": 4.7
+   },
+   "perp": {
+    "funding8h%": 0.0039,
+    "oi_m": 1.1,
+    "perp_vol_m": 0.2,
+    "oi_ch%": -6.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ARB",
+   "name": "Arbitrum",
+   "rank": 72,
+   "price": 0.1071,
+   "mcap_m": 776,
+   "vol24_m": 108,
+   "ch24": 4.4,
+   "ch7d": 6.3,
+   "ch30d": -6.6,
+   "ath_dd": -95.5,
+   "d1": {
+    "rsi": 47.1,
+    "trend": "range",
+    "atr%": 7.99,
+    "vol_x": 0.38,
+    "ema50": 0.1196,
+    "ema200": 0.1287,
+    "macd": "+",
+    "hi20": 0.1182,
+    "lo20": 0.0892
+   },
+   "h4": {
+    "rsi": 53.7,
+    "trend": "up",
+    "atr%": 2.97,
+    "vol_x": 2.48,
+    "ema20": 0.1057,
+    "ema50": 0.1053,
+    "macd": "+",
+    "hi20": 0.1115,
+    "lo20": 0.0993
+   },
+   "perp": {
+    "funding8h%": -0.0196,
+    "oi_m": 4.3,
+    "perp_vol_m": 1.3,
+    "oi_ch%": 1.6,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "BTW",
+   "name": "Bitway",
+   "rank": 74,
+   "price": 1.046,
+   "mcap_m": 752,
+   "vol24_m": 48,
+   "ch24": -7.2,
+   "ch7d": -71.4,
+   "ch30d": 46.0,
+   "ath_dd": -79.5
+  },
+  {
+   "symbol": "EURCV",
+   "name": "EUR CoinVertible",
+   "rank": 77,
+   "price": 1.068,
+   "mcap_m": 714,
+   "vol24_m": 20,
+   "ch24": -0.1,
+   "ch7d": 0.1,
+   "ch30d": -2.0,
+   "ath_dd": -12.3
+  },
+  {
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "rank": 79,
+   "price": 0.1945,
+   "mcap_m": 661,
+   "vol24_m": 30,
+   "ch24": 2.6,
+   "ch7d": 4.3,
+   "ch30d": -18.8,
+   "ath_dd": -90.3,
+   "d1": {
+    "rsi": 44.4,
+    "trend": "down",
+    "atr%": 8.13,
+    "vol_x": 0.06,
+    "ema50": 0.2212,
+    "ema200": 0.2332,
+    "macd": "+",
+    "hi20": 0.2196,
+    "lo20": 0.1681
+   },
+   "h4": {
+    "rsi": 53.1,
+    "trend": "range",
+    "atr%": 2.46,
+    "vol_x": 0.23,
+    "ema20": 0.1922,
+    "ema50": 0.1935,
+    "macd": "+",
+    "hi20": 0.2044,
+    "lo20": 0.1841
+   },
+   "perp": {
+    "funding8h%": -0.0233,
+    "oi_m": 6.1,
+    "perp_vol_m": 1.5,
+    "oi_ch%": 0.5,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "MNT",
+   "name": "Mantle",
+   "rank": 81,
+   "price": 0.1942,
+   "mcap_m": 644,
+   "vol24_m": 10,
+   "ch24": 0.4,
+   "ch7d": 0.1,
+   "ch30d": -50.8,
+   "ath_dd": -93.2,
+   "d1": {
+    "rsi": 24.6,
+    "trend": "down",
+    "atr%": 12.48,
+    "vol_x": 0.05,
+    "ema50": 0.3118,
+    "ema200": 0.4545,
+    "macd": "+",
+    "hi20": 0.32,
+    "lo20": 0.164
+   },
+   "h4": {
+    "rsi": 49.7,
+    "trend": "range",
+    "atr%": 3.24,
+    "vol_x": 0.2,
+    "ema20": 0.1932,
+    "ema50": 0.2015,
+    "macd": "+",
+    "hi20": 0.203,
+    "lo20": 0.1823
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.1,
+    "perp_vol_m": 0.4,
+    "oi_ch%": -0.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "rank": 82,
+   "price": 0.02295,
+   "mcap_m": 637,
+   "vol24_m": 6,
+   "ch24": 5.8,
+   "ch7d": 3.3,
+   "ch30d": -14.4,
+   "ath_dd": -89.0,
+   "d1": {
+    "rsi": 45.8,
+    "trend": "down",
+    "atr%": 7.37,
+    "vol_x": 0.06,
+    "ema50": 0.02587,
+    "ema200": 0.03034,
+    "macd": "+",
+    "hi20": 0.02927,
+    "lo20": 0.01956
+   },
+   "h4": {
+    "rsi": 61.0,
+    "trend": "range",
+    "atr%": 2.54,
+    "vol_x": 0.16,
+    "ema20": 0.02212,
+    "ema50": 0.02219,
+    "macd": "+",
+    "hi20": 0.02306,
+    "lo20": 0.02051
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2.6,
+    "perp_vol_m": 0.4,
+    "oi_ch%": 1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "rank": 84,
+   "price": 0.03703,
+   "mcap_m": 614,
+   "vol24_m": 9,
+   "ch24": -2.1,
+   "ch7d": 9.9,
+   "ch30d": -23.8,
+   "ath_dd": -68.8,
+   "d1": {
+    "rsi": 42.4,
+    "trend": "range",
+    "atr%": 9.84,
+    "vol_x": 0.13,
+    "ema50": 0.04139,
+    "ema200": 0.03585,
+    "macd": "+",
+    "hi20": 0.04749,
+    "lo20": 0.03187
+   },
+   "h4": {
+    "rsi": 46.2,
+    "trend": "down",
+    "atr%": 3.71,
+    "vol_x": 0.16,
+    "ema20": 0.03772,
+    "ema50": 0.03796,
+    "macd": "-",
+    "hi20": 0.04138,
+    "lo20": 0.03586
+   }
+  },
+  {
+   "symbol": "POL",
+   "name": "POL (ex-MATIC)",
+   "rank": 85,
+   "price": 0.05665,
+   "mcap_m": 600,
+   "vol24_m": 27,
+   "ch24": 1.1,
+   "ch7d": -3.1,
+   "ch30d": -26.8,
+   "ath_dd": -95.6,
+   "d1": {
+    "rsi": 32.3,
+    "trend": "down",
+    "atr%": 5.87,
+    "vol_x": 0.06,
+    "ema50": 0.07002,
+    "ema200": 0.08328,
+    "macd": "+",
+    "hi20": 0.06531,
+    "lo20": 0.05326
+   },
+   "h4": {
+    "rsi": 47.7,
+    "trend": "down",
+    "atr%": 2.1,
+    "vol_x": 0.15,
+    "ema20": 0.05667,
+    "ema50": 0.05793,
+    "macd": "+",
+    "hi20": 0.0588,
+    "lo20": 0.05326
+   },
+   "perp": {
+    "funding8h%": -0.0129,
+    "oi_m": 2.4,
+    "perp_vol_m": 0.4,
+    "oi_ch%": -1.7,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "PEARL",
+   "name": "Pearl",
+   "rank": 86,
+   "price": 1.41,
+   "mcap_m": 587,
+   "vol24_m": 8,
+   "ch24": -4.8,
+   "ch7d": -12.9,
+   "ch30d": -36.5,
+   "ath_dd": -43.3
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "rank": 87,
+   "price": 2.319,
+   "mcap_m": 580,
+   "vol24_m": 31,
+   "ch24": 6.0,
+   "ch7d": -6.4,
+   "ch30d": -3.5,
+   "ath_dd": -70.5,
+   "d1": {
+    "rsi": 48.3,
+    "trend": "down",
+    "atr%": 10.03,
+    "vol_x": 0.13,
+    "ema50": 2.544,
+    "ema200": 2.677,
+    "macd": "+",
+    "hi20": 2.67,
+    "lo20": 1.754
+   },
+   "h4": {
+    "rsi": 48.3,
+    "trend": "range",
+    "atr%": 3.6,
+    "vol_x": 0.2,
+    "ema20": 2.323,
+    "ema50": 2.332,
+    "macd": "cross_up",
+    "hi20": 2.509,
+    "lo20": 2.14
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 62.9,
+    "perp_vol_m": 13.5,
+    "oi_ch%": 1.7,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "RENDER",
+   "name": "Render",
+   "rank": 88,
+   "price": 1.04,
+   "mcap_m": 578,
+   "vol24_m": 20,
+   "ch24": 4.3,
+   "ch7d": 4.0,
+   "ch30d": -19.6,
+   "ath_dd": -92.3,
+   "d1": {
+    "rsi": 41.7,
+    "trend": "down",
+    "atr%": 7.05,
+    "vol_x": 0.11,
+    "ema50": 1.231,
+    "ema200": 1.502,
+    "macd": "+",
+    "hi20": 1.143,
+    "lo20": 0.945
+   },
+   "h4": {
+    "rsi": 54.8,
+    "trend": "range",
+    "atr%": 2.38,
+    "vol_x": 0.27,
+    "ema20": 1.023,
+    "ema50": 1.033,
+    "macd": "+",
+    "hi20": 1.075,
+    "lo20": 0.97
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.1,
+    "perp_vol_m": 0.3,
+    "oi_ch%": -0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "XDC",
+   "name": "XDC Network",
+   "rank": 89,
+   "price": 0.02486,
+   "mcap_m": 561,
+   "vol24_m": 6,
+   "ch24": 1.4,
+   "ch7d": 2.8,
+   "ch30d": -5.4,
+   "ath_dd": -87.1
+  },
+  {
+   "symbol": "BDX",
+   "name": "Beldex",
+   "rank": 90,
+   "price": 0.06923,
+   "mcap_m": 545,
+   "vol24_m": 8,
+   "ch24": 3.0,
+   "ch7d": 0.6,
+   "ch30d": 0.2,
+   "ath_dd": -84.6
+  },
+  {
+   "symbol": "币安人生",
+   "name": "币安人生 (BinanceLife)",
+   "rank": 92,
+   "price": 0.5325,
+   "mcap_m": 532,
+   "vol24_m": 7,
+   "ch24": 3.5,
+   "ch7d": 13.5,
+   "ch30d": 13.7,
+   "ath_dd": -40.5,
+   "d1": {
+    "rsi": 65.1,
+    "trend": "up",
+    "atr%": 6.68,
+    "vol_x": 0.63,
+    "ema50": 0.485,
+    "ema200": 0.5028,
+    "macd": "+",
+    "hi20": 0.556,
+    "lo20": 0.4
+   },
+   "h4": {
+    "rsi": 58.3,
+    "trend": "up",
+    "atr%": 3.0,
+    "vol_x": 0.52,
+    "ema20": 0.5184,
+    "ema50": 0.5031,
+    "macd": "+",
+    "hi20": 0.556,
+    "lo20": 0.4875
+   }
+  },
+  {
+   "symbol": "EURC",
+   "name": "EURC",
+   "rank": 93,
+   "price": 1.068,
+   "mcap_m": 521,
+   "vol24_m": 21,
+   "ch24": 0.1,
+   "ch7d": 0.0,
+   "ch30d": -2.0,
+   "ath_dd": -21.0
+  },
+  {
+   "symbol": "ATOM",
+   "name": "Cosmos Hub",
+   "rank": 94,
+   "price": 0.949,
+   "mcap_m": 520,
+   "vol24_m": 18,
+   "ch24": -2.4,
+   "ch7d": 1.8,
+   "ch30d": -27.2,
+   "ath_dd": -97.8,
+   "d1": {
+    "rsi": 39.3,
+    "trend": "down",
+    "atr%": 6.36,
+    "vol_x": 0.09,
+    "ema50": 1.142,
+    "ema200": 1.481,
+    "macd": "+",
+    "hi20": 1.103,
+    "lo20": 0.885
+   },
+   "h4": {
+    "rsi": 52.8,
+    "trend": "range",
+    "atr%": 2.37,
+    "vol_x": 0.24,
+    "ema20": 0.9421,
+    "ema50": 0.9486,
+    "macd": "+",
+    "hi20": 0.99,
+    "lo20": 0.885
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2.2,
+    "perp_vol_m": 0.5,
+    "oi_ch%": 3.6,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "INJ",
+   "name": "Injective",
+   "rank": 96,
+   "price": 5.034,
+   "mcap_m": 505,
+   "vol24_m": 67,
+   "ch24": 2.0,
+   "ch7d": 3.3,
+   "ch30d": -19.0,
+   "ath_dd": -90.4,
+   "d1": {
+    "rsi": 43.5,
+    "trend": "down",
+    "atr%": 7.93,
+    "vol_x": 0.1,
+    "ema50": 5.796,
+    "ema200": 6.035,
+    "macd": "+",
+    "hi20": 5.596,
+    "lo20": 4.411
+   },
+   "h4": {
+    "rsi": 54.6,
+    "trend": "range",
+    "atr%": 2.85,
+    "vol_x": 0.37,
+    "ema20": 4.958,
+    "ema50": 4.952,
+    "macd": "+",
+    "hi20": 5.192,
+    "lo20": 4.753
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 3.2,
+    "perp_vol_m": 0.9,
+    "oi_ch%": 3.7,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "CAKE",
+   "name": "PancakeSwap",
+   "rank": 99,
+   "price": 1.46,
+   "mcap_m": 462,
+   "vol24_m": 24,
+   "ch24": 1.1,
+   "ch7d": 5.8,
+   "ch30d": -6.7,
+   "ath_dd": -96.7,
+   "d1": {
+    "rsi": 51.4,
+    "trend": "range",
+    "atr%": 4.78,
+    "vol_x": 0.11,
+    "ema50": 1.553,
+    "ema200": 1.702,
+    "macd": "+",
+    "hi20": 1.49,
+    "lo20": 1.176
+   },
+   "h4": {
+    "rsi": 59.1,
+    "trend": "up",
+    "atr%": 1.58,
+    "vol_x": 0.85,
+    "ema20": 1.437,
+    "ema50": 1.42,
+    "macd": "+",
+    "hi20": 1.49,
+    "lo20": 1.387
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 0.9,
+    "perp_vol_m": 0.2,
+    "oi_ch%": 2.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "rank": 100,
+   "price": 0.05536,
+   "mcap_m": 449,
+   "vol24_m": 140,
+   "ch24": 3.0,
+   "ch7d": 46.6,
+   "ch30d": 77.8,
+   "ath_dd": -98.7,
+   "d1": {
+    "rsi": 60.9,
+    "trend": "up",
+    "atr%": 13.8,
+    "vol_x": 0.09,
+    "ema50": 0.04315,
+    "ema200": 0.04027,
+    "macd": "+",
+    "hi20": 0.073,
+    "lo20": 0.032
+   },
+   "h4": {
+    "rsi": 58.3,
+    "trend": "up",
+    "atr%": 5.89,
+    "vol_x": 0.38,
+    "ema20": 0.05241,
+    "ema50": 0.04887,
+    "macd": "+",
+    "hi20": 0.0579,
+    "lo20": 0.04563
+   },
+   "perp": {
+    "funding8h%": 0.0068,
+    "oi_m": 20.5,
+    "perp_vol_m": 12.1,
+    "oi_ch%": -1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ZRO",
+   "name": "LayerZero",
+   "rank": 101,
+   "price": 0.617,
+   "mcap_m": 404,
+   "vol24_m": 35,
+   "ch24": -0.6,
+   "ch7d": -5.8,
+   "ch30d": -45.2,
+   "ath_dd": -91.8,
+   "d1": {
+    "rsi": 33.2,
+    "trend": "down",
+    "atr%": 12.77,
+    "vol_x": 0.07,
+    "ema50": 0.9691,
+    "ema200": 1.2,
+    "macd": "+",
+    "hi20": 0.755,
+    "lo20": 0.584
+   },
+   "h4": {
+    "rsi": 40.2,
+    "trend": "down",
+    "atr%": 3.47,
+    "vol_x": 0.25,
+    "ema20": 0.6368,
+    "ema50": 0.6549,
+    "macd": "-",
+    "hi20": 0.69,
+    "lo20": 0.601
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 16.3,
+    "perp_vol_m": 1.5,
+    "oi_ch%": 0.8,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "FIL",
+   "name": "Filecoin",
+   "rank": 103,
+   "price": 0.4455,
+   "mcap_m": 384,
+   "vol24_m": 29,
+   "ch24": 0.2,
+   "ch7d": 9.7,
+   "ch30d": -20.4,
+   "ath_dd": -99.8,
+   "d1": {
+    "rsi": 45.3,
+    "trend": "down",
+    "atr%": 8.34,
+    "vol_x": 0.09,
+    "ema50": 0.5416,
+    "ema200": 0.744,
+    "macd": "+",
+    "hi20": 0.4827,
+    "lo20": 0.3666
+   },
+   "h4": {
+    "rsi": 52.4,
+    "trend": "range",
+    "atr%": 2.75,
+    "vol_x": 0.4,
+    "ema20": 0.4425,
+    "ema50": 0.4359,
+    "macd": "-",
+    "hi20": 0.4703,
+    "lo20": 0.4172
+   },
+   "perp": {
+    "funding8h%": -0.0097,
+    "oi_m": 2.8,
+    "perp_vol_m": 0.4,
+    "oi_ch%": 1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "BTT",
+   "name": "BitTorrent",
+   "rank": 104,
+   "price": 3.961e-07,
+   "mcap_m": 384,
+   "vol24_m": 20,
+   "ch24": 0.5,
+   "ch7d": 6.4,
+   "ch30d": 32.5,
+   "ath_dd": -88.5
+  },
+  {
+   "symbol": "DASH",
+   "name": "Dash",
+   "rank": 105,
+   "price": 29.09,
+   "mcap_m": 374,
+   "vol24_m": 24,
+   "ch24": 0.9,
+   "ch7d": 7.3,
+   "ch30d": -18.6,
+   "ath_dd": -98.1,
+   "d1": {
+    "rsi": 44.2,
+    "trend": "down",
+    "atr%": 7.08,
+    "vol_x": 0.13,
+    "ema50": 34.16,
+    "ema200": 40.87,
+    "macd": "+",
+    "hi20": 31.15,
+    "lo20": 25.47
+   },
+   "h4": {
+    "rsi": 55.6,
+    "trend": "range",
+    "atr%": 2.51,
+    "vol_x": 0.4,
+    "ema20": 28.67,
+    "ema50": 28.51,
+    "macd": "+",
+    "hi20": 31.15,
+    "lo20": 27.16
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.2,
+    "perp_vol_m": 0.3,
+    "oi_ch%": -1.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "APEPE",
+   "name": "Ape and Pepe",
+   "rank": 106,
+   "price": 1.78e-06,
+   "mcap_m": 373,
+   "vol24_m": 13,
+   "ch24": -4.7,
+   "ch7d": 3.4,
+   "ch30d": 27.7,
+   "ath_dd": -74.2
+  },
+  {
+   "symbol": "ETHFI",
+   "name": "Ether.fi",
+   "rank": 108,
+   "price": 0.3564,
+   "mcap_m": 356,
+   "vol24_m": 19,
+   "ch24": 7.5,
+   "ch7d": -1.3,
+   "ch30d": -26.5,
+   "ath_dd": -95.8,
+   "d1": {
+    "rsi": 40.2,
+    "trend": "down",
+    "atr%": 8.7,
+    "vol_x": 0.13,
+    "ema50": 0.4367,
+    "ema200": 0.4917,
+    "macd": "+",
+    "hi20": 0.3977,
+    "lo20": 0.3241
+   },
+   "h4": {
+    "rsi": 49.1,
+    "trend": "range",
+    "atr%": 3.14,
+    "vol_x": 0.5,
+    "ema20": 0.3557,
+    "ema50": 0.3611,
+    "macd": "+",
+    "hi20": 0.3816,
+    "lo20": 0.33
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 7.8,
+    "perp_vol_m": 0.9,
+    "oi_ch%": -0.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "KCS",
+   "name": "KuCoin",
+   "rank": 109,
+   "price": 2.54,
+   "mcap_m": 354,
+   "vol24_m": 11,
+   "ch24": 0.8,
+   "ch7d": -14.2,
+   "ch30d": -57.2,
+   "ath_dd": -91.2
+  },
+  {
+   "symbol": "DRV",
+   "name": "Derive",
+   "rank": 111,
+   "price": 0.327,
+   "mcap_m": 348,
+   "vol24_m": 7,
+   "ch24": 6.5,
+   "ch7d": 3.9,
+   "ch30d": -2.7,
+   "ath_dd": -42.6
+  },
+  {
+   "symbol": "STX",
+   "name": "Stacks",
+   "rank": 112,
+   "price": 0.1828,
+   "mcap_m": 345,
+   "vol24_m": 7,
+   "ch24": -0.0,
+   "ch7d": 5.7,
+   "ch30d": -30.2,
+   "ath_dd": -95.3,
+   "d1": {
+    "rsi": 37.7,
+    "trend": "down",
+    "atr%": 9.56,
+    "vol_x": 0.1,
+    "ema50": 0.2338,
+    "ema200": 0.2512,
+    "macd": "+",
+    "hi20": 0.2234,
+    "lo20": 0.1656
+   },
+   "h4": {
+    "rsi": 48.1,
+    "trend": "down",
+    "atr%": 3.22,
+    "vol_x": 0.41,
+    "ema20": 0.1834,
+    "ema50": 0.1872,
+    "macd": "cross_up",
+    "hi20": 0.1979,
+    "lo20": 0.169
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.3,
+    "perp_vol_m": 0.3,
+    "oi_ch%": -2.1,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "RAY",
+   "name": "Raydium",
+   "rank": 113,
+   "price": 1.25,
+   "mcap_m": 338,
+   "vol24_m": 10,
+   "ch24": 4.5,
+   "ch7d": 10.7,
+   "ch30d": -5.7,
+   "ath_dd": -92.6,
+   "d1": {
+    "rsi": 51.0,
+    "trend": "range",
+    "atr%": 7.17,
+    "vol_x": 0.03,
+    "ema50": 1.321,
+    "ema200": 1.244,
+    "macd": "+",
+    "hi20": 1.322,
+    "lo20": 0.986
+   },
+   "h4": {
+    "rsi": 58.4,
+    "trend": "up",
+    "atr%": 2.31,
+    "vol_x": 0.13,
+    "ema20": 1.223,
+    "ema50": 1.21,
+    "macd": "+",
+    "hi20": 1.287,
+    "lo20": 1.177
+   }
+  },
+  {
+   "symbol": "PYTH",
+   "name": "Pyth Network",
+   "rank": 115,
+   "price": 0.04134,
+   "mcap_m": 326,
+   "vol24_m": 7,
+   "ch24": 2.1,
+   "ch7d": 1.7,
+   "ch30d": -18.7,
+   "ath_dd": -96.5,
+   "d1": {
+    "rsi": 43.5,
+    "trend": "down",
+    "atr%": 8.49,
+    "vol_x": 0.05,
+    "ema50": 0.0484,
+    "ema200": 0.05204,
+    "macd": "+",
+    "hi20": 0.0462,
+    "lo20": 0.03575
+   },
+   "h4": {
+    "rsi": 50.6,
+    "trend": "range",
+    "atr%": 2.67,
+    "vol_x": 0.27,
+    "ema20": 0.04116,
+    "ema50": 0.04145,
+    "macd": "+",
+    "hi20": 0.0432,
+    "lo20": 0.03904
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2.0,
+    "perp_vol_m": 0.2,
+    "oi_ch%": -1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "APT",
+   "name": "Aptos",
+   "rank": 117,
+   "price": 0.3448,
+   "mcap_m": 309,
+   "vol24_m": 15,
+   "ch24": 1.2,
+   "ch7d": 4.9,
+   "ch30d": -10.1,
+   "ath_dd": -98.3,
+   "d1": {
+    "rsi": 42.3,
+    "trend": "down",
+    "atr%": 7.53,
+    "vol_x": 0.04,
+    "ema50": 0.4196,
+    "ema200": 0.5998,
+    "macd": "+",
+    "hi20": 0.3892,
+    "lo20": 0.2895
+   },
+   "h4": {
+    "rsi": 48.0,
+    "trend": "down",
+    "atr%": 2.33,
+    "vol_x": 0.25,
+    "ema20": 0.3459,
+    "ema50": 0.3469,
+    "macd": "+",
+    "hi20": 0.3606,
+    "lo20": 0.3318
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.7,
+    "perp_vol_m": 0.6,
+    "oi_ch%": -0.7,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "ADI",
+   "name": "ADI",
+   "rank": 118,
+   "price": 6.95,
+   "mcap_m": 304,
+   "vol24_m": 6,
+   "ch24": 0.3,
+   "ch7d": 0.3,
+   "ch30d": -3.4,
+   "ath_dd": -21.8
+  },
+  {
+   "symbol": "AERO",
+   "name": "Aero",
+   "rank": 119,
+   "price": 0.3801,
+   "mcap_m": 303,
+   "vol24_m": 24,
+   "ch24": 1.3,
+   "ch7d": 14.8,
+   "ch30d": -6.8,
+   "ath_dd": -51.5,
+   "d1": {
+    "rsi": 50.1,
+    "trend": "range",
+    "atr%": 7.67,
+    "vol_x": 0.1,
+    "ema50": 0.4258,
+    "ema200": null,
+    "macd": "+",
+    "hi20": 0.4311,
+    "lo20": 0.2784
+   },
+   "h4": {
+    "rsi": 48.8,
+    "trend": "range",
+    "atr%": 2.8,
+    "vol_x": 0.36,
+    "ema20": 0.3822,
+    "ema50": 0.3747,
+    "macd": "-",
+    "hi20": 0.4114,
+    "lo20": 0.371
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 6.1,
+    "perp_vol_m": 1.4,
+    "oi_ch%": 0.3,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "BSV",
+   "name": "Bitcoin SV",
+   "rank": 121,
+   "price": 14.02,
+   "mcap_m": 283,
+   "vol24_m": 6,
+   "ch24": 2.0,
+   "ch7d": 0.7,
+   "ch30d": -0.8,
+   "ath_dd": -97.1,
+   "d1": {
+    "rsi": 49.3,
+    "trend": "range",
+    "atr%": 6.49,
+    "vol_x": 0.06,
+    "ema50": 14.63,
+    "ema200": 15.44,
+    "macd": "+",
+    "hi20": 16.42,
+    "lo20": 10.99
+   },
+   "h4": {
+    "rsi": 56.0,
+    "trend": "range",
+    "atr%": 2.07,
+    "vol_x": 0.03,
+    "ema20": 13.84,
+    "ema50": 13.85,
+    "macd": "+",
+    "hi20": 14.72,
+    "lo20": 13.19
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 0.7,
+    "perp_vol_m": 0.1,
+    "oi_ch%": 0.6,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "TRUMP",
+   "name": "Official Trump",
+   "rank": 122,
+   "price": 0.762,
+   "mcap_m": 281,
+   "vol24_m": 58,
+   "ch24": 0.8,
+   "ch7d": -6.9,
+   "ch30d": -12.4,
+   "ath_dd": -99.0,
+   "d1": {
+    "rsi": 44.0,
+    "trend": "down",
+    "atr%": 9.16,
+    "vol_x": 0.04,
+    "ema50": 0.9409,
+    "ema200": 1.474,
+    "macd": "+",
+    "hi20": 0.86,
+    "lo20": 0.663
+   },
+   "h4": {
+    "rsi": 54.5,
+    "trend": "range",
+    "atr%": 2.59,
+    "vol_x": 0.26,
+    "ema20": 0.7506,
+    "ema50": 0.7546,
+    "macd": "+",
+    "hi20": 0.778,
+    "lo20": 0.698
+   },
+   "perp": {
+    "funding8h%": -0.0466,
+    "oi_m": 8.9,
+    "perp_vol_m": 1.8,
+    "oi_ch%": -1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SUN",
+   "name": "Sun Token",
+   "rank": 127,
+   "price": 0.01311,
+   "mcap_m": 252,
+   "vol24_m": 9,
+   "ch24": 0.1,
+   "ch7d": 0.4,
+   "ch30d": -11.2,
+   "ath_dd": -100.0,
+   "d1": {
+    "rsi": 40.5,
+    "trend": "down",
+    "atr%": 1.55,
+    "vol_x": 0.14,
+    "ema50": 0.01398,
+    "ema200": 0.01615,
+    "macd": "+",
+    "hi20": 0.01329,
+    "lo20": 0.01246
+   },
+   "h4": {
+    "rsi": 59.1,
+    "trend": "range",
+    "atr%": 0.54,
+    "vol_x": 0.9,
+    "ema20": 0.01305,
+    "ema50": 0.01306,
+    "macd": "+",
+    "hi20": 0.01319,
+    "lo20": 0.01284
+   }
+  },
+  {
+   "symbol": "TIA",
+   "name": "Celestia",
+   "rank": 130,
+   "price": 0.2386,
+   "mcap_m": 239,
+   "vol24_m": 15,
+   "ch24": 3.3,
+   "ch7d": 0.9,
+   "ch30d": -29.8,
+   "ath_dd": -98.9,
+   "d1": {
+    "rsi": 37.9,
+    "trend": "down",
+    "atr%": 9.28,
+    "vol_x": 0.06,
+    "ema50": 0.3077,
+    "ema200": 0.3756,
+    "macd": "+",
+    "hi20": 0.2646,
+    "lo20": 0.2145
+   },
+   "h4": {
+    "rsi": 51.2,
+    "trend": "range",
+    "atr%": 2.81,
+    "vol_x": 0.35,
+    "ema20": 0.2368,
+    "ema50": 0.2398,
+    "macd": "+",
+    "hi20": 0.2495,
+    "lo20": 0.2224
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2.9,
+    "perp_vol_m": 0.2,
+    "oi_ch%": -0.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "MON",
+   "name": "Monad",
+   "rank": 132,
+   "price": 0.008576,
+   "mcap_m": 232,
+   "vol24_m": 26,
+   "ch24": 4.6,
+   "ch7d": 17.3,
+   "ch30d": -33.5,
+   "ath_dd": -82.4,
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 21.4,
+    "perp_vol_m": 3.8,
+    "oi_ch%": 1.7,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "GRASS",
+   "name": "Grass",
+   "rank": 134,
+   "price": 0.3063,
+   "mcap_m": 225,
+   "vol24_m": 10,
+   "ch24": 1.7,
+   "ch7d": 4.6,
+   "ch30d": -20.1,
+   "ath_dd": -92.1,
+   "d1": {
+    "rsi": 45.2,
+    "trend": "down",
+    "atr%": 9.65,
+    "vol_x": 0.05,
+    "ema50": 0.3658,
+    "ema200": 0.4129,
+    "macd": "+",
+    "hi20": 0.341,
+    "lo20": 0.234
+   },
+   "h4": {
+    "rsi": 50.7,
+    "trend": "range",
+    "atr%": 2.97,
+    "vol_x": 0.19,
+    "ema20": 0.3056,
+    "ema50": 0.3051,
+    "macd": "+",
+    "hi20": 0.3318,
+    "lo20": 0.2908
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 5.5,
+    "perp_vol_m": 0.4,
+    "oi_ch%": -1.9,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "CRV",
+   "name": "Curve DAO",
+   "rank": 138,
+   "price": 0.1326,
+   "mcap_m": 212,
+   "vol24_m": 20,
+   "ch24": 1.1,
+   "ch7d": 4.8,
+   "ch30d": -26.3,
+   "ath_dd": -99.1,
+   "d1": {
+    "rsi": 39.2,
+    "trend": "down",
+    "atr%": 7.71,
+    "vol_x": 0.06,
+    "ema50": 0.1758,
+    "ema200": 0.24,
+    "macd": "+",
+    "hi20": 0.1404,
+    "lo20": 0.1144
+   },
+   "h4": {
+    "rsi": 53.1,
+    "trend": "range",
+    "atr%": 2.31,
+    "vol_x": 0.35,
+    "ema20": 0.1315,
+    "ema50": 0.1309,
+    "macd": "+",
+    "hi20": 0.1404,
+    "lo20": 0.1264
+   },
+   "perp": {
+    "funding8h%": -0.0189,
+    "oi_m": 2.5,
+    "perp_vol_m": 1.1,
+    "oi_ch%": -1.5,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "VIRTUAL",
+   "name": "Virtuals Protocol",
+   "rank": 139,
+   "price": 0.3155,
+   "mcap_m": 208,
+   "vol24_m": 28,
+   "ch24": 8.5,
+   "ch7d": 20.9,
+   "ch30d": -15.6,
+   "ath_dd": -93.8,
+   "d1": {
+    "rsi": 50.6,
+    "trend": "range",
+    "atr%": 7.94,
+    "vol_x": 0.21,
+    "ema50": 0.3707,
+    "ema200": 0.5432,
+    "macd": "+",
+    "hi20": 0.3353,
+    "lo20": 0.2385
+   },
+   "h4": {
+    "rsi": 66.2,
+    "trend": "up",
+    "atr%": 2.9,
+    "vol_x": 0.47,
+    "ema20": 0.2996,
+    "ema50": 0.2917,
+    "macd": "+",
+    "hi20": 0.3162,
+    "lo20": 0.2779
+   },
+   "perp": {
+    "funding8h%": -0.0168,
+    "oi_m": 1.8,
+    "perp_vol_m": 0.4,
+    "oi_ch%": 1.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SEI",
+   "name": "Sei",
+   "rank": 140,
+   "price": 0.03075,
+   "mcap_m": 207,
+   "vol24_m": 17,
+   "ch24": 2.0,
+   "ch7d": 4.0,
+   "ch30d": -9.7,
+   "ath_dd": -97.3,
+   "d1": {
+    "rsi": 44.3,
+    "trend": "down",
+    "atr%": 6.78,
+    "vol_x": 0.08,
+    "ema50": 0.03601,
+    "ema200": 0.04685,
+    "macd": "+",
+    "hi20": 0.03263,
+    "lo20": 0.02649
+   },
+   "h4": {
+    "rsi": 55.2,
+    "trend": "range",
+    "atr%": 2.18,
+    "vol_x": 0.41,
+    "ema20": 0.03036,
+    "ema50": 0.03028,
+    "macd": "+",
+    "hi20": 0.03221,
+    "lo20": 0.02905
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 1.2,
+    "perp_vol_m": 0.2,
+    "oi_ch%": 1.4,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "LUNC",
+   "name": "Terra Luna Classic",
+   "rank": 143,
+   "price": 3.662e-05,
+   "mcap_m": 203,
+   "vol24_m": 5,
+   "ch24": 0.2,
+   "ch7d": 1.1,
+   "ch30d": -14.7,
+   "ath_dd": -100.0,
+   "d1": {
+    "rsi": 44.0,
+    "trend": "down",
+    "atr%": 6.57,
+    "vol_x": 0.09,
+    "ema50": 4e-05,
+    "ema200": 5.017e-05,
+    "macd": "+",
+    "hi20": 4.074e-05,
+    "lo20": 3.388e-05
+   },
+   "h4": {
+    "rsi": 51.2,
+    "trend": "range",
+    "atr%": 2.07,
+    "vol_x": 0.34,
+    "ema20": 3.642e-05,
+    "ema50": 3.679e-05,
+    "macd": "+",
+    "hi20": 3.804e-05,
+    "lo20": 3.495e-05
+   },
+   "perp": {
+    "funding8h%": -0.012,
+    "oi_m": 0.6,
+    "perp_vol_m": 0.1,
+    "oi_ch%": 1.0,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "SENT",
+   "name": "Sentient",
+   "rank": 145,
+   "price": 0.02725,
+   "mcap_m": 197,
+   "vol24_m": 7,
+   "ch24": 1.8,
+   "ch7d": 1.7,
+   "ch30d": 36.3,
+   "ath_dd": -43.4,
+   "d1": {
+    "rsi": 58.8,
+    "trend": "up",
+    "atr%": 8.65,
+    "vol_x": 0.05,
+    "ema50": 0.02328,
+    "ema200": 0.01921,
+    "macd": "+",
+    "hi20": 0.0284,
+    "lo20": 0.0192
+   },
+   "h4": {
+    "rsi": 59.9,
+    "trend": "up",
+    "atr%": 3.13,
+    "vol_x": 0.31,
+    "ema20": 0.02623,
+    "ema50": 0.0259,
+    "macd": "+",
+    "hi20": 0.02755,
+    "lo20": 0.02387
+   }
+  },
+  {
+   "symbol": "BEAM",
+   "name": "Beam",
+   "rank": 146,
+   "price": 0.003418,
+   "mcap_m": 196,
+   "vol24_m": 5,
+   "ch24": -2.6,
+   "ch7d": -1.3,
+   "ch30d": -1.0,
+   "ath_dd": -92.3
+  },
+  {
+   "symbol": "PENGU",
+   "name": "Pudgy Penguins",
+   "rank": 147,
+   "price": 0.003299,
+   "mcap_m": 193,
+   "vol24_m": 20,
+   "ch24": 6.1,
+   "ch7d": 3.0,
+   "ch30d": -26.2,
+   "ath_dd": -95.2,
+   "d1": {
+    "rsi": 38.2,
+    "trend": "down",
+    "atr%": 7.68,
+    "vol_x": 0.14,
+    "ema50": 0.004349,
+    "ema200": 0.006391,
+    "macd": "+",
+    "hi20": 0.003627,
+    "lo20": 0.002925
+   },
+   "h4": {
+    "rsi": 57.9,
+    "trend": "range",
+    "atr%": 2.49,
+    "vol_x": 0.75,
+    "ema20": 0.003214,
+    "ema50": 0.003238,
+    "macd": "+",
+    "hi20": 0.003337,
+    "lo20": 0.003017
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2.1,
+    "perp_vol_m": 0.4,
+    "oi_ch%": 3.2,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "FET",
+   "name": "Artificial Superintelligence Alliance",
+   "rank": 148,
+   "price": 0.0808,
+   "mcap_m": 186,
+   "vol24_m": 38,
+   "ch24": 0.8,
+   "ch7d": -3.7,
+   "ch30d": -25.7,
+   "ath_dd": -97.7,
+   "d1": {
+    "rsi": 34.1,
+    "trend": "down",
+    "atr%": 9.53,
+    "vol_x": 0.07,
+    "ema50": 0.1107,
+    "ema200": 0.1533,
+    "macd": "+",
+    "hi20": 0.1004,
+    "lo20": 0.0768
+   },
+   "h4": {
+    "rsi": 47.9,
+    "trend": "down",
+    "atr%": 3.08,
+    "vol_x": 0.35,
+    "ema20": 0.08087,
+    "ema50": 0.08307,
+    "macd": "+",
+    "hi20": 0.0842,
+    "lo20": 0.0768
+   },
+   "perp": {
+    "funding8h%": 0.01,
+    "oi_m": 2.6,
+    "perp_vol_m": 2.3,
+    "oi_ch%": 3.1,
+    "oi_ch_hours": 7.2
+   }
+  },
+  {
+   "symbol": "KITE",
+   "name": "Kite",
+   "rank": 149,
+   "price": 0.0623,
+   "mcap_m": 186,
+   "vol24_m": 7,
+   "ch24": 4.3,
+   "ch7d": 4.8,
+   "ch30d": -55.8,
+   "ath_dd": -80.5,
+   "d1": {
+    "rsi": 34.1,
+    "trend": "down",
+    "atr%": 12.6,
+    "vol_x": 0.08,
+    "ema50": 0.09642,
+    "ema200": 0.1295,
+    "macd": "cross_up",
+    "hi20": 0.1219,
+    "lo20": 0.0562
+   },
+   "h4": {
+    "rsi": 57.3,
+    "trend": "range",
+    "atr%": 2.77,
+    "vol_x": 0.65,
+    "ema20": 0.06049,
+    "ema50": 0.06378,
+    "macd": "+",
+    "hi20": 0.063,
+    "lo20": 0.0563
+   }
+  },
+  {
+   "symbol": "PI",
+   "name": "Pi Network",
+   "rank": 83,
+   "price": 0.0545,
+   "mcap_m": 629,
+   "vol24_m": 2,
+   "ch24": 3.6,
+   "ch7d": 4.4,
+   "ch30d": -5.8,
+   "ath_dd": -98.2
+  }
+ ],
+ "news": [
+  {
+   "src": "coindesk.com",
+   "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+   "time": "12-24 05:59"
+  },
+  {
+   "src": "coindesk.com",
+   "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+   "time": "12-24 05:28"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "time": "12-24 04:27"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "time": "12-24 02:53"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "time": "12-24 01:28"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "5 unsettling ways AI could change privacy forever",
+   "time": "12-24 00:20"
+  },
+  {
+   "src": "theblock.co",
+   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+   "time": "12-23 23:31"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+   "time": "12-23 23:15"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+   "time": "12-23 22:15"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "time": "12-23 21:25"
+  },
+  {
+   "src": "theblock.co",
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "time": "12-23 21:12"
+  },
+  {
+   "src": "decrypt.co",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "time": "12-23 21:01"
+  },
+  {
+   "src": "decrypt.co",
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "time": "12-23 20:01"
+  },
+  {
+   "src": "theblock.co",
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "time": "12-23 19:31"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "time": "12-23 19:00"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "time": "12-23 18:08"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "time": "12-23 17:40"
+  },
+  {
+   "src": "theblock.co",
+   "title": "Bitcoin’s Attention Vacuum",
+   "time": "12-23 17:27"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+   "time": "12-23 17:15"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "time": "12-23 17:14"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+   "time": "12-23 16:46"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
+   "time": "12-23 16:38"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+   "time": "12-23 16:00"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
+   "time": "12-23 15:59"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
+   "time": "12-23 15:38"
+  },
+  {
+   "src": "bitcoinmagazine.com",
+   "title": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
+   "time": "12-23 15:16"
+  },
+  {
+   "src": "theblock.co",
+   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+   "time": "12-23 14:55"
+  },
+  {
+   "src": "decrypt.co",
+   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+   "time": "12-23 14:34"
+  },
+  {
+   "src": "decrypt.co",
+   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+   "time": "12-23 13:16"
+  },
+  {
+   "src": "coindesk.com",
+   "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
+   "time": "12-23 12:56"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "time": "12-23 12:54"
+  },
+  {
+   "src": "decrypt.co",
+   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+   "time": "12-23 12:40"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "time": "12-23 12:30"
+  },
+  {
+   "src": "coindesk.com",
+   "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+   "time": "12-23 12:09"
+  },
+  {
+   "src": "cointelegraph.com",
+   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+   "time": "12-23 11:46"
+  }
+ ],
+ "council": {
+  "agents": [
+   "Claude",
+   "Gemini",
+   "Nemotron",
+   "Muse",
+   "GPT-OSS",
+   "Qwen"
+  ],
+  "failed": {
+   "ChatGPT": "истёк вход по подписке — нужно войти заново"
+  },
+  "round1": {
+   "Claude": {
+    "market_view": "Дневной тренд BTC нисходящий (ADX 40), 4h в диапазоне 44 468–49 588 с бычьей структурой. Отскок на +6% за неделю идёт при крайнем страхе (13) и слабом объёме, поэтому это пока коррекция, а не разворот. Макро против: по данным СМИ, ноябрьский PCE 3,8% выше прогноза, рынок ждёт повышения ставки ФРС 27 января (около 84–85%), а из BTC-ETF за неделю до 18 декабря вышло около $902 млн. 25 декабря в 10:00 по Киеву экспирируются квартальные опционы BTC примерно на $9–10 млрд, а рынки США закрыты, так что на тонкой ликвидности возможны ложные выносы. Фильтр блокирует лонги альтов, поэтому в spot_long и early_alts сделок не даю; все идеи — шорты от уровней, лимитками, с малым риском. Последние шорты по ETH, BNB и SOL выбило стопами, так что уверенность намеренно умеренная.",
+    "market_regime": "risk_off",
+    "btc_bias": "short",
+    "previous_review": [
+     {
+      "symbol": "GRAM",
+      "source": "журнал: активный шорт от 0.754",
+      "decision": "в силе",
+      "comment": "Цена 0.719 (около +4,6% в нашу сторону), стоп в безубытке 0.754 оставить, цели 0.69 / 0.65 / 0.626. Ниже 0.7065 (equal lows) открывается ход к 0.69. Если 4h закроется выше 0.7345 (Фибо 0.382), разумно закрыть вручную и сохранить часть прибыли. Фон: обновление сети v2026.12, голосование по правилам в январе, взлом кредитного протокола EVAA 19 декабря. Пересмотреть 27 декабря, если 0.707 не пробит."
+     },
+     {
+      "symbol": "ONDO",
+      "source": "журнал: лимитный шорт 0.172–0.176",
+      "decision": "в силе",
+      "comment": "Ордера, стоп 0.1875 и срок (сегодня до 20:00) без изменений. Цена отскочила на 7% к 0.1658, до входа ещё 3,7–6%. Уверенность снижаю с 62 до 50: отскок на тонком рынке может дойти до FVG 0.180–0.184, близко к стопу."
+     },
+     {
+      "symbol": "ZRO",
+      "source": "прошлый отчёт: шорт 0.652–0.660 (отклонён по уверенности)",
+      "decision": "изменена",
+      "comment": "Стоп 0.689 → 0.684, верх входа 0.662, чтобы R:R было не ниже 2 по всей зоне. Уверенность остаётся низкой."
+     },
+     {
+      "symbol": "BTC",
+      "source": "прошлый отчёт: шорт 48 400–48 900 (отклонён по уверенности)",
+      "decision": "изменена",
+      "comment": "Вход 48 600–49 000, стоп 49 850 (над hi20 4h 49 588). Цена выросла с 47 065, а вход выше resistance 48 492 учитывает возможный вынос equal highs 48 228 в праздники."
+     },
+     {
+      "symbol": "BTC",
+      "source": "watchlist: шорт при 1ч-закрытии ниже 43 700",
+      "decision": "в силе",
+      "comment": "Триггер далеко (−8%), действует до 24 декабря 20:00, дальше переоценить."
+     }
+    ],
+    "ideas": [
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "news_catalyst",
+      "confluence": [
+       "дневка: BOS down, LH+LL",
+       "ADX 4h 47 при -DI",
+       "слабость к BTC −26% за 7д",
+       "отскок к FVG и Фибо 0.382 (0.180)",
+       "судебный спор за контроль над компанией",
+       "крупный разлок около 18 января"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.172,
+       0.176
+      ],
+      "stop": 0.1875,
+      "targets": [
+       0.1405,
+       0.117,
+       0.0875
+      ],
+      "horizon": "3-10 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-24 20:00",
+      "leverage": 2,
+      "confidence": 50,
+      "thesis": "Это уже выставленная заявка, новый объём не добавлять. Суд в Делавэре 18 декабря признал смену CEO и совета, и токен обвалился. Рынок опасается продаж из наследства основателя ради налогов, хотя о таком намерении никто не объявлял. Техника в ту же сторону: отскок внутри нисходящего тренда.",
+      "fundamentals": "Ondo Finance: токенизация гособлигаций США и акций (RWA). Продукт сильный, но сейчас спор за управление, оставшиеся иски назначены на январь. По агрегаторам, 17–18 января крупнейший разлок месяца.",
+      "risks": "Мировое соглашение или приостановка решения суда; дневной RSI 30 и ATR 12% допускают резкий сквиз. Стоп близко к Фибо 0.618 (0.1885).",
+      "invalidation": "4h-закрытие выше 0.185 до входа или новость о мировом соглашении"
+     },
+     {
+      "symbol": "ZRO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "дневной и 4h тренд вниз",
+       "зона 0.6515 с 6 касаниями",
+       "Фибо 0.382 = 0.651",
+       "EMA50 4h 0.655",
+       "слабость к BTC −12% за 7д"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.652,
+       0.662
+      ],
+      "stop": 0.684,
+      "targets": [
+       0.5875,
+       0.5654,
+       0.52
+      ],
+      "horizon": "3-7 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 20:00",
+      "leverage": 2,
+      "confidence": 46,
+      "thesis": "Один из самых слабых альтов выборки. Откат в плотное сопротивление даёт продолжение тренда с R:R от 2.",
+      "fundamentals": "LayerZero — протокол кроссчейн-сообщений. Разлоки команды и инвесторов регулярно добавляют предложение; декабрьский (20-е) уже прошёл. Свежего катализатора в данных нет.",
+      "risks": "Свежий sell-side sweep на 0.611 может дать отскок сильнее; перелом BTC вверх.",
+      "invalidation": "Уход ниже 0.601 без отката в зону (не догонять) или 4h-закрытие выше 0.682"
+     },
+     {
+      "symbol": "BTC",
+      "basket": "futures",
+      "action": "short",
+      "setup": "smc_sweep",
+      "confluence": [
+       "сопротивление 48 492 (4 касания)",
+       "equal highs 48 228 как ликвидность для выноса",
+       "VAH 4h 48 289",
+       "дневной тренд вниз, ADX 40",
+       "жёсткие ожидания по ФРС"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       48600,
+       49000
+      ],
+      "stop": 49850,
+      "targets": [
+       45560,
+       44468,
+       40830
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-26 20:00",
+      "leverage": 2,
+      "confidence": 42,
+      "thesis": "Вынос максимумов выше 48 500 на праздничной ликвидности внутри дневного даунтренда — лучшая точка для шорта. По рынку не входить.",
+      "fundamentals": "Макро давит: горячий PCE, ожидание повышения в январе, оттоки из ETF. Долгосрочно обсуждается квантовая угроза.",
+      "risks": "4h и ETH сейчас бычьи; после экспирации возможен рождественский рывок к 51 000. Max pain по разным оценкам 60 000–64 000 намного выше цены, но надёжным магнитом его не считаю.",
+      "invalidation": "4h-закрытие выше 49 600 до входа или падение ниже 46 095 без захода в зону"
+     },
+     {
+      "symbol": "XRP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "smc_sweep",
+      "confluence": [
+       "equal highs 0.7936 (3 касания)",
+       "сопротивление 0.803 (5 касаний)",
+       "OI +13% за 7 ч у сопротивления",
+       "дневка вниз, ADX 32 при -DI",
+       "новости: продавцы доминируют, за месяц −19%"
+      ],
+      "trade_type": "intraday",
+      "market": "futures",
+      "entry": [
+       0.8,
+       0.804
+      ],
+      "stop": 0.818,
+      "targets": [
+       0.7608,
+       0.7355,
+       0.6996
+      ],
+      "horizon": "1-3 дня",
+      "entry_mode": "trigger",
+      "valid_until": "2026-12-26 12:00",
+      "leverage": 3,
+      "confidence": 40,
+      "thesis": "Вход только после выноса выше 0.800 и возврата: 15м или 1ч закрытие обратно под 0.7936, лимитка на ретесте 0.800–0.804. Без ретеста пропустить. Плечо растёт под сопротивлением без подтверждённого пробоя.",
+      "fundamentals": "XRP — платёжный актив экосистемы Ripple. По данным СМИ, из спот-ETF XRP за неделю вышло около $32 млн; сильного свежего катализатора нет.",
+      "risks": "4h-структура бычья и сжатие; funding чуть отрицательный, возможен сквиз вверх до 0.834. Шорт коррелирует с BTC: суммарный риск по двум сделкам держать как по одной.",
+      "invalidation": "1ч закрепление выше 0.806"
+     }
+    ],
+    "avoid": [
+     {
+      "symbol": "JST",
+      "reason": "RSI 4h 79, свежий buy-side sweep, низкий объём суток. Лонг поздний и под фильтром, а шортить сильный тренд с выкупами токена не стоит. О декабрьском сжигании подтверждений не нашёл."
+     },
+     {
+      "symbol": "VVV",
+      "reason": "У максимумов после +29% за неделю, снят хай. 27 декабря небольшой разлок (312 500 VVV, около 0,5%). Сокращение эмиссии и выкупы делают шорт опасным."
+     },
+     {
+      "symbol": "TRUMP",
+      "reason": "Funding −0,047%: шорт переполнен и за него платят, несмотря на сопротивление 0.772–0.783."
+     },
+     {
+      "symbol": "PUMP",
+      "reason": "+11,7% за сутки прямо в сопротивление. Выкупы поддерживают цену, но замедляются, а 14 декабря был разлок. Чистого входа нет ни в одну сторону."
+     },
+     {
+      "symbol": "MNT",
+      "reason": "RSI дневки 25 и сжатие: шорт поздний, признаков разворота для лонга нет."
+     },
+     {
+      "symbol": "XPL / LIT / MON",
+      "reason": "Разлоки 24, 25 и около 29 декабря по агрегаторам; объёмы у источников расходятся. Не покупать перед ними."
+     }
+    ],
+    "watchlist": [
+     {
+      "symbol": "WLD",
+      "trigger": "Только после снятия BTC-фильтра: откат в 0.2378–0.2437 (Фибо 0.618–0.5) и возврат выше. Ежедневные разлоки ограничивают размер."
+     },
+     {
+      "symbol": "STRK",
+      "trigger": "После снятия фильтра: откат в 0.0492–0.0508 и удержание. Нарратив постквантового L1; разлок 15 января."
+     },
+     {
+      "symbol": "TAO",
+      "trigger": "4h-закрытие выше 176.1–179.7 на объёме и разблокированные лонги. Катализаторы: постквантовый апгрейд, ежедневное сжигание, стейкинг на Coinbase, заявки на ETF без решения."
+     },
+     {
+      "symbol": "LTC",
+      "trigger": "Сжатие на минимуме: лонг после 4h-закрытия выше 43.05 (при снятом фильтре), шорт после закрытия ниже 40.97 с ретестом."
+     },
+     {
+      "symbol": "SOL",
+      "trigger": "Шорт только при выносе 62.9–63.1 с возвратом. Фон: SOL Strategies продала 35% своих SOL с сентября."
+     },
+     {
+      "symbol": "BTC",
+      "trigger": "Дневное закрытие выше 51 100 отменяет медвежий сценарий и открывает поиск спот-лонгов (PEPE у 3.79e-06, TRX на откате к 0.280)."
+     }
+    ],
+    "sources": [
+     "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+     "https://finance.biggo.com/news/1fd32649-6a79-4852-b2d3-57ef3819d4ef",
+     "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/",
+     "https://en.coinotag.com/bitcoin-84-fed-hike-odds-jan-27",
+     "https://www.financialmarkets.com/article/a-delaware-court-sided-with-ondos-late-founders-mother-on-who-is-ceo-the-executi",
+     "https://mrnasdog.com/token-unlocks/january-2027",
+     "https://infopovod.org/crypto/en/token-unlocks-december-2026/",
+     "https://app.tokenomics.com/tokenomics/venice/unlocks",
+     "https://coinpaper.com/41051/pump-fun-falls-5-despite-525-million-in-token-buybacks",
+     "https://en.coinotag.com/xrp-consolidates-near-0-77-on-december-23",
+     "https://www.livebitcoinnews.com/xrp-slips-below-080-spot-etf-outflows-open-interest/",
+     "https://www.cryptotimes.io/2026/12/22/tao-gains-13-4-in-7-days-bittensor-upgrades-quantum-security/",
+     "https://coinmarketcap.com/cmc-ai/gram/latest-updates/"
+    ],
+    "_model": "sonnet"
+   },
+   "Gemini": {
+    "market_view": "Рынок находится в фазе сильного страха (Extreme Fear, индекс 13) на фоне публикаций о сохраняющейся инфляции в США. Дневной тренд BTC остается строго нисходящим (ADX 1D = 40.3, -DI), несмотря на локальную консолидацию на 4H в диапазоне $44,400–$49,600. Действующий BTC-фильтр блокирует открытие новых лонг-позиций по альтам. В рамках стратегии Тренд и Фибоначчи приоритет отдается шорт-сетапам на откате к ключевым уровням Фибоначчи 0.5–0.786 по монетам с выраженным нисходящим трендом (ADX > 20) и относительной слабостью к BTC.",
+    "market_regime": "risk_off",
+    "btc_bias": "short",
+    "ideas": [
+     {
+      "symbol": "MNT",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 49.8 -DI",
+       "ADX 4h 35.9 -DI",
+       "Откат в зону Фибо 0.5-0.618 (0.1960-0.1992)",
+       "Сопротивление 0.1968 (3 касания)",
+       "Слабее BTC (rs_30d -30.0%)"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.196,
+       0.1995
+      ],
+      "stop": 0.2045,
+      "targets": [
+       0.1823,
+       0.1748,
+       0.1653
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 20:00",
+      "leverage": 2,
+      "confidence": 70,
+      "thesis": "MNT демонстрирует устойчивый нисходящий тренд на D1 и 4H с высокими значениями ADX. Текущий отскок предоставляет оптимальную точку входа в шорт от уровня Фибоначчи 0.5-0.618 и зоны сопротивления 0.1968.",
+      "fundamentals": "Mantle — Layer 2 решение на Ethereum. Слабые показатели объема и удержание сильного даунтренда указывают на отсутствие спроса.",
+      "risks": "Закрепление 4H выше 0.2040 и вынос ликвидности над равными хаями 0.2095.",
+      "invalidation": "Закрытие 4H свечи выше 0.2040 до коррекции."
+     },
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 41.9 -DI",
+       "ADX 4h 47.1 -DI",
+       "Слом структуры BOS down на 1D",
+       "Незакрытый FVG 0.1801-0.1840 выше",
+       "Слабее BTC (rs_7d -25.9%)"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.172,
+       0.176
+      ],
+      "stop": 0.1875,
+      "targets": [
+       0.1405,
+       0.117,
+       0.0875
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-24 20:00",
+      "leverage": 2,
+      "confidence": 65,
+      "thesis": "Сохраняем ранее выставленный шорт-ордер. Монета находится в мощнейшем нисходящем тренде (ADX > 40), отскок к зеркальной зоне и импульсному слому дает высокое R:R.",
+      "fundamentals": "Ondo Finance — RWA-проект. В период бегства от риска RWA-токены испытывают повышенный отток ликвидности.",
+      "risks": "Импульсный пробой FVG и закрепление выше 0.1840.",
+      "invalidation": "Закрытие свечи 4H выше 0.1875."
+     },
+     {
+      "symbol": "ZRO",
+      "basket": "futures",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 33.2 -DI",
+       "Откат к коррекционным уровням Фибо 0.382-0.5",
+       "Сопротивление 0.6515 (6 касаний)",
+       "Слабее BTC (rs_7d -12.0%)"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.652,
+       0.662
+      ],
+      "stop": 0.689,
+      "targets": [
+       0.5875,
+       0.5654,
+       0.52
+      ],
+      "horizon": "2-4 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 20:00",
+      "leverage": 2,
+      "confidence": 64,
+      "thesis": "Дневной тренд ZRO нисходящий. Цена отскакивает к сильному уровню сопротивления 0.6515, совмещенному с Фибо 0.382–0.5 от последнего даун-импульса.",
+      "fundamentals": "LayerZero — кроссчейн-протокол. Высокий процент падения от ATH (-91.8%) и систематические продажи удерживают монету под давлением.",
+      "risks": "Резкий отскок сектора межсетевых протоколов и вынос к верхнему FVG 0.690.",
+      "invalidation": "Закрытие 4H свечи выше 0.6890."
+     },
+     {
+      "symbol": "BTC",
+      "basket": "futures",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 40.3 -DI",
+       "Дневной тренд down",
+       "Сопротивление 48 492 (4 касания)",
+       "Тест верхней границы диапазона 4H"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       48500.0,
+       49200.0
+      ],
+      "stop": 50200.0,
+      "targets": [
+       45560.0,
+       43750.0,
+       40850.0
+      ],
+      "horizon": "3-7 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 20:00",
+      "leverage": 2,
+      "confidence": 62,
+      "thesis": "Основной тренд на дневном таймфрейме остается нисходящим. Подход цены к уровню сопротивления $48,500–$49,200 предоставляет хорошую возможность для шорта по тренду с первой целью у лоев диапазона.",
+      "fundamentals": "Первая криптовалюта испытывает давление на фоне ястребиных ожиданий по ставке ФРС после свежих данных по PCE инфляции.",
+      "risks": "Пробой верхнего диапазона $49,588 и закрепление выше $50,000.",
+      "invalidation": "Закрытие 4H свечи выше $50,200."
+     }
+    ],
+    "avoid": [
+     {
+      "symbol": "PEPE",
+      "reason": "BTC-фильтр блокирует новые лонги альтов; цена зажата у сопротивления 3.945e-6."
+     },
+     {
+      "symbol": "STRK",
+      "reason": "Сильный импульс на 7d (+46.6%), но новые лонги заблокированы фильтром BTC, покупка на хаях опасна."
+     },
+     {
+      "symbol": "VVV",
+      "reason": "Произошел sweep high (вынос хаев на 32.64), высокий риск коррекционного отката."
+     },
+     {
+      "symbol": "TRX",
+      "reason": "Низкая волатильность и расхождение между 4H up-трендом и D1 down-трендом (ADX 1D -DI)."
+     }
+    ],
+    "watchlist": [
+     {
+      "symbol": "STRK",
+      "trigger": "Откат к зоне Фибо 0.5-0.618 (0.049-0.050) при снижении BTC-фильтра до neutral"
+     },
+     {
+      "symbol": "TAO",
+      "trigger": "Закрепление 4H свечи выше уровня сопротивления 176.10 при росте ADX 4H > 20"
+     }
+    ],
+    "_model": "gemini-3.5-flash"
+   },
+   "Nemotron": {
+    "market_view": "BTC днём в нисходящем тренде (цена ниже EMA50 и EMA200), на 4h в диапазоне 44 468–49 588. Индекс страха 13 (Extreme Fear), глобальная капитализация снижается, доминирование BTC растёт — риск-офф режим. Новые лонги альтов заблокированы фильтром BTC, рассматриваем только шорты от зон сопротивления или выход. Ключевой риск: пробой BTC выше 48 492 может вызвать шорт-сквиз в альткоинах.",
+    "market_regime": "risk_off",
+    "btc_bias": "short",
+    "ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 7 касаний 0.7717",
+       "равные максимумы 0.7677",
+       "funding отрицательный -0.0466%",
+       "ADX 20.1"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.768,
+       0.772
+      ],
+      "stop": 0.785,
+      "targets": [
+       0.733,
+       0.7153,
+       0.69
+      ],
+      "horizon": "2-4 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-27 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 62,
+      "thesis": "Шорт от зоны сопротивления с 7 касаниями в нисходящей структуре 4h. Цена у хаев дня, нужен отскок к 0.770–0.772 для входа. Стоп над локальными максимумами 0.7848. Цели — поддержки 0.733 и 0.7153.",
+      "fundamentals": "Мем-монета, связанная с политическим брендом, высокая волатильность, слабая фундаментальная база, риск регуляторики и репутационных новостей.",
+      "risks": "Рост BTC выше 48 500 может спровоцировать шорт-сквиз в мемкоинах; позитивные новости по Трампу.",
+      "invalidation": "Закрытие 4h выше 0.7848 или пробой 0.79."
+     },
+     {
+      "symbol": "ALGO",
+      "basket": "early_alts",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 4 касания 0.1089",
+       "равные максимумы 0.1113",
+       "Фибо 0.5 на цели 0.1028",
+       "ADX 20.9"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.1085,
+       0.1092
+      ],
+      "stop": 0.1115,
+      "targets": [
+       0.1027,
+       0.0981,
+       0.0909
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-27 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 60,
+      "thesis": "Шорт от локального сопротивления 0.1089 (4 касания) в зоне равных максимумов 0.1113. Стоп над зоной. Первая цель поддержка 0.1027 (6 касаний), совпадает с Фибо 0.5.",
+      "fundamentals": "Algorand — L1 блокчейн с фокусом на платежи и токенизацию активов, но слабая динамика цены и разлоки создают давление.",
+      "risks": "Пробой сопротивления 0.1113 и рост BTC выше 49 000.",
+      "invalidation": "Закрытие 4h выше 0.1113."
+     },
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "BOS down 0.1947",
+       "ADX 47.1 -DI",
+       "нисходящий тренд 1d и 4h"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.172,
+       0.176
+      ],
+      "stop": 0.1875,
+      "targets": [
+       0.1405,
+       0.117,
+       0.0875
+      ],
+      "horizon": "2-3 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-24 20:00 (Киев)",
+      "leverage": 3,
+      "confidence": 55,
+      "thesis": "Повтор сетапа из прошлого отчёта; уверенность снижена с 62 до 55, так как цена ушла ниже зоны лимита и тренд усилился. Нужен отскок к 0.172–0.176 для срабатывания лимитки.",
+      "fundamentals": "Ondo Finance — токенизация реальных активов (RWA), но токен испытывает сильный отток и давление от макро-страха.",
+      "risks": "Если цена не отскочит до лимита, ордер не сработает; резкий рост BTC может закрыть шорт по стопу.",
+      "invalidation": "Закрытие 4h выше 0.1875 или истечение лимита 24.12 20:00 без_fill."
+     }
+    ],
+    "avoid": [
+     {
+      "symbol": "PEPE",
+      "reason": "лонг заблокирован фильтром BTC, нет сетапа шорта"
+     },
+     {
+      "symbol": "MNT",
+      "reason": "шорт от сопротивления даёт R:R < 2, лонг заблокирован"
+     },
+     {
+      "symbol": "TAO",
+      "reason": "сильный восходящий тренд, шорт опасен, лонг заблокирован"
+     },
+     {
+      "symbol": "STRK",
+      "reason": "сильный тренд вверх и RS vs BTC, лонг заблокирован"
+     },
+     {
+      "symbol": "WLD",
+      "reason": "сильный тренд вверх, лонг заблокирован"
+     },
+     {
+      "symbol": "VVV",
+      "reason": "сильный тренд вверх, лонг заблокирован"
+     },
+     {
+      "symbol": "PUMP",
+      "reason": "R:R к первой цели < 2 от сопротивления"
+     },
+     {
+      "symbol": "XRP",
+      "reason": "R:R к первой цели < 2, цена в середине диапазона"
+     },
+     {
+      "symbol": "JUP",
+      "reason": "цена далеко от сопротивления 0.2061, нет точки входа"
+     },
+     {
+      "symbol": "ZRO",
+      "reason": "прошлый отчёт отклонил (confidence 54 < 60); текущий R:R < 2"
+     },
+     {
+      "symbol": "BTC",
+      "reason": "прошлый отчёт отклонил шорт 48 400–48 900 (confidence 56); текущие уровни не дают R:R ≥ 2 к первой цели"
+     }
+    ],
+    "watchlist": [
+     {
+      "symbol": "BTC",
+      "trigger": "Закрытие 4h ниже 46 094 (поддержка, 6 касаний) — шорт к 43 517 (VAL)"
+     },
+     {
+      "symbol": "LTC",
+      "trigger": "Пробой ниже 40.97 с удержанием ниже 42.38 — шорт к 39.73"
+     },
+     {
+      "symbol": "SOL",
+      "trigger": "Отскок от поддержки 58.47 (8 касаний) при стабилизации BTC — потенциальный лонг только если снимется фильтр BTC"
+     }
+    ],
+    "_model": "nvidia/nemotron-3.5-super-vl:free"
+   },
+   "Muse": {
+    "market_view": "BTC дневной тренд вниз, 4h в диапазоне 44 468–49 588, индекс страха 13 (Extreme Fear), глобальная капитализация −1,75% за 24ч. Фильтр BTC блокирует новые лонги альтов; фандинг нейтральный. На рынке много сжатий (MNT, LTC, JUP, XRP, SOL, ETH), но ни одного подтверждённого пробоя с объёмом ≥1,5× и holding=true — классических сетапов пробоя нет. Открытый шорт ONDO по лимитам 0.172–0.176 ещё активен до 20:00 Киева 24.12; лимитный шорт GRAM истёк 23.12 15:00 и должен быть отменён. Лучшие сетапы сейчас — шорты от сопротивлений в диапазонах с жёсткими стопами.",
+    "market_regime": "risk_off",
+    "btc_bias": "neutral",
+    "ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 7 касаний 0.7717",
+       "funding отрицательный -0.0466%",
+       "BTC дневной downtrend",
+       "фиб golden zone 0.7647"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.767,
+       0.772
+      ],
+      "stop": 0.785,
+      "targets": [
+       0.733,
+       0.715,
+       0.698
+      ],
+      "horizon": "1-3 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 65,
+      "thesis": "Цена у сильного сопротивления (7 касаний), фандинг отрицательный, BTC в дневном нисходящем тренде — шорт от верха диапазона с целью у поддержки 0.733.",
+      "fundamentals": "Мем-монета Official Trump, привязана к политической повестке, высокая волатильность, спекулятивный актив без фундаментальной ценности.",
+      "risks": "Рост BTC выше 49 588 может squeeze шортов, позитивные политические новости, резкий приток ликвидности.",
+      "invalidation": "Закрытие 4h выше 0.785."
+     },
+     {
+      "symbol": "LTC",
+      "basket": "futures",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 6 касаний 42.38",
+       "поддержка 7 касаний 40.97",
+       "сжатие bb_width 0%",
+       "фиб 0.5 42.26"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       42.38,
+       42.48
+      ],
+      "stop": 43.1,
+      "targets": [
+       40.97,
+       39.73,
+       38.5
+      ],
+      "horizon": "1-3 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 58,
+      "thesis": "LTC у верхней границы сжатого диапазона и сопротивления, стоп над локальным максимумом, цель у поддержки с 7 касаниями.",
+      "fundamentals": "Один из старейших криптоактивов, платежный сегмент, халвинги, ограниченная экосистема смарт-контрактов.",
+      "risks": "Рост BTC выше 49 588 тянет LTC вверх, пробой сопротивления 43.10.",
+      "invalidation": "Закрытие 4h выше 43.10."
+     },
+     {
+      "symbol": "ARB",
+      "basket": "swing",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 5 касаний 0.1077",
+       "поддержка 6 касаний 0.1024",
+       "фиб r0.382 0.1083"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.107,
+       0.108
+      ],
+      "stop": 0.1098,
+      "targets": [
+       0.1024,
+       0.0993,
+       0.093
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-26 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 52,
+      "thesis": "ARB у сопротивления с множеством касаний, стоп над следующим уровнем, цель у поддержки с 6 касаниями.",
+      "fundamentals": "Ведущий L2 Ethereum по TVL, большая экосистема DeFi, но давление от разлоков токена и конкуренция.",
+      "risks": "Пробой 0.1098, общий рост рынка, позитив по L2.",
+      "invalidation": "Закрытие 4h выше 0.1098."
+     },
+     {
+      "symbol": "ALGO",
+      "basket": "early_alts",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 4 касания 0.1089",
+       "поддержка 6 касаний 0.1027",
+       "равные максимумы выше 0.1113"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.1085,
+       0.1095
+      ],
+      "stop": 0.1113,
+      "targets": [
+       0.1027,
+       0.0976,
+       0.0909
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-26 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 48,
+      "thesis": "ALGO у локального сопротивления, стоп над эквалайзом, цель у поддержки.",
+      "fundamentals": "L1 блокчейн с фокусом на платежи и институциональное внедрение, медленный рост экосистемы, старый проект.",
+      "risks": "Пробой 0.1113, рост риск-аппетита.",
+      "invalidation": "Закрытие 4h выше 0.1113."
+     },
+     {
+      "symbol": "GRAM",
+      "basket": "swing",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 4 касания 0.733",
+       "поддержка 2 касания 0.7065",
+       "сжатие bb_width 16%"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.728,
+       0.735
+      ],
+      "stop": 0.744,
+      "targets": [
+       0.7065,
+       0.686,
+       0.6625
+      ],
+      "horizon": "1-3 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-25 08:03 (Киев)",
+      "leverage": 3,
+      "confidence": 58,
+      "thesis": "GRAM у сопротивления после сжатия, шорт на отскок с целью у поддержки.",
+      "fundamentals": "GRAM (бывший TONcoin) — ребрендинг, связь с Telegram, высокая волатильность, репутационные риски.",
+      "risks": "Пробой 0.744, рост BTC, новости по Telegram/TON.",
+      "invalidation": "Закрытие 4h выше 0.744."
+     }
+    ],
+    "avoid": [
+     {
+      "symbol": "PEPE",
+      "reason": "BTC блокирует лонги, нет пробоя с объёмом, боковик в диапазоне"
+     },
+     {
+      "symbol": "TAO",
+      "reason": "сжатие без пробоя, лонг заблокирован фильтром BTC, нет короткого сетапа"
+     },
+     {
+      "symbol": "TRX",
+      "reason": "пробой вверх с объёмом 0.34× (ловушка), лонг заблокирован фильтром BTC"
+     },
+     {
+      "symbol": "JST",
+      "reason": "пробой вверх с объёмом 1.27× < 1.5×, лонг заблокирован фильтром BTC"
+     },
+     {
+      "symbol": "VVV",
+      "reason": "сильный восходящий тренд, нет короткого сетапа, лонг заблокирован"
+     },
+     {
+      "symbol": "ONDO",
+      "reason": "уже есть активный лимитный шорт 0.172–0.176 до 20:00 24.12, дублировать не нужно"
+     },
+     {
+      "symbol": "GRAM",
+      "reason": "старый лимитный шорт истёк 23.12 15:00, новая сделка только по сетапу в идеях"
+     }
+    ],
+    "watchlist": [
+     {
+      "symbol": "BTC",
+      "trigger": "Закрытие 4h ниже 44 468 (нижняя граница диапазона) — шорт на ретест, стоп 46 000, цели 42 000 и 40 832"
+     },
+     {
+      "symbol": "XRP",
+      "trigger": "Пробой ниже 0.7355 с объёмом ≥1.5× — шорт, цель 0.6996, стоп 0.8013"
+     },
+     {
+      "symbol": "JUP",
+      "trigger": "Пробой ниже 0.1841 с объёмом — шорт, цель 0.1681, стоп 0.2044"
+     },
+     {
+      "symbol": "MNT",
+      "trigger": "Пробой ниже 0.1823 с объёмом — шорт, цель 0.164, стоп 0.203"
+     },
+     {
+      "symbol": "SOL",
+      "trigger": "Пробой ниже 56.29 с объёмом — шорт, цель 52.97, стоп 62.49"
+     }
+    ],
+    "_model": "nvidia/nemotron-3.5-super-vl:free"
+   },
+   "GPT-OSS": {
+    "market_view": "BTC находится в нисходящем дне, 4‑h диапазон, RSI около 60, давление снизу растёт (фандинг отрицательный). Рынок в режиме risk_off, альткойны под давлением, предпочтение коротким позициям в фьючерсах с отрицательным funding и подтверждённым падением цены. Ключевые риски – резкое изменение funding (сквиз) и неожиданная поддержка от BTC при коррекции.",
+    "market_regime": "risk_off",
+    "btc_bias": "short",
+    "ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "funding_squeeze",
+      "confluence": [
+       "negative funding -0.0466%",
+       "price below 4h EMA20 (46605)",
+       "squeeze on chart",
+       "fib golden zone down impulse",
+       "resistance zone 0.7717x7/0.7848x5 (multiple touches)"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.762,
+       0.768
+      ],
+      "stop": 0.777,
+      "targets": [
+       0.74,
+       0.72,
+       0.7
+      ],
+      "horizon": "2-5 дней",
+      "entry_mode": "trigger",
+      "valid_until": "2026-12-28 23:59",
+      "leverage": 5,
+      "confidence": 68,
+      "thesis": "Отрицательный funding заставляет лонгов платить шортерам, цена уже пробила нижний уровень поддержки 0.764 и формирует медвежий импульс в зоне FVG. Ожидается дальнейшее падение к следующей зоной поддержки 0.740.",
+      "fundamentals": "TRUMP – мем‑токен, низкая рыночная капитализация, спекулятивный спрос, нет реального продукта. Высокий риск регуляторных ограничений.",
+      "risks": "Резкое изменение funding в сторону положительного, неожиданная поддержка от крупных держателей, технический разворот на уровне 0.770.",
+      "invalidation": "Funding переходит в +0.02% или цена отскакивает выше 0.777."
+     },
+     {
+      "symbol": "JUP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "funding_squeeze",
+      "confluence": [
+       "negative funding -0.0233%",
+       "price ниже 4h EMA20 (46605)",
+       "squeeze pattern",
+       "resistance 0.2009x3/0.2061x9 (много касаний)",
+       "fib golden zone down impulse"
+      ],
+      "trade_type": "intraday",
+      "market": "futures",
+      "entry": [
+       0.194,
+       0.196
+      ],
+      "stop": 0.199,
+      "targets": [
+       0.188,
+       0.182
+      ],
+      "horizon": "до конца дня",
+      "entry_mode": "trigger",
+      "valid_until": "2026-12-24 20:00",
+      "leverage": 8,
+      "confidence": 62,
+      "thesis": "Отрицательный funding и падение цены к уровню 0.194‑0.196 подтверждают давление шортов. При пробое зоны 0.2009 ожидается быстрый откат к 0.188.",
+      "fundamentals": "JUP – токен экосистемы Jupiter, используется в DeFi агрегаторе. Недавний рост конкуренции и снижение TVL создают давление на цену.",
+      "risks": "Внезапный позитивный news о интеграции, рост OI в пользу лонгов, пробой выше 0.199.",
+      "invalidation": "Funding становится положительным >0.01% или цена удерживается выше 0.199."
+     },
+     {
+      "symbol": "STRK",
+      "basket": "early_alts",
+      "action": "long",
+      "setup": "trend_pullback",
+      "confluence": [
+       "uptrend on D1 and 4h",
+       "positive funding 0.0068% (лёгкий сквиз шортов)",
+       "support zone 0.05041x3/0.04828x5",
+       "ADX 36.2 (сильный тренд)",
+       "fib 0.04917 near 61.8% retrace"
+      ],
+      "trade_type": "position",
+      "market": "spot",
+      "entry": [
+       0.051,
+       0.052
+      ],
+      "stop": 0.047,
+      "targets": [
+       0.058,
+       0.065,
+       0.072
+      ],
+      "horizon": "2-4 недели",
+      "entry_mode": "limit",
+      "valid_until": "2027-01-15 23:59",
+      "leverage": 1,
+      "confidence": 55,
+      "thesis": "STRK демонстрирует устойчивый восходящий тренд, небольшое откат к зоне поддержки 0.050‑0.052 и положительный funding, указывающий на давление шортов. Ожидается возврат к уровню 0.058‑0.065.",
+      "fundamentals": "StarkNet – слой‑2 решение для Ethereum, сильная команда, растущее количество dApps, токен используется для оплаты газа и стейкинга. Риски: конкуренция с другими L2 и регуляторные ограничения.",
+      "risks": "Сильный рыночный спад, падение спроса на L2, негативные новости о безопасности.",
+      "invalidation": "Цена пробивает ниже 0.047 с ростом объёма продаж."
+     }
+    ],
+    "avoid": [
+     {
+      "symbol": "PEPE",
+      "reason": "мем‑токен, высокая волатильность, рынок risk_off, нет фундаментального драйвера"
+     },
+     {
+      "symbol": "SOL",
+      "reason": "BTC в нисходящем дне, SOL под давлением, funding отрицательный, риск сквиза шортов"
+     },
+     {
+      "symbol": "ONDO",
+      "reason": "сильный downtrend, отрицательный RSI, OI падает, нет поддержки"
+     }
+    ],
+    "watchlist": [
+     {
+      "symbol": "SOL",
+      "trigger": "положительный funding >0.01% и пробой выше 61.14"
+     },
+     {
+      "symbol": "ETH",
+      "trigger": "положительный funding и пробой выше 1596.7 с ростом OI"
+     },
+     {
+      "symbol": "XRP",
+      "trigger": "снижение funding до -0.005% и пробой ниже 0.7772"
+     }
+    ],
+    "_model": "openai/gpt-oss-120b"
+   },
+   "Qwen": {
+    "market_view": "Рынок находится в режиме глубокого страха (Fear & Greed 13) с доминированием BTC 54%. BTC тестирует локальное дно 47.4k, но дневной тренд остается нисходящим, что диктует осторожность с новыми лонгами альтов. Ключевой риск — продолжение оттока ликвидности из альткоинов в BTC или USDT. Стратегия строится на коротких разворотах от экстремумов и шортах перегретых активов с негативным funding.",
+    "market_regime": "risk_off",
+    "btc_bias": "neutral",
+    "ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "reversal",
+      "confluence": [
+       "Funding -0.0466% (краткий перегрев)",
+       "7 касаний сопротивления 0.7717",
+       "Fib 0.618 (0.7647) совпадает с зоной сопротивления",
+       "D1 RSI 44 (слабый импульс роста)"
+      ],
+      "trade_type": "intraday",
+      "market": "futures",
+      "entry": [
+       0.765,
+       0.77
+      ],
+      "stop": 0.785,
+      "targets": [
+       0.733,
+       0.715,
+       0.7
+      ],
+      "horizon": "1-3 дня",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-26 08:00",
+      "leverage": 5,
+      "confidence": 65,
+      "thesis": "Цена отбивается от мощного сопротивления 0.7717 (7 касаний) в зоне Fib 0.618. Негативный funding указывает на то, что лонги уже перегреты локально, а дневной тренд нисходящий. Вход на ретесте сопротивления с целью возврата к поддержке 0.733.",
+      "fundamentals": "Политический мем-токен. Высокая волатильность, привязан к новостному фону вокруг Трампа. Нет фундаментальной ценности, чисто спекулятивный актив.",
+      "risks": "Положительная новость о Трампе может вызвать резкий памп выше 0.785. Высокая волатильность может пробить стоп в шуме.",
+      "invalidation": "Закрытие 4h свечи выше 0.785."
+     },
+     {
+      "symbol": "JST",
+      "basket": "futures",
+      "action": "short",
+      "setup": "smc_sweep",
+      "confluence": [
+       "Sweep high (вынос ликвидности)",
+       "D1 RSI 69.4 (перегрев)",
+       "H4 RSI 79.4 (сильный перегрев)",
+       "Отсутствие сильной поддержки выше текущей цены"
+      ],
+      "trade_type": "scalp",
+      "market": "futures",
+      "entry": [
+       0.172,
+       0.174
+      ],
+      "stop": 0.178,
+      "targets": [
+       0.1636,
+       0.1551,
+       0.15
+      ],
+      "horizon": "Часы-1 день",
+      "entry_mode": "trigger",
+      "valid_until": "2026-12-25 08:00",
+      "leverage": 10,
+      "confidence": 60,
+      "thesis": "Классический вынос ликвидности (sweep high) на фоне перегрева RSI (79.4 на 4h). Цена пытается пробить локальный максимум, но структура показывает слабость. Вход на откате после пробоя с целью возврата к поддержке 0.1636.",
+      "fundamentals": "JST — новый проект, высокая спекулятивность. Низкая капитализация, легко манипулируемый актив.",
+      "risks": "Если пробой окажется реальным (BOS), цена может улететь вверх. Высокий ATR может привести к ложному срабатыванию стопа.",
+      "invalidation": "Закрытие 4h свечи выше 0.178."
+     },
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "reversal",
+      "confluence": [
+       "D1 RSI 29.8 (близко к перепроданности, но тренд down)",
+       "Сильный нисходящий тренд (ADX 41.9)",
+       "Отсутствие поддержки вблизи текущей цены",
+       "Funding 0.01% (нейтральный, но тренд доминирует)"
+      ],
+      "trade_type": "swing",
+      "market": "futures",
+      "entry": [
+       0.166,
+       0.17
+      ],
+      "stop": 0.188,
+      "targets": [
+       0.14,
+       0.12,
+       0.1
+      ],
+      "horizon": "3-7 дней",
+      "entry_mode": "limit",
+      "valid_until": "2026-12-31 08:00",
+      "leverage": 3,
+      "confidence": 55,
+      "thesis": "ONDO находится в сильном нисходящем тренде (ADX 41.9). Цена отбивается от локального минимума, но дневной RSI 29.8 не дает сигнала на разворот. Вход на ретесте сопротивления 0.17 с целью продолжения падения к 0.14.",
+      "fundamentals": "RWA-проект, токенизация реальных активов. Хороший фундамент, но техническая картина сейчас негативная.",
+      "risks": "Возможный отскок от перепроданности. Если BTC начнет расти, ONDO может отыграться.",
+      "invalidation": "Закрытие 4h свечи выше 0.188."
+     }
+    ],
+    "avoid": [
+     {
+      "symbol": "PEPE",
+      "reason": "Находится в узком диапазоне (ADX 14.0), нет четкого направления. Высокий риск ложного пробоя."
+     },
+     {
+      "symbol": "SOL",
+      "reason": "Хотя есть 8 касаний поддержки, дневной тренд down. Лучше ждать подтверждения разворота на 4h."
+     }
+    ],
+    "watchlist": [
+     {
+      "symbol": "BTC",
+      "trigger": "Закрытие 4h выше 48.5k (сопротивление) — сигнал на лонги альтов."
+     },
+     {
+      "symbol": "ETH",
+      "trigger": "Закрытие 4h выше 1596 (сопротивление) — подтверждение разворота."
+     }
+    ],
+    "_model": "qwen/qwen3.8-27b"
+   }
+  },
+  "round2": {
+   "Claude": {
+    "critique": [
+     {
+      "agent": "Gemini",
+      "symbol": "MNT",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Тренд вниз верный (ADX 1d 49.8), но стоп 0.2045 стоит вплотную к Фибо 0.786 (0.2038) и ниже equal highs 0.2095, поэтому его легко вынесут. Вход лучше 0.200–0.204, стоп 0.2115, цели 0.1835 / 0.1748 / 0.1653. RSI 1d 24.6 и перп-OI всего $1.1 млн: размер минимальный, уверенность 70 завышена."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Это уже выставленная заявка, R:R до первой цели около 2.5. По новостной части раунда 1 (спор за контроль над компанией, разлок около 18 января) техника и фон совпадают. Объём не добавлять, без входа снять сегодня в 20:00."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "У меня тот же сетап: 0.6515 (6 касаний), Фибо 0.382 = 0.651, EMA50 4h 0.655. R:R до 0.5875 около 2.2."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Зона выше 48 492 (4 касания) совпадает с моей, R:R около 2.4. Стоп 50 200 допустим. Уверенность 62 высоковата: 4h-структура бычья (HH+HL), а 25 декабря на тонком рынке возможны выносы вокруг экспирации опционов."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Стоп 0.785 даёт около 2% при ATR 4h 2.6% и стоит прямо на уровне 0.7848 (5 касаний). Нужен вход 0.780–0.784, стоп 0.801, цели 0.733 / 0.715. Funding −0.047% значит, что платят шортисты: это риск сквиза, а не плюс шорту. Дневная SMC-структура бычья."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Шорт против тренда: D1 и 4h вверх, за 30 дней +56% к BTC. Стоп 0.1115 всего в 2.4% (ATR 4h 3.4%) и почти на equal highs 0.1113, где и ждём вынос."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Те же уровни, что в действующей заявке: BOS down, ADX 4h 47, R:R около 2.5. Плечо держать 2, а не 3, так как ATR 1d 11.7%."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Идея от верха диапазона рабочая, но стоп 0.785 в шуме и на уровне 0.7848. Правильнее вход 0.780–0.784, стоп 0.801. Отрицательный funding (−0.047%) говорит о толпе в шортах, поэтому риск малый."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "LTC",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "4h вверх, MACD пересёк вверх, цена в золотой зоне восходящего импульса, за 30 дней +23% к BTC. Стоп 43.1 даёт 1.6% при ATR 4h 2.16% и стоит сразу за сопротивлением 43.05. При сжатии bb 0% это лёгкий вынос."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "ARB",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "4h вверх, объём 2.48x, +4.4% за сутки, funding −0.020%. Стоп 0.1098 даёт около 2% при ATR 4h 3% и лежит ниже VAH 0.1103, то есть в зоне вероятного выноса equal highs 0.1079."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "D1 и 4h восходящие. Стоп 0.1113 стоит ровно на equal highs и ближе 1 ATR 4h (3.4%)."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "GRAM",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "По журналу шорт GRAM уже активен: вход 0.754, стоп в безубытке, цена 0.719. Новый вход удвоит позицию, а стоп 0.744 даёт 1.7% при ATR 4h 2.26%. Действующую позицию держать с целями 0.69 / 0.65 / 0.626."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Стоп 0.777 в 1.6% (ATR 4h 2.6%) и внутри диапазона с хаем 0.778. Пробоя поддержки нет: цена 0.762 выше EMA20 4h 0.7506, а 46 605 в обосновании это EMA BTC. Плечо 5 при funding −0.047% опасно."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "JUP",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "4h-структура бычья (HH+HL), сжатие bb 2%, equal highs 0.2042, funding −0.023% (шортисты уже в толпе). Стоп 0.199 в 2.1% при ATR 2.46%, R:R до первой цели около 1.75. Плечо 8 слишком высокое."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "STRK",
+      "action": "long",
+      "verdict": "disagree",
+      "comment": "Фильтр BTC запрещает новые лонги альтов. R:R от 0.0515 со стопом 0.047 до 0.058 всего около 1.4."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.780–0.784, стоп 0.801, плечо не выше 2 вместо 5. Отрицательный funding означает перегруз шортов, а не лонгов."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "JST",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Сильный аптренд: D1 HH+HL, за 30 дней +39% к BTC, на 4h держится пробой вверх. RSI 79 сам по себе не разворот. R:R до 0.1636 около 1.9, плечо 10 неприемлемо."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.166–0.17 это фактически рынок без уровня: R:R до 0.14 около 1.4. Оставить действующие лимитки 0.172–0.176 со стопом 0.1875."
+     }
+    ],
+    "revised_ideas": [
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "news_catalyst",
+      "confluence": [
+       "дневка: BOS down, LH+LL",
+       "ADX 4h 47 при -DI",
+       "слабость к BTC −26% за 7д",
+       "отскок к FVG 0.180–0.184 и Фибо 0.382 (0.180)",
+       "спор за контроль над компанией",
+       "разлок около 18 января"
+      ],
+      "entry": [
+       0.172,
+       0.176
+      ],
+      "stop": 0.1875,
+      "targets": [
+       0.1405,
+       0.117,
+       0.0875
+      ],
+      "leverage": 2,
+      "confidence": 52,
+      "thesis": "Действующая заявка, новый объём не добавлять. Новостной фон и техника смотрят вниз. Без входа снять 24 декабря в 20:00. RSI 1d 29.8, поэтому по рынку не догонять."
+     },
+     {
+      "symbol": "ZRO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "дневной и 4h тренд вниз",
+       "зона 0.6515 с 6 касаниями",
+       "Фибо 0.382 = 0.651",
+       "EMA50 4h 0.655",
+       "слабость к BTC −12% за 7д",
+       "совпадает с идеей Gemini"
+      ],
+      "entry": [
+       0.652,
+       0.662
+      ],
+      "stop": 0.686,
+      "targets": [
+       0.5875,
+       0.5654,
+       0.52
+      ],
+      "leverage": 2,
+      "confidence": 50,
+      "thesis": "Один из самых слабых альтов выборки. Откат на 6–7% в плотное сопротивление даёт продолжение тренда с R:R около 2.4 до первой цели. Только лимиткой."
+     },
+     {
+      "symbol": "BTC",
+      "basket": "futures",
+      "action": "short",
+      "setup": "smc_sweep",
+      "confluence": [
+       "сопротивление 48 492 (4 касания)",
+       "equal highs 48 228 как ликвидность для выноса",
+       "VAH 4h 48 289",
+       "дневной тренд вниз, ADX 40",
+       "жёсткие ожидания по ФРС",
+       "совпадает с идеей Gemini"
+      ],
+      "entry": [
+       48600,
+       49000
+      ],
+      "stop": 49850,
+      "targets": [
+       45560,
+       44468,
+       40850
+      ],
+      "leverage": 2,
+      "confidence": 45,
+      "thesis": "Вынос максимумов выше 48 500 на праздничной ликвидности внутри дневного даунтренда. По рынку не входить, размер уменьшенный из-за экспирации 25 декабря и бычьей 4h-структуры."
+     }
+    ],
+    "changed_mind": "Убрал XRP: уверенность была всего 40, а сделка во многом дублирует риск шорта BTC при бычьей 4h-структуре. Стоп ZRO поднял с 0.684 до 0.686, уверенность по ONDO, ZRO и BTC слегка повысил после совпадения с коллегами. Общая картина прежняя: дневной даунтренд и крайний страх, лонги альтов закрыты фильтром, перед праздничной экспирацией лучше мало позиций и только лимитки.",
+    "_model": "sonnet"
+   },
+   "Gemini": {
+    "critique": [
+     {
+      "agent": "Claude",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Отличный трендовый сетап: D1 ADX 41.9 -DI, откат к FVG 0.1801 и Фибо 0.382."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 0.652–0.662 идеально попадает в 0.382–0.5 Фибоначчи от даун-импульса и сильный уровень 0.6515 (6 касаний)."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Логичный шорт от верхней границы 4H диапазона и D1 тренда down (ADX 40.3)."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "XRP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "D1 тренд вниз (ADX 32.2 -DI), вынос хаев 0.7936 у сопротивления 0.803 дает отличный R:R."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 0.768–0.772 точно в золотой зоне Фибо 0.618 (0.7647) нисходящего импульса и сопротивления 0.7717 (7 касаний)."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "ALGO на D1 и 4H в восходящем тренде (ADX 1D 28.6 +DI, RS vs BTC +55.7%). Шорт против тренда запрещен правилами."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Поддерживаю продолжение удерживания лимитного шорта."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Согласен, сопротивление 0.7717 (7 касаний) и совпадение с Фибо 0.618 дают сильный сетап."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "LTC",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "ADX 4H = 14.6 (< 20, нет тренда), импульс 4H бычий (от 40.11 до 44.41). Шорт не по Фибо-структуре."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "ARB",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "На 4H тренд бычий (ADX 23.5 +DI), шорт против 4H тренда недопустим."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Монета в тренде вверх на D1 (ADX 28.6 +DI), контртрендовая сделка."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "GRAM",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "D1 тренд down (ADX 47.4 -DI), откат 0.728–0.735 приходит к Фибо 0.382 (0.7345) и сопротивлению 0.733."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Идея верная, но стоп 0.777 слишком тесный и находится внутри уровня 0.7717. Правильный стоп над Фибо 0.786 — 0.785."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "JUP",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Импульс 4H бычий (0.1771 -> 0.2044), ADX 4H указывает на +DI. Шортить бычий импульс нельзя."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "STRK",
+      "action": "long",
+      "verdict": "disagree",
+      "comment": "BTC-фильтр включен (BTC D1 down, 4h range) — новые лонги по альтам заблокированы."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Хорошие уровни входа и стопа на пересечении сопротивления 0.7717 и Фибо 0.618."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "JST",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "JST в мощнейшем восходящем тренде D1 (ADX 26.1 +DI, RS +38.6%). Шортить только из-за перепроданности RSI крайне опасно."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.166–0.170 слишком близко к текущей цене (0.1658). Лучше брать откат выше (0.172–0.176) к FVG для R:R > 2.5."
+     }
+    ],
+    "revised_ideas": [
+     {
+      "symbol": "MNT",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 49.8 -DI",
+       "ADX 4h 35.9 -DI",
+       "Откат в зону Фибо 0.5-0.618 (0.1960-0.1992)",
+       "Сопротивление 0.1968 (3 касания)",
+       "Слабее BTC (rs_30d -30.0%)"
+      ],
+      "entry": [
+       0.196,
+       0.1995
+      ],
+      "stop": 0.2045,
+      "targets": [
+       0.1823,
+       0.1748,
+       0.1653
+      ],
+      "leverage": 2,
+      "confidence": 70,
+      "thesis": "MNT демонстрирует устойчивый нисходящий тренд на D1 и 4H с высокими значениями ADX. Текущий отскок предоставляет оптимальную точку входа в шорт от уровня Фибоначчи 0.5-0.618 и зоны сопротивления 0.1968."
+     },
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 41.9 -DI",
+       "ADX 4h 47.1 -DI",
+       "Слом структуры BOS down на 1D",
+       "Незакрытый FVG 0.1801-0.1840 выше",
+       "Слабее BTC (rs_7d -25.9%)"
+      ],
+      "entry": [
+       0.172,
+       0.176
+      ],
+      "stop": 0.1875,
+      "targets": [
+       0.1405,
+       0.117,
+       0.0875
+      ],
+      "leverage": 2,
+      "confidence": 65,
+      "thesis": "Сохраняем ранее выставленный шорт-ордер. Монета находится в мощнейшем нисходящем тренде (ADX > 40), отскок к зеркальной зоне и импульсному слому дает высокое R:R."
+     },
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "D1 downtrend (RSI 44)",
+       "4H даун-импульс от 0.806 до 0.698",
+       "Золотая зона Фибо 0.618 (0.7647)",
+       "Сопротивление 0.7717 (7 касаний)",
+       "Отрицательный фандинг -0.0466%"
+      ],
+      "entry": [
+       0.767,
+       0.772
+      ],
+      "stop": 0.785,
+      "targets": [
+       0.733,
+       0.7153,
+       0.69
+      ],
+      "leverage": 3,
+      "confidence": 66,
+      "thesis": "Добавляю шорт по TRUMP на основе единогласного консенсуса совета. Цена пришла ровно в золотую зону Фибоначчи 0.618 от нисходящего импульса 4H, где расположен сильный уровень сопротивления с 7 касаниями."
+     },
+     {
+      "symbol": "ZRO",
+      "basket": "futures",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "ADX 1d 33.2 -DI",
+       "Откат к коррекционным уровням Фибо 0.382-0.5 (0.651-0.666)",
+       "Сопротивление 0.6515 (6 касаний)",
+       "Слабее BTC (rs_7d -12.0%)"
+      ],
+      "entry": [
+       0.652,
+       0.662
+      ],
+      "stop": 0.684,
+      "targets": [
+       0.5875,
+       0.5654,
+       0.52
+      ],
+      "leverage": 2,
+      "confidence": 64,
+      "thesis": "Дневной тренд ZRO нисходящий. Цена отскакивает к сильному уровню сопротивления 0.6515, совмещенному с Фибо 0.382–0.5 от последнего даун-импульса. Стоп поджат до 0.684 за 0.618 Фибо для оптимизации R:R."
+     }
+    ],
+    "changed_mind": "Добавил в финальный план шорт-сетап по TRUMP, так как откат к 0.767–0.772 идеально совпадает с 0.618 Фибоначчи и имеет сильнейшую конфлюэнцию с уровнями других участников. Скорректировал стоп по ZRO до 0.684 вслед за Claude для улучшения R:R.",
+    "_model": "gemini-3.5-flash"
+   },
+   "Nemotron": {
+    "critique": [
+     {
+      "agent": "Claude",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Трендовый шорт в сторону нисходящего дневного тренда (ADX 1d 41.9 -DI). Вход 0.172–0.176 — лимитка на отскок, стоп 0.1875 ниже зоны сопротивления 0.1955/0.2046, цель 0.1405 у VAL 0.1403. R:R около 2.5. Подтверждаю."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 0.652–0.662 у сопротивления 0.6515 (6 касаний) и Фибо 0.382 0.651. Стоп 0.684 выше зоны, цели 0.5875 (поддержка 4 касания) и ниже. Дневной тренд вниз (ADX 33.2), шорт по тренду. R:R около 2.2."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Шорт от VAH 48 289 и сопротивления 48 492 (4 касания). Вход 48 600–49 000, стоп 49 850 выше hi20 49 588, цели 45 560 (Фибо 0.786) и 44 468 (lo20). Дневной тренд down, ADX 40.3. R:R около 2.3."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "XRP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 0.800–0.804 у сопротивления 0.803 (5 касаний) и VAH 0.8022. Стоп 0.818 выше зоны, цели 0.7608 (поддержка 3 касания = Фибо 0.618 0.7606) и 0.7355. Дневной тренд down, ADX 32.2. R:R около 2.4."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "MNT",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 0.196–0.1995 у сопротивления 0.1968 (3 касания) и Фибо 0.5–0.618 (0.1960–0.1992). Стоп 0.2045 выше сопротивления 0.204. Цели 0.1823 (lo20/поддержка) и 0.1653. ADX 1d 49.8, 4h 35.9 — шорт по сильным тренду. R:R около 2.8."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Дублирует мой сетап: вход 0.172–0.176, стоп 0.1875, цель 0.1405 у VAL 0.1403. ADX 47.1 -DI, тренд вниз. R:R около 2.5."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 0.652–0.662 у сопротивления 0.6515 (6 касаний) и Фибо 0.382–0.5. Стоп 0.689 даёт пространство над зоной. Цели 0.5875/0.5654/0.52. Тренд днём вниз. R:R около 2.1."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Вход 48 500–49 200 у сопротивления 48 492 (4 касания) и VAH 48 289. Стоп 50 200 выше hi20 49 588. Цели 45 560/43 750/40 850. Дневной тренд down. R:R около 2.2."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.767–0.772 у сопротивления 0.7717 (7 касаний) верный, но стоп 0.785 всего на 0.0002 выше сопротивления 0.7848 — шум ATR (4h ATR% 2.59 ≈ 0.02) выбьет стоп до разворота. Перенести стоп на 0.790–0.795 (зона + 0.5 ATR)."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "LTC",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 42.38–42.48 у сопротивления 42.38 (6 касаний) верен для range_bounce, но стоп 43.1 всего на 0.62 выше входа — меньше 1 ATR (4h ATR% 2.16 ≈ 0.91). 4h тренд вверх, шорт контртрендовый. Перенести стоп на ~43.50 или пропустить из-за тренда 4h вверх."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "ARB",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.107–0.108 у сопротивления 0.1077 (5 касаний) и Фибо 0.382 0.1083 верен, но стоп 0.1098 стоит на следующем уровне сопротивления — фитиль выбьет. 4h тренд вверх (ADX 23.5), шорт контртренд. Перенести стоп на 0.111–0.112 или не входить."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Шорт от сопротивления 0.1089 (4 касания), но дневной тренд вверх (EMA50 0.09733, EMA200 0.09857, ADX 28.6 +DI). Шорт контртрендовый на растущем рынке; лучше ждать пробоя поддержки 0.1056, но лонги альтов заблокированы фильтром BTC."
+     },
+     {
+      "agent": "Muse",
+      "symbol": "GRAM",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.728–0.735 у сопротивления 0.733 (4 касания) и Фибо 0.382 0.7345 верен, но стоп 0.744 на уровне сопротивления 0.7433 — фитиль выбьет. ATR 4h 2.26 ≈ 0.016, нужен стоп ≥ 0.750 (зона + 0.5 ATR). Тренд днём вниз, шорт по тренду."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.762–0.768 не у уровня — цена 0.762, сопротивление 0.7717 выше. Стоп 0.777 слишком близко к равным максимумам 0.7677 и сопротивлению. Перенести вход на 0.768–0.772, стоп на 0.785–0.790."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "JUP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.194–0.196 у Фибо 0.382 0.194, но стоп 0.199 ниже сопротивления 0.2009 (3 касания) и VAH 0.2049 — шум выбьет. Плечо 8 избыточно для диапазона. Перенести стоп на 0.202–0.203 или снизить плечо."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "STRK",
+      "action": "long",
+      "verdict": "disagree",
+      "comment": "Лонг альта заблокирован фильтром BTC (дневной тренд down, новые лонги альтов не открываем). Кроме того, вход 0.051–0.052 ниже цены 0.05536 — это откат, но фильтр приоритетнее."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.765–0.770 у сопротивления 0.7717 (7 касаний) и Фибо 0.618 0.7647 верен, но стоп 0.785 на границе зоны 0.7848 — ATR шум выбьет. Перенести стоп на 0.790–0.795."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "JST",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Шорт от sweep high 0.1695, но дневной и 4h тренд вверх (ADX 1d 26.1 +DI), RSI 4h 79.4 — перекуп в восходящем тренде не повод для контртрендового шорта с плечом 10. Вход не у сильного уровня (сопротивление 0.1763 всего 2 касания)."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Вход 0.166–0.170 по рынку не у уровня сопротивления (ближайшее 0.1955/0.2046). Стоп 0.188 даёт R:R < 2 к цели 0.14 (риск 0.02, доход 0.028). Перенести вход на откат к FVG/Фибо 0.1797–0.1841, стоп 0.1875, цель 0.1405."
+     }
+    ],
+    "revised_ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сопротивление 0.7717 (7 касаний)",
+       "равные максимумы 0.7677",
+       "Фибо 0.618 0.7647",
+       "VAH 0.8071 выше",
+       "funding -0.0466%"
+      ],
+      "entry": [
+       0.768,
+       0.772
+      ],
+      "stop": 0.795,
+      "targets": [
+       0.733,
+       0.7153,
+       0.69
+      ],
+      "leverage": 3,
+      "confidence": 60,
+      "thesis": "Шорт от зоны сопротивления с 7 касаниями в нисходящем дневном тренде. Стоп перенесён на 0.795, чтобы не выбить шумом ATR выше зоны 0.7848. Цели — поддержки 0.733 (5 касаний) и 0.7153."
+     },
+     {
+      "symbol": "ONDO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "BOS down 0.1947",
+       "ADX 4h 47.1 -DI, ADX 1d 41.9 -DI",
+       "FVG 0.1801–0.1840",
+       "Фибо 0.382 0.1797",
+       "VAL 0.1403"
+      ],
+      "entry": [
+       0.179,
+       0.184
+      ],
+      "stop": 0.1875,
+      "targets": [
+       0.1405,
+       0.117,
+       0.0875
+      ],
+      "leverage": 3,
+      "confidence": 58,
+      "thesis": "Трендовый шорт на откате к зоне FVG 0.1801–0.1840 и Фибо 0.382 0.1797. Стоп 0.1875 выше зоны, цель 0.1405 у VAL 0.1403. R:R около 2.5."
+     },
+     {
+      "symbol": "MNT",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "сопротивление 0.1968 (3 касания)",
+       "Фибо 0.5–0.618 0.1960–0.1992",
+       "ADX 1d 49.8 -DI, ADX 4h 35.9 -DI",
+       "VAL 0.1787",
+       "rs_30d -30%"
+      ],
+      "entry": [
+       0.196,
+       0.1995
+      ],
+      "stop": 0.2045,
+      "targets": [
+       0.1823,
+       0.1748,
+       0.1653
+      ],
+      "leverage": 2,
+      "confidence": 70,
+      "thesis": "Шорт по сильным нисходящим трендам D1 и 4H от зоны сопротивления 0.1968, совпадающей с Фибо 0.5–0.618. Стоп выше сопротивления 0.204. Цель 0.1823 у lo20 и поддержки 0.1835."
+     }
+    ],
+    "changed_mind": "Убрал шорт ALGO — дневной тренд вверх, шорт контртрендовый, а стоп 0.1115 слишком близко к зоне 0.1113 (меньше 0.5 ATR). Перенёс стоп TRUMP с 0.785 на 0.795, чтобы выдержать зону сопротивления 0.7848 + 0.5 ATR. Добавил шорт MNT от Gemini: сильная конвергенция уровня 0.1968, Фибо 0.5–0.618 и ADX > 35 в сторону тренда.",
+    "_model": "nvidia/nemotron-3.5-super-vl:free"
+   },
+   "Muse": {
+    "critique": [
+     {
+      "agent": "Claude",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: нет сжатия (bb_width 79) и пробоя с объёмом, но шорт от сопротивления в нисходящем тренде (ADX 47, BOS down) не противоречит данным."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: нет сжатия (bb 32) и подтверждённого пробоя (holding=false), но шорт от зоны 0.6515 (6 касаний) в дневном даунтренде допустим."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: шорт от сопротивления 48 492 (4 касания) в дневном даунтренде; нет сжатия/пробоя с объёмом, но противоречий нет."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "XRP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: у XRP сжатие (bb 20), но пробоя нет; шорт от сопротивления 0.803 (5 касаний) в дневном даунтренде не противоречит данным."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "MNT",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "подтверждаю: у MNT сжатие (bb_width 9) у верхней границы диапазона; шорт от сопротивления 0.1968 (3 касания) с ADX 1d 49.8 — стоп выше диапазона корректен."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: дублирует Claude; нет сжатия, но шорт в сильном нисходящем тренде (ADX 47) не противоречит данным."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: аналогично Claude; нет сжатия/пробоя, но шорт от сопротивления в даунтренде допустим."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: шорт от верхней границы 4h-диапазона в дневном даунтренде; нет сжатия, но противоречий нет."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: сопротивление 0.7717 (7 касаний), фандинг отрицательный; нет сжатия (bb 36), но шорт от уровня не противоречит данным."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "дневной тренд ALGO up, ADX +DI, цена у сопротивления но структура бычья — шорт против тренда без подтверждения пробоя вниз."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: повтор сетапа; нет сжатия, но шорт в сильном нисходящем тренде (ADX 47) не противоречит данным."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: отрицательный фандинг поддерживает шорт, но bb_width 36 — нет реального сжатия; вход у текущей цены допустим."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "JUP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "у JUP сжатие (bb 2), но стоп 0.199 ниже сопротивления 0.2009 (9 касаний) — будет пробит раньше цели; перенести стоп выше 0.2015, иначе R:R < 2."
+     },
+     {
+      "agent": "GPT-OSS",
+      "symbol": "STRK",
+      "action": "long",
+      "verdict": "disagree",
+      "comment": "BTC фильтр блокирует новые лонги альтов (BTC d1 down); лонг STRK противоречит фильтру совета."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: сопротивление 0.7717 (7 касаний) и фандинг отрицательный; нет сжатия, но шорт от уровня не противоречит данным."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "JST",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "у JST подтверждённый пробой вверх (holding=true, vol 1.27, CHoCH up), дневной тренд up — шорт против пробоя и тренда, ловушка."
+     },
+     {
+      "agent": "Qwen",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "нейтрально: шорт в сильном нисходящем тренде (ADX 41.9); нет сжатия, но противоречий нет."
+     }
+    ],
+    "revised_ideas": [
+     {
+      "symbol": "LTC",
+      "basket": "futures",
+      "action": "short",
+      "setup": "breakout_retest",
+      "confluence": [
+       "сжатие bb_width 0%",
+       "диапазон 41.0–44.41",
+       "пробой вниз ниже 41.0 с объёмом ≥1.5× — триггер",
+       "ретест 41.0 как сопротивления",
+       "цель = высота диапазона 3.41 ниже уровня"
+      ],
+      "entry": [
+       40.95,
+       41.0
+      ],
+      "stop": 42.0,
+      "targets": [
+       38.5,
+       37.6
+      ],
+      "leverage": 3,
+      "confidence": 62,
+      "thesis": "LTC в сжатии (bb 0%). Жду пробоя нижней границы 41.0 с объёмом; вход на ретесте 41.0, стоп внутри диапазона, цель по высоте диапазона."
+     },
+     {
+      "symbol": "GRAM",
+      "basket": "swing",
+      "action": "short",
+      "setup": "breakout_retest",
+      "confluence": [
+       "сжатие bb_width 16%",
+       "диапазон 0.706–0.767",
+       "пробой вниз ниже 0.706 — триггер",
+       "ретест 0.706",
+       "цель = высота диапазона 0.061 ниже"
+      ],
+      "entry": [
+       0.704,
+       0.706
+      ],
+      "stop": 0.73,
+      "targets": [
+       0.686,
+       0.645
+      ],
+      "leverage": 3,
+      "confidence": 58,
+      "thesis": "GRAM в сжатии (bb 16%). Жду пробоя 0.706 вниз с объёмом; вход на ретесте, стоп внутри диапазона, цель по высоте диапазона."
+     },
+     {
+      "symbol": "MNT",
+      "basket": "swing",
+      "action": "short",
+      "setup": "range_bounce",
+      "confluence": [
+       "сжатие bb_width 9%",
+       "сопротивление 0.1968 (3 касания)",
+       "ADX 1d 49.8 -DI",
+       "верхняя граница диапазона 0.203"
+      ],
+      "entry": [
+       0.196,
+       0.1995
+      ],
+      "stop": 0.2045,
+      "targets": [
+       0.1823,
+       0.1748,
+       0.1653
+      ],
+      "leverage": 2,
+      "confidence": 65,
+      "thesis": "Идея коллеги (Gemini): MNT в сжатии у сопротивления, шорт от верха диапазона в дневном даунтренде. Стоп выше диапазона, цель у нижней границы и фибо-целях."
+     }
+    ],
+    "changed_mind": "Убрал слабые шорты от сопротивления без сжатия (TRUMP, ARB, ALGO), так как моя специализация — пробои после сжатия. Перевёл LTC и GRAM на триггерные шорты на пробой нижней границы сжатого диапазона. Добавил шорт MNT от коллеги (Gemini) — сжатие у сопротивления с корректным стопом выше диапазона.",
+    "_model": "nvidia/nemotron-3.5-super-vl:free"
+   },
+   "GPT-OSS": {
+    "critique": [
+     {
+      "agent": "Claude",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Funding positive 0.01% (longs paying shorts) raises short‑squeeze risk; OI +3.4% supports downtrend but entry 0.172‑0.176 is above current 0.1658. Better entry ~0.166‑0.168, stop ~0.185."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Funding +0.01% small, OI +0.8% while price 0.617 down. Entry 0.652‑0.662 is above market; use entry ~0.62‑0.63, stop ~0.68."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Funding +0.01% modest, OI +2.1% with downtrend – okay, but entry 48600‑49000 is above current 47635. Use entry ~47500‑47800, stop ~48500."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "XRP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Funding -0.0014% (tiny) and OI +13.4% strong shorts, but entry 0.8‑0.804 > price 0.7853. Shift entry to 0.78‑0.79, stop ~0.81."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "MNT",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Funding +0.01% (long‑squeeze) and OI -0.9% falling, price near 0.1942, RSI 24.6 oversold. RR ≈ (0.196‑0.1823)/(0.2045‑0.196)=1.6 <2. Not a sound short."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Same as Claude – entry too high. Recommend entry 0.166‑0.168, stop ~0.185."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Same as Claude – entry above market. Use 0.62‑0.63 entry, stop ~0.68."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Same as Claude – entry above price. Use 47500‑47800 entry, stop ~48500."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Funding -0.0466% strong negative (short‑squeeze risk). Entry 0.768‑0.772 above price 0.762. Move entry to 0.755‑0.760, stop ~0.77."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Funding +0.01% (long‑squeeze) and OI -0.9% falling while price uptrend; RR (0.1085‑0.1027)/(0.1115‑0.1085)=0.0058/0.003≈1.9 <2. Not viable."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Same adjustment as above – entry too high; use 0.166‑0.168, stop ~0.185."
+     }
+    ],
+    "revised_ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "funding_squeeze",
+      "confluence": [
+       "negative funding -0.0466%",
+       "price below 4h EMA20 (46605)",
+       "OI down -1.0%",
+       "fib golden zone down impulse",
+       "resistance 0.7717x7/0.7848x5"
+      ],
+      "entry": [
+       0.755,
+       0.76
+      ],
+      "stop": 0.77,
+      "targets": [
+       0.74,
+       0.72,
+       0.7
+      ],
+      "leverage": 5,
+      "confidence": 68,
+      "thesis": "Сильный отрицательный funding заставляет лонгов платить шортерам, цена уже ниже EMA20 и формирует медвежий импульс. Ожидаем падения к 0.74."
+     },
+     {
+      "symbol": "JUP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "funding_squeeze",
+      "confluence": [
+       "negative funding -0.0233%",
+       "price below 4h EMA20 (46605)",
+       "OI +0.5% (slight rise)",
+       "resistance 0.2009x3/0.2061x9",
+       "fib golden zone down impulse"
+      ],
+      "entry": [
+       0.194,
+       0.196
+      ],
+      "stop": 0.199,
+      "targets": [
+       0.188,
+       0.182
+      ],
+      "leverage": 8,
+      "confidence": 62,
+      "thesis": "Отрицательный funding и небольшое увеличение OI подтверждают давление шортов. При пробое 0.2009 ожидаем откат к 0.188."
+     },
+     {
+      "symbol": "STRK",
+      "basket": "early_alts",
+      "action": "long",
+      "setup": "trend_pullback",
+      "confluence": [
+       "uptrend on D1 and 4h",
+       "positive funding 0.0068% (слабый сквиз шортов)",
+       "support 0.05041x3/0.04828x5",
+       "ADX 36.2 (сильный тренд)",
+       "fib 0.04917 near 61.8% retrace"
+      ],
+      "entry": [
+       0.051,
+       0.052
+      ],
+      "stop": 0.047,
+      "targets": [
+       0.058,
+       0.065,
+       0.072
+      ],
+      "leverage": 1,
+      "confidence": 55,
+      "thesis": "STRK в устойчивом восходящем тренде, небольшое откат к зоне поддержки и положительный funding указывают на продолжение роста."
+     },
+     {
+      "symbol": "ZRO",
+      "basket": "swing",
+      "action": "short",
+      "setup": "trend_pullback",
+      "confluence": [
+       "negative funding 0.01% (незначительно)",
+       "OI +0.8% при падении цены",
+       "price 0.617 downtrend",
+       "support 0.603x4/0.5875x4",
+       "resistance 0.6228x5/0.6515x6"
+      ],
+      "entry": [
+       0.62,
+       0.63
+      ],
+      "stop": 0.68,
+      "targets": [
+       0.5875,
+       0.565,
+       0.52
+      ],
+      "leverage": 4,
+      "confidence": 60,
+      "thesis": "Рост OI при падении цены и небольшое положительное funding подтверждают давление шортов. Входим около 0.62‑0.63, цель – 0.5875."
+     }
+    ],
+    "changed_mind": "Пересмотрел уровни входа для TRUMP, ONDO, ZRO и BTC, чтобы они соответствовали текущей цене и учитывали сигналы funding/OI. Исключил MNT и ALGO из списка из‑за неблагоприятного funding и низкого R:R.",
+    "_model": "openai/gpt-oss-120b"
+   },
+   "Qwen": {
+    "critique": [
+     {
+      "agent": "Claude",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Согласен. D1 RSI 29.8 + ADX 41.9 подтверждают сильный нисходящий тренд. Вход 0.172-0.176 находится в зоне сопротивления (fib 0.1885, локальный high), стоп 0.1875 логичен (выше структуры). R:R до первой цели 0.1405 составляет ~2.5:1. Нейтрально к моей стратегии разворотов, так как это продолжение тренда, но риск-менеджмент корректен."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Идея верная (тренд down, sweep low), но вход 0.652-0.662 слишком агрессивный относительно текущей цены 0.617. Цена уже ниже входа. Корректнее ждать ретеста к зоне 0.6228 (5 касаний) или 0.6515 (6 касаний). Если вход 0.652, стоп 0.684 далек (5% от входа), что рискованно при ATR 3.47%. Лучше стоп 0.665 (за локальным хаем/свипом)."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Противоречит данным. BTC находится в зоне поддержки 47460 (2 касания) и 46094 (6 касаний). Вход 48600-49000 — это пробой сопротивления 48492 (4 касания). Шорт против пробоя уровня с 6 касаниями поддержки ниже — ловушка. D1 RSI 43 не показывает перегрева. Лучше ждать ретеста 48492 или пробоя 46094."
+     },
+     {
+      "agent": "Claude",
+      "symbol": "XRP",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "XRP имеет OI change +13.4% и squeeze. Вход 0.8-0.804 — это верхний диапазон. Но есть сильный сигнал 'at support (3 touches)' на 0.7777. Шорт против поддержки с растущим OI — высокий риск. Лучше ждать пробоя 0.7777 вниз или ретеста 0.7922 с подтверждением слабости."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "MNT",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Сильная идея. D1 RSI 24.6 (глубокая перепроданность, но тренд down), ADX 49.8 (очень сильный тренд). Вход 0.196-0.1995 — ретест сопротивления 0.1968 (3 касания). Стоп 0.2045 (за 0.204, 2 касания). R:R до 0.1823 ~2.2:1. Подтверждаю: классический pullback в сильном тренде."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Согласен с Claude. Уровни идентичны, логика верна. ADX 41.9 подтверждает силу тренда. Вход в зоне сопротивления, стоп за структурой."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "ZRO",
+      "action": "short",
+      "verdict": "adjust",
+      "comment": "Аналогично Claude. Вход 0.652-0.662 выше текущей цены 0.617. Нужно ждать ретеста. Стоп 0.689 слишком широкий (6.5% от входа). При ATR 3.47% лучше стоп 0.665-0.670."
+     },
+     {
+      "agent": "Gemini",
+      "symbol": "BTC",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "Тот же аргумент, что и по Claude. Шорт на пробое 48492 против мощной поддержки 46094 (6 касаний) — плохой риск. BTC в режиме range на 4h, дневной тренд down, но локально цена отталкивается от дна. Лучше ждать ретеста 48492 с отказом."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "TRUMP",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Согласен с моей идеей. Уровни совпадают (вход 0.768-0.772, стоп 0.785). Funding -0.0466% подтверждает перегрев лонгов. 7 касаний сопротивления 0.7717 — мощный уровень. R:R до 0.733 ~2.5:1. Отличная сделка."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ALGO",
+      "action": "short",
+      "verdict": "disagree",
+      "comment": "ALGO имеет тренд up на D1 и H4, RSI 57.2. Вход 0.1085-0.1092 — это пробой сопротивления 0.1089 (4 касания). Шорт против пробоя уровня с растущим импульсом (ch7d +12%) — ловушка. Лучше ждать ретеста 0.1089 или пробоя 0.1113."
+     },
+     {
+      "agent": "Nemotron",
+      "symbol": "ONDO",
+      "action": "short",
+      "verdict": "agree",
+      "comment": "Согласен. Единый консенсус по ONDO. Уровни верны, тренд сильный."
+     }
+    ],
+    "revised_ideas": [
+     {
+      "symbol": "TRUMP",
+      "basket": "futures",
+      "action": "short",
+      "setup": "reversal",
+      "confluence": [
+       "Funding -0.0466% (краткий перегрев лонгов)",
+       "7 касаний сопротивления 0.7717",
+       "Fib 0.618 (0.7647) совпадает с зоной входа",
+       "D1 RSI 44 (слабый импульс, нет перегрева на дневке, но локально да)"
+      ],
+      "entry": [
+       0.765,
+       0.77
+      ],
+      "stop": 0.785,
+      "targets": [
+       0.733,
+       0.715,
+       0.7
+      ],
+      "leverage": 5,
+      "confidence": 75,
+      "thesis": "Цена отбивается от мощного сопротивления 0.7717 (7 касаний) в зоне Fib 0.618. Негативный funding указывает на то, что лонги уже перегреты локально, а дневной тренд нисходящий. Вход на ретесте сопротивления с целью возврата к поддержке 0.733. Подтверждено Nemotron."
+     }
+    ],
+    "_model": "qwen/qwen3.8-27b"
+   }
+  },
+  "final_ideas": {
+   "Claude": [
+    {
+     "symbol": "ONDO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "news_catalyst",
+     "confluence": [
+      "дневка: BOS down, LH+LL",
+      "ADX 4h 47 при -DI",
+      "слабость к BTC −26% за 7д",
+      "отскок к FVG 0.180–0.184 и Фибо 0.382 (0.180)",
+      "спор за контроль над компанией",
+      "разлок около 18 января"
+     ],
+     "entry": [
+      0.172,
+      0.176
+     ],
+     "stop": 0.1875,
+     "targets": [
+      0.1405,
+      0.117,
+      0.0875
+     ],
+     "leverage": 2,
+     "confidence": 52,
+     "thesis": "Действующая заявка, новый объём не добавлять. Новостной фон и техника смотрят вниз. Без входа снять 24 декабря в 20:00. RSI 1d 29.8, поэтому по рынку не догонять."
+    },
+    {
+     "symbol": "ZRO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "дневной и 4h тренд вниз",
+      "зона 0.6515 с 6 касаниями",
+      "Фибо 0.382 = 0.651",
+      "EMA50 4h 0.655",
+      "слабость к BTC −12% за 7д",
+      "совпадает с идеей Gemini"
+     ],
+     "entry": [
+      0.652,
+      0.662
+     ],
+     "stop": 0.686,
+     "targets": [
+      0.5875,
+      0.5654,
+      0.52
+     ],
+     "leverage": 2,
+     "confidence": 50,
+     "thesis": "Один из самых слабых альтов выборки. Откат на 6–7% в плотное сопротивление даёт продолжение тренда с R:R около 2.4 до первой цели. Только лимиткой."
+    },
+    {
+     "symbol": "BTC",
+     "basket": "futures",
+     "action": "short",
+     "setup": "smc_sweep",
+     "confluence": [
+      "сопротивление 48 492 (4 касания)",
+      "equal highs 48 228 как ликвидность для выноса",
+      "VAH 4h 48 289",
+      "дневной тренд вниз, ADX 40",
+      "жёсткие ожидания по ФРС",
+      "совпадает с идеей Gemini"
+     ],
+     "entry": [
+      48600,
+      49000
+     ],
+     "stop": 49850,
+     "targets": [
+      45560,
+      44468,
+      40850
+     ],
+     "leverage": 2,
+     "confidence": 45,
+     "thesis": "Вынос максимумов выше 48 500 на праздничной ликвидности внутри дневного даунтренда. По рынку не входить, размер уменьшенный из-за экспирации 25 декабря и бычьей 4h-структуры."
+    }
+   ],
+   "Gemini": [
+    {
+     "symbol": "MNT",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "ADX 1d 49.8 -DI",
+      "ADX 4h 35.9 -DI",
+      "Откат в зону Фибо 0.5-0.618 (0.1960-0.1992)",
+      "Сопротивление 0.1968 (3 касания)",
+      "Слабее BTC (rs_30d -30.0%)"
+     ],
+     "entry": [
+      0.196,
+      0.1995
+     ],
+     "stop": 0.2045,
+     "targets": [
+      0.1823,
+      0.1748,
+      0.1653
+     ],
+     "leverage": 2,
+     "confidence": 70,
+     "thesis": "MNT демонстрирует устойчивый нисходящий тренд на D1 и 4H с высокими значениями ADX. Текущий отскок предоставляет оптимальную точку входа в шорт от уровня Фибоначчи 0.5-0.618 и зоны сопротивления 0.1968."
+    },
+    {
+     "symbol": "ONDO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "ADX 1d 41.9 -DI",
+      "ADX 4h 47.1 -DI",
+      "Слом структуры BOS down на 1D",
+      "Незакрытый FVG 0.1801-0.1840 выше",
+      "Слабее BTC (rs_7d -25.9%)"
+     ],
+     "entry": [
+      0.172,
+      0.176
+     ],
+     "stop": 0.1875,
+     "targets": [
+      0.1405,
+      0.117,
+      0.0875
+     ],
+     "leverage": 2,
+     "confidence": 65,
+     "thesis": "Сохраняем ранее выставленный шорт-ордер. Монета находится в мощнейшем нисходящем тренде (ADX > 40), отскок к зеркальной зоне и импульсному слому дает высокое R:R."
+    },
+    {
+     "symbol": "TRUMP",
+     "basket": "futures",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "D1 downtrend (RSI 44)",
+      "4H даун-импульс от 0.806 до 0.698",
+      "Золотая зона Фибо 0.618 (0.7647)",
+      "Сопротивление 0.7717 (7 касаний)",
+      "Отрицательный фандинг -0.0466%"
+     ],
+     "entry": [
+      0.767,
+      0.772
+     ],
+     "stop": 0.785,
+     "targets": [
+      0.733,
+      0.7153,
+      0.69
+     ],
+     "leverage": 3,
+     "confidence": 66,
+     "thesis": "Добавляю шорт по TRUMP на основе единогласного консенсуса совета. Цена пришла ровно в золотую зону Фибоначчи 0.618 от нисходящего импульса 4H, где расположен сильный уровень сопротивления с 7 касаниями."
+    },
+    {
+     "symbol": "ZRO",
+     "basket": "futures",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "ADX 1d 33.2 -DI",
+      "Откат к коррекционным уровням Фибо 0.382-0.5 (0.651-0.666)",
+      "Сопротивление 0.6515 (6 касаний)",
+      "Слабее BTC (rs_7d -12.0%)"
+     ],
+     "entry": [
+      0.652,
+      0.662
+     ],
+     "stop": 0.684,
+     "targets": [
+      0.5875,
+      0.5654,
+      0.52
+     ],
+     "leverage": 2,
+     "confidence": 64,
+     "thesis": "Дневной тренд ZRO нисходящий. Цена отскакивает к сильному уровню сопротивления 0.6515, совмещенному с Фибо 0.382–0.5 от последнего даун-импульса. Стоп поджат до 0.684 за 0.618 Фибо для оптимизации R:R."
+    }
+   ],
+   "Nemotron": [
+    {
+     "symbol": "TRUMP",
+     "basket": "futures",
+     "action": "short",
+     "setup": "range_bounce",
+     "confluence": [
+      "сопротивление 0.7717 (7 касаний)",
+      "равные максимумы 0.7677",
+      "Фибо 0.618 0.7647",
+      "VAH 0.8071 выше",
+      "funding -0.0466%"
+     ],
+     "entry": [
+      0.768,
+      0.772
+     ],
+     "stop": 0.795,
+     "targets": [
+      0.733,
+      0.7153,
+      0.69
+     ],
+     "leverage": 3,
+     "confidence": 60,
+     "thesis": "Шорт от зоны сопротивления с 7 касаниями в нисходящем дневном тренде. Стоп перенесён на 0.795, чтобы не выбить шумом ATR выше зоны 0.7848. Цели — поддержки 0.733 (5 касаний) и 0.7153."
+    },
+    {
+     "symbol": "ONDO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "BOS down 0.1947",
+      "ADX 4h 47.1 -DI, ADX 1d 41.9 -DI",
+      "FVG 0.1801–0.1840",
+      "Фибо 0.382 0.1797",
+      "VAL 0.1403"
+     ],
+     "entry": [
+      0.179,
+      0.184
+     ],
+     "stop": 0.1875,
+     "targets": [
+      0.1405,
+      0.117,
+      0.0875
+     ],
+     "leverage": 3,
+     "confidence": 58,
+     "thesis": "Трендовый шорт на откате к зоне FVG 0.1801–0.1840 и Фибо 0.382 0.1797. Стоп 0.1875 выше зоны, цель 0.1405 у VAL 0.1403. R:R около 2.5."
+    },
+    {
+     "symbol": "MNT",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "сопротивление 0.1968 (3 касания)",
+      "Фибо 0.5–0.618 0.1960–0.1992",
+      "ADX 1d 49.8 -DI, ADX 4h 35.9 -DI",
+      "VAL 0.1787",
+      "rs_30d -30%"
+     ],
+     "entry": [
+      0.196,
+      0.1995
+     ],
+     "stop": 0.2045,
+     "targets": [
+      0.1823,
+      0.1748,
+      0.1653
+     ],
+     "leverage": 2,
+     "confidence": 70,
+     "thesis": "Шорт по сильным нисходящим трендам D1 и 4H от зоны сопротивления 0.1968, совпадающей с Фибо 0.5–0.618. Стоп выше сопротивления 0.204. Цель 0.1823 у lo20 и поддержки 0.1835."
+    }
+   ],
+   "Muse": [
+    {
+     "symbol": "LTC",
+     "basket": "futures",
+     "action": "short",
+     "setup": "breakout_retest",
+     "confluence": [
+      "сжатие bb_width 0%",
+      "диапазон 41.0–44.41",
+      "пробой вниз ниже 41.0 с объёмом ≥1.5× — триггер",
+      "ретест 41.0 как сопротивления",
+      "цель = высота диапазона 3.41 ниже уровня"
+     ],
+     "entry": [
+      40.95,
+      41.0
+     ],
+     "stop": 42.0,
+     "targets": [
+      38.5,
+      37.6
+     ],
+     "leverage": 3,
+     "confidence": 62,
+     "thesis": "LTC в сжатии (bb 0%). Жду пробоя нижней границы 41.0 с объёмом; вход на ретесте 41.0, стоп внутри диапазона, цель по высоте диапазона."
+    },
+    {
+     "symbol": "GRAM",
+     "basket": "swing",
+     "action": "short",
+     "setup": "breakout_retest",
+     "confluence": [
+      "сжатие bb_width 16%",
+      "диапазон 0.706–0.767",
+      "пробой вниз ниже 0.706 — триггер",
+      "ретест 0.706",
+      "цель = высота диапазона 0.061 ниже"
+     ],
+     "entry": [
+      0.704,
+      0.706
+     ],
+     "stop": 0.73,
+     "targets": [
+      0.686,
+      0.645
+     ],
+     "leverage": 3,
+     "confidence": 58,
+     "thesis": "GRAM в сжатии (bb 16%). Жду пробоя 0.706 вниз с объёмом; вход на ретесте, стоп внутри диапазона, цель по высоте диапазона."
+    },
+    {
+     "symbol": "MNT",
+     "basket": "swing",
+     "action": "short",
+     "setup": "range_bounce",
+     "confluence": [
+      "сжатие bb_width 9%",
+      "сопротивление 0.1968 (3 касания)",
+      "ADX 1d 49.8 -DI",
+      "верхняя граница диапазона 0.203"
+     ],
+     "entry": [
+      0.196,
+      0.1995
+     ],
+     "stop": 0.2045,
+     "targets": [
+      0.1823,
+      0.1748,
+      0.1653
+     ],
+     "leverage": 2,
+     "confidence": 65,
+     "thesis": "Идея коллеги (Gemini): MNT в сжатии у сопротивления, шорт от верха диапазона в дневном даунтренде. Стоп выше диапазона, цель у нижней границы и фибо-целях."
+    }
+   ],
+   "GPT-OSS": [
+    {
+     "symbol": "TRUMP",
+     "basket": "futures",
+     "action": "short",
+     "setup": "funding_squeeze",
+     "confluence": [
+      "negative funding -0.0466%",
+      "price below 4h EMA20 (46605)",
+      "OI down -1.0%",
+      "fib golden zone down impulse",
+      "resistance 0.7717x7/0.7848x5"
+     ],
+     "entry": [
+      0.755,
+      0.76
+     ],
+     "stop": 0.77,
+     "targets": [
+      0.74,
+      0.72,
+      0.7
+     ],
+     "leverage": 5,
+     "confidence": 68,
+     "thesis": "Сильный отрицательный funding заставляет лонгов платить шортерам, цена уже ниже EMA20 и формирует медвежий импульс. Ожидаем падения к 0.74."
+    },
+    {
+     "symbol": "JUP",
+     "basket": "futures",
+     "action": "short",
+     "setup": "funding_squeeze",
+     "confluence": [
+      "negative funding -0.0233%",
+      "price below 4h EMA20 (46605)",
+      "OI +0.5% (slight rise)",
+      "resistance 0.2009x3/0.2061x9",
+      "fib golden zone down impulse"
+     ],
+     "entry": [
+      0.194,
+      0.196
+     ],
+     "stop": 0.199,
+     "targets": [
+      0.188,
+      0.182
+     ],
+     "leverage": 8,
+     "confidence": 62,
+     "thesis": "Отрицательный funding и небольшое увеличение OI подтверждают давление шортов. При пробое 0.2009 ожидаем откат к 0.188."
+    },
+    {
+     "symbol": "STRK",
+     "basket": "early_alts",
+     "action": "long",
+     "setup": "trend_pullback",
+     "confluence": [
+      "uptrend on D1 and 4h",
+      "positive funding 0.0068% (слабый сквиз шортов)",
+      "support 0.05041x3/0.04828x5",
+      "ADX 36.2 (сильный тренд)",
+      "fib 0.04917 near 61.8% retrace"
+     ],
+     "entry": [
+      0.051,
+      0.052
+     ],
+     "stop": 0.047,
+     "targets": [
+      0.058,
+      0.065,
+      0.072
+     ],
+     "leverage": 1,
+     "confidence": 55,
+     "thesis": "STRK в устойчивом восходящем тренде, небольшое откат к зоне поддержки и положительный funding указывают на продолжение роста."
+    },
+    {
+     "symbol": "ZRO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "negative funding 0.01% (незначительно)",
+      "OI +0.8% при падении цены",
+      "price 0.617 downtrend",
+      "support 0.603x4/0.5875x4",
+      "resistance 0.6228x5/0.6515x6"
+     ],
+     "entry": [
+      0.62,
+      0.63
+     ],
+     "stop": 0.68,
+     "targets": [
+      0.5875,
+      0.565,
+      0.52
+     ],
+     "leverage": 4,
+     "confidence": 60,
+     "thesis": "Рост OI при падении цены и небольшое положительное funding подтверждают давление шортов. Входим около 0.62‑0.63, цель – 0.5875."
+    }
+   ],
+   "Qwen": [
+    {
+     "symbol": "TRUMP",
+     "basket": "futures",
+     "action": "short",
+     "setup": "reversal",
+     "confluence": [
+      "Funding -0.0466% (краткий перегрев лонгов)",
+      "7 касаний сопротивления 0.7717",
+      "Fib 0.618 (0.7647) совпадает с зоной входа",
+      "D1 RSI 44 (слабый импульс, нет перегрева на дневке, но локально да)"
+     ],
+     "entry": [
+      0.765,
+      0.77
+     ],
+     "stop": 0.785,
+     "targets": [
+      0.733,
+      0.715,
+      0.7
+     ],
+     "leverage": 5,
+     "confidence": 75,
+     "thesis": "Цена отбивается от мощного сопротивления 0.7717 (7 касаний) в зоне Fib 0.618. Негативный funding указывает на то, что лонги уже перегреты локально, а дневной тренд нисходящий. Вход на ретесте сопротивления с целью возврата к поддержке 0.733. Подтверждено Nemotron."
+    }
+   ]
+  },
+  "judge": {
+   "headline": "Лонги альтов закрыты фильтром BTC. Держим шорт GRAM в безубытке и заявку ONDO до 20:00, новая заявка одна: шорт ZRO от 0.652–0.660",
+   "market_summary": "Режим risk_off: индекс страха 13, капитализация рынка за сутки −1.7%, доминирование BTC 54%. BTC стоит 47 636 (+6.2% за неделю, −20.8% за месяц): дневка вниз (ADX 40, цена ниже EMA50 55 921), но на 4h бычья структура HH+HL внутри диапазона 44 468–49 588. Ноябрьский PCE вышел горячим, рынок закладывает повышение ставки, и BTC отдал часть роста выше 48 000. Это давит на рисковые активы, но сильного продолжения вниз пока нет. Объёмы низкие, рынок праздничный, а 25 декабря, по данным Claude, проходит крупная экспирация опционов BTC, поэтому возможны ложные выносы в обе стороны. Последние шорты по ETH, BNB и SOL закрылись по стопу на этом отскоке, поэтому шортить сильные монеты не стоит. Берём только самые слабые к BTC альты и только лимитками от сопротивления.",
+   "market_regime": "risk_off",
+   "btc_outlook": "Базово: боковик 44 468–49 588 внутри дневного нисходящего тренда. Сопротивления: 48 230–48 490, затем 49 588 и 51 020–51 100. Поддержки: 46 095 (6 касаний), 44 468, 43 517. Закрытие 1ч ниже 44 400 открывает путь к 40 900. Дневное закрытие выше 51 100 ломает медвежий сценарий.",
+   "plan": [
+    {
+     "symbol": "GRAM",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "дневной тренд вниз: ADX 47.4 при -DI, структура LH+LL",
+      "4h ниже EMA20 0.7285 и EMA50 0.7399",
+      "слабее BTC на 9.5% за 7 дней",
+      "сопротивления 0.733 (4 касания) и 0.7433 (3 касания) над ценой"
+     ],
+     "trade_type": "swing",
+     "market": "futures",
+     "entry": [
+      0.75,
+      0.758
+     ],
+     "stop": 0.754,
+     "targets": [
+      0.69,
+      0.65,
+      0.626
+     ],
+     "leverage": 2,
+     "horizon": "до 3 дней",
+     "confidence": 62,
+     "votes": [
+      "Muse",
+      "Gemini",
+      "Nemotron"
+     ],
+     "entry_mode": "limit",
+     "when": "Позиция уже открыта от 0.754: держать, новых заявок не ставить, объём не добавлять. Стоп 0.754, пересмотр 27 декабря в 08:00.",
+     "valid_until": "2026-12-27 08:00",
+     "trigger": null,
+     "why": "Шорт в прибыли около 4.6% (цена 0.719), стоп стоит в безубытке. Тренд вниз на дневке и 4h сохраняется, уровень отмены не пробит, причин закрывать нет.",
+     "fundamentals": "Gram (бывший Toncoin) — токен сети, связанной с экосистемой Telegram. Капитализация около $2.1 млрд. В ленте за сутки новостей по монете нет.",
+     "how_to_enter": "Не входить заново. На 0.690 закрыть 40–50%, на 0.650 ещё 30%, остаток вести к 0.626. После первой цели стоп перенести на 0.734, за сопротивление 0.733.",
+     "risks": "Сжатие на 4h (ширина полос в 16-м процентиле) может разрешиться вверх. Двойное дно 0.7065 способно дать отскок до первой цели. При резком движении возможно проскальзывание стопа.",
+     "invalidation": "Возврат к 0.754 закрывает сделку по стопу. Закрытие 4h выше 0.7433 — повод выйти раньше."
+    },
+    {
+     "symbol": "ONDO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "дневка: BOS down на 0.1947, структура LH+LL",
+      "ADX 47.1 на 4h и 41.9 на дневке, оба при -DI",
+      "слабее BTC на 25.9% за 7 дней",
+      "над зоной входа FVG 0.1801–0.184 и EMA50 4h 0.1839",
+      "за идею 6 из 6 аналитиков"
+     ],
+     "trade_type": "swing",
+     "market": "futures",
+     "entry": [
+      0.172,
+      0.176
+     ],
+     "stop": 0.1875,
+     "targets": [
+      0.1405,
+      0.117,
+      0.0875
+     ],
+     "leverage": 2,
+     "horizon": "до 3 дней после входа",
+     "confidence": 62,
+     "votes": [
+      "Claude",
+      "Gemini",
+      "Nemotron",
+      "Muse",
+      "GPT-OSS",
+      "Qwen"
+     ],
+     "entry_mode": "limit",
+     "when": "Держать выставленные sell-лимитки 0.172–0.176 (цена 0.1658, нужен рост на 3.7–6.2%). По рынку не шортить. Снять 24 декабря в 20:00, если входа нет.",
+     "valid_until": "2026-12-24 20:00",
+     "trigger": null,
+     "why": "Один из самых сильных нисходящих трендов в выборке. Отскок +7.2% за сутки приближает цену к зоне продажи. R:R к первой цели около 2.5, стоп шириной около 1.8 ATR 4h.",
+     "fundamentals": "Ondo — проект токенизации реальных активов. Капитализация около $808 млн, за месяц −42.6%. Claude указывает на спор за контроль над компанией и разлок около 18 января; в ленте за сутки этих новостей нет.",
+     "how_to_enter": "Половина объёма на 0.172, половина на 0.176. На 0.1405 закрыть 50% и перенести стоп в безубыток, на 0.117 ещё 30%, остаток держать к 0.0875 как дальнюю цель.",
+     "risks": "RSI дневки 29.8, монета перепродана, OI вырос на 3.4%: возможен резкий отскок в FVG 0.180–0.184 ещё до снижения. Первая цель совпадает с минимумом 0.1403, там вероятна реакция покупателей.",
+     "invalidation": "Закрытие 4h выше 0.1875. Если до входа 1ч закроется выше 0.180, заявку снять."
+    },
+    {
+     "symbol": "ZRO",
+     "basket": "swing",
+     "action": "short",
+     "setup": "trend_pullback",
+     "confluence": [
+      "тренд вниз на дневке (ADX 33.2, -DI) и на 4h",
+      "сопротивление 0.6515 с 6 касаниями",
+      "Фибо 0.382 = 0.651 и EMA50 4h 0.6549 в той же зоне",
+      "двойная вершина 0.6575 внутри зоны входа",
+      "слабее BTC на 12% за 7 дней, за идею 6 из 6"
+     ],
+     "trade_type": "swing",
+     "market": "futures",
+     "entry": [
+      0.652,
+      0.66
+     ],
+     "stop": 0.686,
+     "targets": [
+      0.5875,
+      0.5654,
+      0.52
+     ],
+     "leverage": 2,
+     "horizon": "до 3 дней после входа",
+     "confidence": 60,
+     "votes": [
+      "Claude",
+      "Gemini",
+      "GPT-OSS",
+      "Nemotron",
+      "Muse",
+      "Qwen"
+     ],
+     "entry_mode": "limit",
+     "when": "Сейчас выставить sell-лимитки 0.652–0.660 (цена 0.617, нужен рост на 5.7–7.0%). По рынку не шортить. Снять 25 декабря в 20:00, если входа нет.",
+     "valid_until": "2026-12-25 20:00",
+     "trigger": null,
+     "why": "В одной зоне сходятся уровень с 6 касаниями, Фибо 0.382, EMA50 и ликвидность над 0.6575. Монета слабее рынка, тренд совпадает на двух таймфреймах. R:R к первой цели около 2.3, стоп стоит за Фибо 0.618 (0.682) и равен примерно 1.4 ATR 4h.",
+     "fundamentals": "LayerZero — протокол передачи сообщений и активов между блокчейнами. Капитализация около $404 млн, за месяц −45.2%. В ленте за сутки новостей по монете нет.",
+     "how_to_enter": "Половина объёма на 0.652, половина на 0.660. На 0.5875 закрыть 50% и перенести стоп в безубыток, на 0.5654 ещё 30%, остаток к 0.520. Если за 48 часов после входа цена не уйдёт ниже 0.630, выйти по рынку.",
+     "risks": "Недавно сняты минимумы под 0.611 с возвратом выше, пробой вниз не удержался: отскок может оказаться сильнее. По пути к цели стоит поддержка 0.603 (4 касания). Рост BTC выше 48 500 потянет альты вверх.",
+     "invalidation": "Закрытие 4h выше 0.682 или закрытие 4h BTC выше 49 600 до входа: заявку снять."
+    }
+   ],
+   "avoid": [
+    {
+     "symbol": "TRUMP",
+     "reason": "За шорт 6 из 6, но арифметика не сходится: со стопом 1.2 ATR 4h (около 0.793) R:R до 0.733 всего около 1.5. Funding −0.047% означает, что шортисты платят лонгистам и толпа уже в шорте, а это риск сквиза."
+    },
+    {
+     "symbol": "MNT",
+     "reason": "Тренд вниз, но стоп совета 0.2045 уже нормы 1.2 ATR. Со стопом 0.206 R:R до 0.1823 около 1.9. RSI дневки 24.6, OI всего $1.1 млн: поздно и неликвидно."
+    },
+    {
+     "symbol": "JUP",
+     "reason": "Шорт против бычьей 4h-структуры, funding −0.023%, сжатие во 2-м процентиле. Стоп 0.199 меньше 1 ATR 4h."
+    },
+    {
+     "symbol": "LTC",
+     "reason": "Совет разделился 2 на 2. Пробоя 41.0 ещё нет, ADX 4h 14.6, MACD развернулся вверх, стоп 42.0 уже нормы для свинга."
+    },
+    {
+     "symbol": "STRK",
+     "reason": "Лонг запрещён фильтром BTC, 4 аналитика против. После +46.6% за неделю R:R до 0.058 около 1.4."
+    },
+    {
+     "symbol": "VVV",
+     "reason": "У максимумов снята ликвидность над 32.64: лонг поздний и под фильтром, шорт против сильного тренда."
+    },
+    {
+     "symbol": "JST",
+     "reason": "RSI 4h 79.4 после выноса максимумов. Лонг под фильтром, шорт против дневного тренда."
+    }
+   ],
+   "watchlist": [
+    {
+     "symbol": "BTC",
+     "action": "short",
+     "trigger": "Закрытие 1ч ниже 44 400: потеря нижней границы 4h-диапазона 44 468",
+     "direction": "below",
+     "level": 44400,
+     "valid_until": "2026-12-26 20:00",
+     "stop": 45750,
+     "targets": [
+      40900,
+      38900
+     ],
+     "then": "Шорт на ретесте 44 300–44 600, стоп 45 750, цели 40 900 и 38 900, плечо до 2, половинный размер. На 43 517 возможна реакция: там сократить риск. Ниже 44 000 не догонять."
+    }
+   ],
+   "previous_review": [
+    {
+     "symbol": "GRAM",
+     "action": "short",
+     "was": "trade",
+     "status": "в силе",
+     "reason": "Вход исполнен по 0.754, цена 0.719, стоп в безубытке. Дневной ADX 47.4 при -DI, отмены нет. Мнение Muse, что заявка истекла, неверно: позиция открыта."
+    },
+    {
+     "symbol": "ONDO",
+     "action": "short",
+     "was": "trade",
+     "status": "в силе",
+     "reason": "Цена 0.1658 подошла к зоне 0.172–0.176, до неё 3.7%. Стоп 0.1875 не задет, тренд вниз сохраняется. Уровни и срок до 20:00 прежние."
+    },
+    {
+     "symbol": "ONDO",
+     "action": "short",
+     "was": "plan",
+     "status": "в силе",
+     "reason": "Та же заявка, что в журнале: уровни без изменений, второй объём не ставить."
+    },
+    {
+     "symbol": "ZRO",
+     "action": "short",
+     "was": "near",
+     "status": "изменена",
+     "reason": "Зона 0.652–0.660 прежняя, стоп 0.689 → 0.686 (за Фибо 0.682), R:R вырос примерно с 2.1 до 2.3. За идею теперь 6 из 6, уверенность 54 → 60, переведена в план."
+    },
+    {
+     "symbol": "BTC",
+     "action": "short",
+     "was": "near",
+     "status": "отменена",
+     "reason": "Кандидат не прошёл порог и не стал сильнее: 4h-структура HH+HL, +DI, OI +2.1%, цена поднялась с 47 065 до 47 636. Стоп 49 850 из новой версии уже нормы 1.2 ATR, а впереди экспирация 25 декабря."
+    },
+    {
+     "symbol": "BTC",
+     "action": "short",
+     "was": "watch",
+     "status": "изменена",
+     "reason": "Триггер 43 700 не сработал, до него 8.3%. Нижняя граница диапазона теперь 44 468, поэтому уровень перенесён на 44 400, стоп на 45 750, срок до 26 декабря 20:00."
+    }
+   ],
+   "disagreements": [
+    "TRUMP: все шестеро за шорт, но председатель не берёт из-за R:R около 1.5 и платного для шортистов funding. GPT-OSS и Qwen прочитали отрицательный funding как перегрев лонгов, хотя он означает перевес шортов.",
+    "BTC: Claude, Gemini, Nemotron, Muse и GPT-OSS за шорт от 48 600–49 000, Qwen против и указывает на поддержки 47 460 и 46 095. При этом сам Nemotron держит BTC в списке «избегать».",
+    "MNT: пятеро за шорт, GPT-OSS против из-за RSI 24.6 и падающего OI. Nemotron одновременно предлагает шорт и пишет, что R:R меньше 2.",
+    "GRAM: Muse, Gemini и Nemotron за новый шорт на пробое 0.706, Claude против, так как это удвоит открытую позицию. Председатель согласен с Claude.",
+    "ONDO: Nemotron хотел входить выше, на 0.179–0.184, остальные за действующую зону 0.172–0.176. Зона оставлена.",
+    "ZRO: GPT-OSS предлагал вход 0.620–0.630, но от этой зоны R:R до 0.5875 меньше 1. Выбрана зона 0.652–0.660.",
+    "LTC и JUP: Muse и GPT-OSS за шорты, Claude и Gemini против из-за бычьего 4h-импульса."
+   ],
+   "risk_note": "Риск на сделку 0.5–0.75% депозита, плечо не выше 2. ONDO и ZRO — это по сути одна ставка на слабость альтов: общий риск по ним не больше 1.25%. За 30 дней в плюс закрылось 31% сигналов при среднем +0.13R, поэтому стопы не двигать и убытки не усреднять. 24–26 декабря ликвидность тонкая: не входить по рынку, перед экспирацией 25 декабря не увеличивать позиции. Если BTC закроет 4h выше 49 600, снять неисполненные шорты. Это аналитика, а не гарантия результата.",
+   "_model": "opus"
+  },
+  "judge_model": "claude_cli:opus",
+  "min_votes": 3,
+  "support": {
+   "ONDO|short": {
+    "for": [
+     "Claude",
+     "Gemini",
+     "Nemotron",
+     "Muse",
+     "GPT-OSS",
+     "Qwen"
+    ],
+    "authors": [
+     "Claude",
+     "Gemini",
+     "Nemotron"
+    ],
+    "against": [],
+    "adjust": [
+     "GPT-OSS"
+    ],
+    "setups": [
+     "news_catalyst",
+     "trend_pullback"
+    ],
+    "confluence": [
+     "дневка: BOS down, LH+LL",
+     "ADX 4h 47 при -DI",
+     "слабость к BTC −26% за 7д",
+     "отскок к FVG 0.180–0.184 и Фибо 0.382 (0.180)",
+     "спор за контроль над компанией",
+     "разлок около 18 января",
+     "ADX 1d 41.9 -DI",
+     "ADX 4h 47.1 -DI",
+     "Слом структуры BOS down на 1D",
+     "Незакрытый FVG 0.1801-0.1840 выше",
+     "Слабее BTC (rs_7d -25.9%)",
+     "BOS down 0.1947",
+     "ADX 4h 47.1 -DI, ADX 1d 41.9 -DI",
+     "FVG 0.1801–0.1840",
+     "Фибо 0.382 0.1797",
+     "VAL 0.1403"
+    ],
+    "objections": [],
+    "lenses": [
+     "news",
+     "trend",
+     "levels",
+     "breakout",
+     "derivatives",
+     "reversal"
+    ]
+   },
+   "ZRO|short": {
+    "for": [
+     "Claude",
+     "Gemini",
+     "GPT-OSS",
+     "Nemotron",
+     "Muse",
+     "Qwen"
+    ],
+    "authors": [
+     "Claude",
+     "Gemini",
+     "GPT-OSS"
+    ],
+    "against": [],
+    "adjust": [
+     "Qwen"
+    ],
+    "setups": [
+     "trend_pullback"
+    ],
+    "confluence": [
+     "дневной и 4h тренд вниз",
+     "зона 0.6515 с 6 касаниями",
+     "Фибо 0.382 = 0.651",
+     "EMA50 4h 0.655",
+     "слабость к BTC −12% за 7д",
+     "совпадает с идеей Gemini",
+     "ADX 1d 33.2 -DI",
+     "Откат к коррекционным уровням Фибо 0.382-0.5 (0.651-0.666)",
+     "Сопротивление 0.6515 (6 касаний)",
+     "Слабее BTC (rs_7d -12.0%)",
+     "negative funding 0.01% (незначительно)",
+     "OI +0.8% при падении цены",
+     "price 0.617 downtrend",
+     "support 0.603x4/0.5875x4",
+     "resistance 0.6228x5/0.6515x6",
+     "Nemotron: Вход 0.652–0.662 у сопротивления 0.6515 (6 касаний) и Фибо 0.382 0.651. Стоп 0.6"
+    ],
+    "objections": [],
+    "lenses": [
+     "news",
+     "trend",
+     "derivatives",
+     "levels",
+     "breakout",
+     "reversal"
+    ]
+   },
+   "BTC|short": {
+    "for": [
+     "Claude",
+     "Gemini",
+     "Nemotron",
+     "Muse",
+     "GPT-OSS"
+    ],
+    "authors": [
+     "Claude"
+    ],
+    "against": [
+     "Qwen"
+    ],
+    "adjust": [
+     "GPT-OSS"
+    ],
+    "setups": [
+     "smc_sweep"
+    ],
+    "confluence": [
+     "сопротивление 48 492 (4 касания)",
+     "equal highs 48 228 как ликвидность для выноса",
+     "VAH 4h 48 289",
+     "дневной тренд вниз, ADX 40",
+     "жёсткие ожидания по ФРС",
+     "совпадает с идеей Gemini",
+     "Gemini: Логичный шорт от верхней границы 4H диапазона и D1 тренда down (ADX 40.3).",
+     "Nemotron: Шорт от VAH 48 289 и сопротивления 48 492 (4 касания). Вход 48 600–49 000, стоп "
+    ],
+    "objections": [
+     "Qwen: Противоречит данным. BTC находится в зоне поддержки 47460 (2 касания) и 46094 (6 касаний). Вход 4860"
+    ],
+    "lenses": [
+     "news",
+     "trend",
+     "levels",
+     "breakout",
+     "derivatives"
+    ]
+   },
+   "MNT|short": {
+    "for": [
+     "Gemini",
+     "Nemotron",
+     "Muse",
+     "Claude",
+     "Qwen"
+    ],
+    "authors": [
+     "Gemini",
+     "Nemotron",
+     "Muse"
+    ],
+    "against": [
+     "GPT-OSS"
+    ],
+    "adjust": [
+     "Claude"
+    ],
+    "setups": [
+     "trend_pullback",
+     "range_bounce"
+    ],
+    "confluence": [
+     "ADX 1d 49.8 -DI",
+     "ADX 4h 35.9 -DI",
+     "Откат в зону Фибо 0.5-0.618 (0.1960-0.1992)",
+     "Сопротивление 0.1968 (3 касания)",
+     "Слабее BTC (rs_30d -30.0%)",
+     "сопротивление 0.1968 (3 касания)",
+     "Фибо 0.5–0.618 0.1960–0.1992",
+     "ADX 1d 49.8 -DI, ADX 4h 35.9 -DI",
+     "VAL 0.1787",
+     "rs_30d -30%",
+     "сжатие bb_width 9%",
+     "верхняя граница диапазона 0.203",
+     "Qwen: Сильная идея. D1 RSI 24.6 (глубокая перепроданность, но тренд down), ADX 49.8 (о"
+    ],
+    "objections": [
+     "GPT-OSS: Funding +0.01% (long‑squeeze) and OI -0.9% falling, price near 0.1942, RSI 24.6 oversold. RR ≈ (0.19"
+    ],
+    "lenses": [
+     "trend",
+     "levels",
+     "breakout",
+     "news",
+     "reversal"
+    ]
+   },
+   "TRUMP|short": {
+    "for": [
+     "Gemini",
+     "Nemotron",
+     "GPT-OSS",
+     "Qwen",
+     "Claude",
+     "Muse"
+    ],
+    "authors": [
+     "Gemini",
+     "Nemotron",
+     "GPT-OSS",
+     "Qwen"
+    ],
+    "against": [],
+    "adjust": [
+     "Claude"
+    ],
+    "setups": [
+     "trend_pullback",
+     "range_bounce",
+     "funding_squeeze",
+     "reversal"
+    ],
+    "confluence": [
+     "D1 downtrend (RSI 44)",
+     "4H даун-импульс от 0.806 до 0.698",
+     "Золотая зона Фибо 0.618 (0.7647)",
+     "Сопротивление 0.7717 (7 касаний)",
+     "Отрицательный фандинг -0.0466%",
+     "сопротивление 0.7717 (7 касаний)",
+     "равные максимумы 0.7677",
+     "Фибо 0.618 0.7647",
+     "VAH 0.8071 выше",
+     "funding -0.0466%",
+     "negative funding -0.0466%",
+     "price below 4h EMA20 (46605)",
+     "OI down -1.0%",
+     "fib golden zone down impulse",
+     "resistance 0.7717x7/0.7848x5",
+     "Funding -0.0466% (краткий перегрев лонгов)",
+     "7 касаний сопротивления 0.7717",
+     "Fib 0.618 (0.7647) совпадает с зоной входа",
+     "D1 RSI 44 (слабый импульс, нет перегрева на дневке, но локально да)"
+    ],
+    "objections": [],
+    "lenses": [
+     "trend",
+     "levels",
+     "derivatives",
+     "reversal",
+     "news",
+     "breakout"
+    ]
+   },
+   "LTC|short": {
+    "for": [
+     "Muse",
+     "Nemotron"
+    ],
+    "authors": [
+     "Muse"
+    ],
+    "against": [
+     "Claude",
+     "Gemini"
+    ],
+    "adjust": [
+     "Nemotron"
+    ],
+    "setups": [
+     "breakout_retest"
+    ],
+    "confluence": [
+     "сжатие bb_width 0%",
+     "диапазон 41.0–44.41",
+     "пробой вниз ниже 41.0 с объёмом ≥1.5× — триггер",
+     "ретест 41.0 как сопротивления",
+     "цель = высота диапазона 3.41 ниже уровня"
+    ],
+    "objections": [
+     "Claude: 4h вверх, MACD пересёк вверх, цена в золотой зоне восходящего импульса, за 30 дней +23% к BTC. Стоп ",
+     "Gemini: ADX 4H = 14.6 (< 20, нет тренда), импульс 4H бычий (от 40.11 до 44.41). Шорт не по Фибо-структуре."
+    ],
+    "lenses": [
+     "breakout",
+     "levels"
+    ]
+   },
+   "GRAM|short": {
+    "for": [
+     "Muse",
+     "Gemini",
+     "Nemotron"
+    ],
+    "authors": [
+     "Muse"
+    ],
+    "against": [
+     "Claude"
+    ],
+    "adjust": [
+     "Nemotron"
+    ],
+    "setups": [
+     "breakout_retest"
+    ],
+    "confluence": [
+     "сжатие bb_width 16%",
+     "диапазон 0.706–0.767",
+     "пробой вниз ниже 0.706 — триггер",
+     "ретест 0.706",
+     "цель = высота диапазона 0.061 ниже",
+     "Gemini: D1 тренд down (ADX 47.4 -DI), откат 0.728–0.735 приходит к Фибо 0.382 (0.7345) и"
+    ],
+    "objections": [
+     "Claude: По журналу шорт GRAM уже активен: вход 0.754, стоп в безубытке, цена 0.719. Новый вход удвоит позици"
+    ],
+    "lenses": [
+     "breakout",
+     "trend",
+     "levels"
+    ]
+   },
+   "JUP|short": {
+    "for": [
+     "GPT-OSS",
+     "Nemotron",
+     "Muse"
+    ],
+    "authors": [
+     "GPT-OSS"
+    ],
+    "against": [
+     "Claude",
+     "Gemini"
+    ],
+    "adjust": [
+     "Nemotron",
+     "Muse"
+    ],
+    "setups": [
+     "funding_squeeze"
+    ],
+    "confluence": [
+     "negative funding -0.0233%",
+     "price below 4h EMA20 (46605)",
+     "OI +0.5% (slight rise)",
+     "resistance 0.2009x3/0.2061x9",
+     "fib golden zone down impulse"
+    ],
+    "objections": [
+     "Claude: 4h-структура бычья (HH+HL), сжатие bb 2%, equal highs 0.2042, funding −0.023% (шортисты уже в толпе)",
+     "Gemini: Импульс 4H бычий (0.1771 -> 0.2044), ADX 4H указывает на +DI. Шортить бычий импульс нельзя."
+    ],
+    "lenses": [
+     "derivatives",
+     "levels",
+     "breakout"
+    ]
+   },
+   "STRK|long": {
+    "for": [
+     "GPT-OSS"
+    ],
+    "authors": [
+     "GPT-OSS"
+    ],
+    "against": [
+     "Claude",
+     "Gemini",
+     "Nemotron",
+     "Muse"
+    ],
+    "adjust": [],
+    "setups": [
+     "trend_pullback"
+    ],
+    "confluence": [
+     "uptrend on D1 and 4h",
+     "positive funding 0.0068% (слабый сквиз шортов)",
+     "support 0.05041x3/0.04828x5",
+     "ADX 36.2 (сильный тренд)",
+     "fib 0.04917 near 61.8% retrace"
+    ],
+    "objections": [
+     "Claude: Фильтр BTC запрещает новые лонги альтов. R:R от 0.0515 со стопом 0.047 до 0.058 всего около 1.4.",
+     "Gemini: BTC-фильтр включен (BTC D1 down, 4h range) — новые лонги по альтам заблокированы.",
+     "Nemotron: Лонг альта заблокирован фильтром BTC (дневной тренд down, новые лонги альтов не открываем). Кроме то",
+     "Muse: BTC фильтр блокирует новые лонги альтов (BTC d1 down); лонг STRK противоречит фильтру совета."
+    ],
+    "lenses": [
+     "derivatives"
+    ]
+   }
+  },
+  "roles": {
+   "Claude": [
+    "news"
+   ],
+   "ChatGPT": [
+    "smc"
+   ],
+   "Gemini": [
+    "trend"
+   ],
+   "Nemotron": [
+    "levels"
+   ],
+   "Muse": [
+    "breakout"
+   ],
+   "GPT-OSS": [
+    "derivatives"
+   ],
+   "Qwen": [
+    "reversal"
+   ]
+  }
+ },
+ "plan": [
+  {
+   "symbol": "ONDO",
+   "basket": "swing",
+   "action": "short",
+   "setup": "trend_pullback",
+   "confluence": [
+    "дневка: BOS down на 0.1947, структура LH+LL",
+    "ADX 47.1 на 4h и 41.9 на дневке, оба при -DI",
+    "слабее BTC на 25.9% за 7 дней",
+    "над зоной входа FVG 0.1801–0.184 и EMA50 4h 0.1839",
+    "за идею 6 из 6 аналитиков"
+   ],
+   "trade_type": "swing",
+   "market": "futures",
+   "entry": [
+    0.172,
+    0.176
+   ],
+   "stop": 0.1875,
+   "targets": [
+    0.1405,
+    0.117,
+    0.0875
+   ],
+   "leverage": 1,
+   "horizon": "до 3 дней после входа",
+   "confidence": 60,
+   "votes": [
+    "Claude",
+    "Gemini",
+    "Nemotron",
+    "Muse",
+    "GPT-OSS",
+    "Qwen"
+   ],
+   "entry_mode": "limit",
+   "when": "Держать выставленные sell-лимитки 0.172–0.176 (цена 0.1658, нужен рост на 3.7–6.2%). По рынку не шортить. Снять 24 декабря в 20:00, если входа нет.",
+   "valid_until": "2026-12-24 20:00",
+   "trigger": null,
+   "why": "Один из самых сильных нисходящих трендов в выборке. Отскок +7.2% за сутки приближает цену к зоне продажи. R:R к первой цели около 2.5, стоп шириной около 1.8 ATR 4h.",
+   "fundamentals": "Ondo — проект токенизации реальных активов. Капитализация около $808 млн, за месяц −42.6%. Claude указывает на спор за контроль над компанией и разлок около 18 января; в ленте за сутки этих новостей нет.",
+   "how_to_enter": "Половина объёма на 0.172, половина на 0.176. На 0.1405 закрыть 50% и перенести стоп в безубыток, на 0.117 ещё 30%, остаток держать к 0.0875 как дальнюю цель.",
+   "risks": "RSI дневки 29.8, монета перепродана, OI вырос на 3.4%: возможен резкий отскок в FVG 0.180–0.184 ещё до снижения. Первая цель совпадает с минимумом 0.1403, там вероятна реакция покупателей.",
+   "invalidation": "Закрытие 4h выше 0.1875. Если до входа 1ч закроется выше 0.180, заявку снять.",
+   "confidence_judge": 62.0,
+   "held": true,
+   "rr": 2.48,
+   "stop_pct": 7.76,
+   "votes_checked": [
+    "Claude",
+    "Gemini",
+    "Nemotron",
+    "Muse",
+    "GPT-OSS",
+    "Qwen"
+   ],
+   "votes_against": [],
+   "votes_authors": [
+    "Claude",
+    "Gemini",
+    "Nemotron"
+   ],
+   "lenses": [
+    "news",
+    "trend",
+    "levels",
+    "breakout",
+    "derivatives",
+    "reversal"
+   ],
+   "position_pct_of_deposit": 12.9,
+   "hold_h": 240,
+   "hold_text": "10 дн",
+   "quality": 87
+  },
+  {
+   "symbol": "ZRO",
+   "basket": "swing",
+   "action": "short",
+   "setup": "trend_pullback",
+   "confluence": [
+    "тренд вниз на дневке (ADX 33.2, -DI) и на 4h",
+    "сопротивление 0.6515 с 6 касаниями",
+    "Фибо 0.382 = 0.651 и EMA50 4h 0.6549 в той же зоне",
+    "двойная вершина 0.6575 внутри зоны входа",
+    "слабее BTC на 12% за 7 дней, за идею 6 из 6"
+   ],
+   "trade_type": "swing",
+   "market": "futures",
+   "entry": [
+    0.652,
+    0.66
+   ],
+   "stop": 0.686,
+   "targets": [
+    0.5875,
+    0.5654,
+    0.52
+   ],
+   "leverage": 1,
+   "horizon": "до 3 дней после входа",
+   "confidence": 60,
+   "votes": [
+    "Claude",
+    "Gemini",
+    "GPT-OSS",
+    "Nemotron",
+    "Muse",
+    "Qwen"
+   ],
+   "entry_mode": "limit",
+   "when": "Сейчас выставить sell-лимитки 0.652–0.660 (цена 0.617, нужен рост на 5.7–7.0%). По рынку не шортить. Снять 25 декабря в 20:00, если входа нет.",
+   "valid_until": "2026-12-25 20:00",
+   "trigger": null,
+   "why": "В одной зоне сходятся уровень с 6 касаниями, Фибо 0.382, EMA50 и ликвидность над 0.6575. Монета слабее рынка, тренд совпадает на двух таймфреймах. R:R к первой цели около 2.3, стоп стоит за Фибо 0.618 (0.682) и равен примерно 1.4 ATR 4h.",
+   "fundamentals": "LayerZero — протокол передачи сообщений и активов между блокчейнами. Капитализация около $404 млн, за месяц −45.2%. В ленте за сутки новостей по монете нет.",
+   "how_to_enter": "Половина объёма на 0.652, половина на 0.660. На 0.5875 закрыть 50% и перенести стоп в безубыток, на 0.5654 ещё 30%, остаток к 0.520. Если за 48 часов после входа цена не уйдёт ниже 0.630, выйти по рынку.",
+   "risks": "Недавно сняты минимумы под 0.611 с возвратом выше, пробой вниз не удержался: отскок может оказаться сильнее. По пути к цели стоит поддержка 0.603 (4 касания). Рост BTC выше 48 500 потянет альты вверх.",
+   "invalidation": "Закрытие 4h выше 0.682 или закрытие 4h BTC выше 49 600 до входа: заявку снять.",
+   "confidence_judge": 60.0,
+   "held": false,
+   "rr": 2.28,
+   "stop_pct": 4.57,
+   "votes_checked": [
+    "Claude",
+    "Gemini",
+    "GPT-OSS",
+    "Nemotron",
+    "Muse",
+    "Qwen"
+   ],
+   "votes_against": [],
+   "votes_authors": [
+    "Claude",
+    "Gemini",
+    "GPT-OSS"
+   ],
+   "lenses": [
+    "news",
+    "trend",
+    "derivatives",
+    "levels",
+    "breakout",
+    "reversal"
+   ],
+   "position_pct_of_deposit": 21.9,
+   "hold_h": 240,
+   "hold_text": "10 дн",
+   "quality": 84
+  }
+ ],
+ "rejected": [
+  {
+   "symbol": "GRAM",
+   "basket": "swing",
+   "action": "short",
+   "setup": "trend_pullback",
+   "confluence": [
+    "дневной тренд вниз: ADX 47.4 при -DI, структура LH+LL",
+    "4h ниже EMA20 0.7285 и EMA50 0.7399",
+    "слабее BTC на 9.5% за 7 дней",
+    "сопротивления 0.733 (4 касания) и 0.7433 (3 касания) над ценой"
+   ],
+   "trade_type": "swing",
+   "market": "futures",
+   "entry": [
+    0.75,
+    0.758
+   ],
+   "stop": 0.754,
+   "targets": [
+    0.69,
+    0.65,
+    0.626
+   ],
+   "leverage": 2,
+   "horizon": "до 3 дней",
+   "confidence": 62,
+   "votes": [
+    "Muse",
+    "Gemini",
+    "Nemotron"
+   ],
+   "entry_mode": "limit",
+   "when": "Позиция уже открыта от 0.754: держать, новых заявок не ставить, объём не добавлять. Стоп 0.754, пересмотр 27 декабря в 08:00.",
+   "valid_until": "2026-12-27 08:00",
+   "trigger": null,
+   "why": "Шорт в прибыли около 4.6% (цена 0.719), стоп стоит в безубытке. Тренд вниз на дневке и 4h сохраняется, уровень отмены не пробит, причин закрывать нет.",
+   "fundamentals": "Gram (бывший Toncoin) — токен сети, связанной с экосистемой Telegram. Капитализация около $2.1 млрд. В ленте за сутки новостей по монете нет.",
+   "how_to_enter": "Не входить заново. На 0.690 закрыть 40–50%, на 0.650 ещё 30%, остаток вести к 0.626. После первой цели стоп перенести на 0.734, за сопротивление 0.733.",
+   "risks": "Сжатие на 4h (ширина полос в 16-м процентиле) может разрешиться вверх. Двойное дно 0.7065 способно дать отскок до первой цели. При резком движении возможно проскальзывание стопа.",
+   "invalidation": "Возврат к 0.754 закрывает сделку по стопу. Закрытие 4h выше 0.7433 — повод выйти раньше.",
+   "reject": "стоп/цели с неправильной стороны",
+   "hold_h": 240,
+   "hold_text": "10 дн",
+   "quality": 59
+  }
+ ],
+ "changes": [],
+ "stats": {
+  "days": 30,
+  "all": {
+   "n": 35,
+   "winrate%": 31,
+   "avg_R": 0.13
+  },
+  "by_basket": {
+   "futures": {
+    "n": 23,
+    "winrate%": 35,
+    "avg_R": 0.25
+   },
+   "spot_long": {
+    "n": 3,
+    "winrate%": 0,
+    "avg_R": -1.0
+   },
+   "swing": {
+    "n": 9,
+    "winrate%": 33,
+    "avg_R": 0.19
+   }
+  },
+  "by_agent": {
+   "Claude": {
+    "n": 33,
+    "winrate%": 30,
+    "avg_R": 0.1
+   },
+   "Gemini": {
+    "n": 33,
+    "winrate%": 33,
+    "avg_R": 0.19
+   },
+   "Nemotron": {
+    "n": 32,
+    "winrate%": 34,
+    "avg_R": 0.17
+   },
+   "GPT-OSS": {
+    "n": 14,
+    "winrate%": 29,
+    "avg_R": 0.09
+   },
+   "ChatGPT": {
+    "n": 26,
+    "winrate%": 35,
+    "avg_R": 0.2
+   },
+   "ERNIE": {
+    "n": 2,
+    "winrate%": 100,
+    "avg_R": 2.31
+   },
+   "Qwen": {
+    "n": 12,
+    "winrate%": 17,
+    "avg_R": 0.06
+   },
+   "Muse": {
+    "n": 12,
+    "winrate%": 8,
+    "avg_R": -0.16
+   }
+  },
+  "by_setup": {
+   "trend_pullback": {
+    "n": 15,
+    "winrate%": 40,
+    "avg_R": 0.33
+   },
+   "range_bounce": {
+    "n": 2,
+    "winrate%": 50,
+    "avg_R": 0.18
+   },
+   "smc_bos": {
+    "n": 5,
+    "winrate%": 20,
+    "avg_R": -0.0
+   },
+   "breakout_retest": {
+    "n": 7,
+    "winrate%": 29,
+    "avg_R": 0.3
+   },
+   "reversal": {
+    "n": 1,
+    "winrate%": 100,
+    "avg_R": 2.0
+   },
+   "smc_sweep": {
+    "n": 1,
+    "winrate%": 0,
+    "avg_R": -1.0
+   }
+  },
+  "open": 2
+ },
+ "risk_pct": 1.0,
+ "reason": null,
+ "prev_id": "2026-12-24 00:48",
+ "journal": [
+  {
+   "symbol": "GRAM",
+   "action": "short",
+   "was": "active",
+   "trade_type": "swing",
+   "basket": "futures",
+   "decision": "в силе",
+   "reason": "Вход исполнен по 0.754, цена 0.719, стоп в безубытке. Дневной ADX 47.4 при -DI, отмены нет. Мнение Muse, что заявка истекла, неверно: позиция открыта.",
+   "changes": []
+  },
+  {
+   "symbol": "ONDO",
+   "action": "short",
+   "was": "pending",
+   "trade_type": "swing",
+   "basket": "swing",
+   "decision": "в силе",
+   "reason": "Цена 0.1658 подошла к зоне 0.172–0.176, до неё 3.7%. Стоп 0.1875 не задет, тренд вниз сохраняется. Уровни и срок до 20:00 прежние.",
+   "changes": []
+  }
+ ],
+ "portfolio": {
+  "active": 1,
+  "pending": 2,
+  "max_open": 15,
+  "longs": 0,
+  "shorts": 3
+ },
+ "filters": {
+  "btc": {
+   "name": "фильтр BTC",
+   "on": true,
+   "n": 1,
+   "avg_R": 0.0,
+   "changed": false,
+   "wins": 0,
+   "open": 0,
+   "total": 1
+  },
+  "stop_atr": {
+   "name": "мин. стоп от ATR",
+   "on": true,
+   "n": 2,
+   "avg_R": 0.53,
+   "changed": false,
+   "wins": 1,
+   "open": 0,
+   "total": 2
+  }
+ },
+ "deposit": {
+  "balance": 1042.68,
+  "pnl": 42.68,
+  "closed": 35,
+  "risk_usd": 10.43
+ }
+}
