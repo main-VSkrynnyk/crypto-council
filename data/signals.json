@@ -3949,7 +3949,7 @@
   "id": "2026-12-22 08:03-GRAM-short",
   "report_id": "2026-12-22 08:03",
   "created_ms": 1797920143176,
-  "checked_ms": 1798142400000,
+  "checked_ms": 1798146000000,
   "symbol": "GRAM",
   "pair": "GRAMUSDT",
   "basket": "futures",
@@ -4147,7 +4147,7 @@
   "id": "2026-12-24 15:40-STRK-long",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798120605026,
-  "checked_ms": 1798142400000,
+  "checked_ms": 1798146000000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "early_alts",
@@ -4205,7 +4205,7 @@
     "изменена: стоп 0.0497 → 0.0505; цели 0.0609/0.0672/0.0729 → 0.06476/0.0684/0.0729; вход 0.0529–0.0539 → 0.0544–0.0552"
    ]
   ],
-  "last_px": 0.06541
+  "last_px": 0.06411
  },
  {
   "id": "2026-12-24 15:40-BTC-long-trg",
@@ -4261,7 +4261,7 @@
   "id": "2026-12-24 20:03-TRX-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798142400000,
+  "checked_ms": 1798146000000,
   "symbol": "TRX",
   "pair": "TRXUSDT",
   "basket": "swing",
@@ -4308,13 +4308,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.2869
+  "last_px": 0.2865
  },
  {
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798142400000,
+  "checked_ms": 1798146000000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4363,8 +4363,17 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "pending",
-  "events": [],
-  "last_px": 0.8007
+  "status": "active",
+  "events": [
+   [
+    1798142400000,
+    "вход"
+   ]
+  ],
+  "last_px": 0.7919,
+  "entry_px": 0.79,
+  "entry_ms": 1798142400000,
+  "stop0": 0.769,
+  "exit_by_ms": 1799006400000
  }
 ]
