@@ -3949,7 +3949,7 @@
   "id": "2026-12-22 08:03-GRAM-short",
   "report_id": "2026-12-22 08:03",
   "created_ms": 1797920143176,
-  "checked_ms": 1798138800000,
+  "checked_ms": 1798142400000,
   "symbol": "GRAM",
   "pair": "GRAMUSDT",
   "basket": "futures",
@@ -4011,7 +4011,7 @@
     "безубыток: стоп 0.778 → 0.754"
    ]
   ],
-  "last_px": 0.734,
+  "last_px": 0.723,
   "entry_px": 0.754,
   "entry_ms": 1797976800000,
   "stop0": 0.778,
@@ -4147,7 +4147,7 @@
   "id": "2026-12-24 15:40-STRK-long",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798120605026,
-  "checked_ms": 1798138800000,
+  "checked_ms": 1798142400000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "early_alts",
@@ -4205,13 +4205,13 @@
     "изменена: стоп 0.0497 → 0.0505; цели 0.0609/0.0672/0.0729 → 0.06476/0.0684/0.0729; вход 0.0529–0.0539 → 0.0544–0.0552"
    ]
   ],
-  "last_px": 0.06597
+  "last_px": 0.06541
  },
  {
   "id": "2026-12-24 15:40-BTC-long-trg",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798131600000,
-  "checked_ms": 1798138800000,
+  "checked_ms": 1798142400000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "swing",
@@ -4237,7 +4237,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "source": "trigger",
-  "status": "active",
+  "status": "stopped",
   "entry_px": 49793.51,
   "entry_ms": 1798131600000,
   "stop0": 48350.0,
@@ -4246,16 +4246,22 @@
    [
     1798131600000,
     "вход"
+   ],
+   [
+    1798138800000,
+    "стоп"
    ]
   ],
   "last_px": 49403.7,
-  "quality": 69
+  "quality": 69,
+  "r": -1.0,
+  "closed_ms": 1798138800000
  },
  {
   "id": "2026-12-24 20:03-TRX-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798136864619,
+  "checked_ms": 1798142400000,
   "symbol": "TRX",
   "pair": "TRXUSDT",
   "basket": "swing",
@@ -4301,13 +4307,14 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 0.2869
  },
  {
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798136864619,
+  "checked_ms": 1798142400000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4357,6 +4364,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 0.8007
  }
 ]
