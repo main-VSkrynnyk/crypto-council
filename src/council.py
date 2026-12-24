@@ -146,12 +146,12 @@ def run_council(cfg: dict, package: str, log=print, lite: str | None = None) -> 
             if a["name"] not in r1:
                 return None
             mine = {"market_view": r1[a["name"]].get("market_view"), "ideas": _compact_ideas(r1[a["name"]].get("ideas"))}
-            small = bool(a.get("lite") and lite)
+            small = bool((a.get("lite") or a.get("lite_critique")) and lite)
             others = {n: ({"ideas": [{k: i.get(k) for k in ("symbol", "action", "setup", "entry", "stop", "targets", "confidence")}
                                      for i in v.get("ideas") or []]} if small else
                           {"market_view": v.get("market_view"), "ideas": _compact_ideas(v.get("ideas"))})
                       for n, v in r1.items() if n != a["name"]}
-            user = (pk(a) + "\n\n## ТВОЙ ОТВЕТ В РАУНДЕ 1\n" + json.dumps(mine, ensure_ascii=False)
+            user = ((lite if small else package) + "\n\n## ТВОЙ ОТВЕТ В РАУНДЕ 1\n" + json.dumps(mine, ensure_ascii=False)
                     + "\n\n## ОТВЕТЫ ДРУГИХ АНАЛИТИКОВ\n" + json.dumps(others, ensure_ascii=False))
             return _run({**a, "web": False}, sys2 + "\n\n" + lenses.block(roles[a["name"]]), user, log)
         with ThreadPoolExecutor(len(agents)) as ex:
@@ -185,7 +185,7 @@ def run_council(cfg: dict, package: str, log=print, lite: str | None = None) -> 
             break
     if not judge:
         raise RuntimeError("Судья недоступен")
-    return {"agents": list(r1), "failed": dict(FAILED), "round1": r1, "round2": r2, "final_ideas": final_ideas,
+    return {"agents": list(r1), "failed": {k: v for k, v in FAILED.items() if k not in r1}, "round1": r1, "round2": r2, "final_ideas": final_ideas,
             "judge": judge, "judge_model": judge_name, "min_votes": min_votes, "support": support, "roles": roles}
 
 

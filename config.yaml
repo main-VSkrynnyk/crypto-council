@@ -48,6 +48,7 @@ agents:
   - name: Gemma                # открытая Gemma 4 через Google (ERNIE и Muse убрали с бесплатного тарифа OpenRouter, дек 2026)
     provider: gemini
     models: [gemma-4-31b-it, gemma-4-26b-a4b-it]
+    lite_critique: true        # лимит 16000 токенов/мин: полный пакет + ответы всех ИИ во 2-м раунде не влезают
     lens: breakout
   - name: GPT-OSS              # открытая модель OpenAI
     provider: groq
