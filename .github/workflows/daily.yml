@@ -62,6 +62,7 @@ jobs:
         run: |
           if [ -n "$CODEX_AUTH_JSON" ]; then
             mkdir -p ~/.codex && printf '%s' "$CODEX_AUTH_JSON" > ~/.codex/auth.json && chmod 600 ~/.codex/auth.json
+            sha256sum ~/.codex/auth.json | cut -d' ' -f1 > "$RUNNER_TEMP/codex.sha"
           fi
       - name: Совет ИИ
         if: ${{ steps.need.outputs.council == 'true' }}
@@ -76,6 +77,16 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           RERUN_REASON: ${{ steps.watch.outputs.reason }}
+      - name: Сохранить обновлённый вход ChatGPT
+        # Codex сам продлевает вход, но ключ продления одноразовый: без записи обратно следующий прогон не войдёт.
+        # Секрет окружения (а не репозитория) читается при старте задачи, поэтому прогон из очереди берёт свежий вход.
+        if: ${{ always() && steps.need.outputs.council == 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_WRITE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: bash scripts/save_codex_auth.sh
       - name: Сохранить отчёт и журнал
         if: always()
         run: |
