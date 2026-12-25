@@ -4180,10 +4180,10 @@
   ],
   "expires_ms": 1799935005026,
   "valid_until_ms": 1798365600000,
-  "when": "Держать выставленные buy-лимитки 0.0544–0.0552 (цена 0.0648, нужен откат 14.9–16.1%) до 27 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.0544–0.0552 (цена 0.06272, нужен откат 12.0–13.3%) до 27 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 87,
+  "quality": 88,
   "setup": "trend_pullback",
   "confluence": [
    "4h BOS up 0.0579 на объёме 1.7x",
@@ -4295,7 +4295,7 @@
   "when": "Держать выставленные buy-лимитки 0.2832–0.2842 (цена 0.286, нужен откат 0.6–1.0%) до 26 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 81,
+  "quality": 80,
   "setup": "trend_pullback",
   "confluence": [
    "BOS up 0.285, пробой 0.2854 с ретестом и удержанием",
@@ -4416,10 +4416,10 @@
   ],
   "expires_ms": 1799017003695,
   "valid_until_ms": 1798394400000,
-  "when": "Держать выставленные buy-лимитки 0.1020–0.1044 (цена 0.1115, нужен откат 6.4–8.5%) до 27 декабря 20:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.1020–0.1044 (цена 0.1065, нужен откат 2.0–4.2%) до 27 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 82,
+  "quality": 65,
   "setup": "trend_pullback",
   "confluence": [
    "Фибо 0.5–0.618 на 0.1044–0.102",
@@ -4473,10 +4473,10 @@
   ],
   "expires_ms": 1799993757050,
   "valid_until_ms": 1798365600000,
-  "when": "Сейчас выставить buy-лимитки 0.00293–0.00297 (цена 0.003126, нужен откат 5.0–6.3%), держать до 27 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.00293–0.00297 (цена 0.003071, нужен откат 3.3–4.6%) до 27 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 85,
+  "quality": 68,
   "setup": "breakout_retest",
   "confluence": [
    "поддержка 0.00297 с 5 касаниями",
@@ -4530,10 +4530,10 @@
   ],
   "expires_ms": 1798438557050,
   "valid_until_ms": 1798394400000,
-  "when": "Сейчас выставить buy-лимитки 66.9–67.4 (цена 70.86, нужен откат 4.9–5.6%), держать до 27 декабря 20:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 66.9–67.4 (цена 69.03, нужен откат 2.4–3.1%) до 27 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 83,
+  "quality": 68,
   "setup": "trend_pullback",
   "confluence": [
    "поддержка 67.17 с 7 касаниями",
@@ -4558,5 +4558,176 @@
   "status": "pending",
   "events": [],
   "last_px": 69.0
+ },
+ {
+  "id": "2026-12-25 15:31-AAVE-long",
+  "report_id": "2026-12-25 15:31",
+  "created_ms": 1798206623281,
+  "checked_ms": 1798206623281,
+  "symbol": "AAVE",
+  "pair": "AAVEUSDT",
+  "basket": "futures",
+  "action": "long",
+  "entry": [
+   93.4,
+   94.0
+  ],
+  "stop": 90.8,
+  "targets": [
+   99.6,
+   104.5,
+   109.7
+  ],
+  "rr": 2.03,
+  "confidence": 68,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "Gemma",
+   "Qwen"
+  ],
+  "expires_ms": 1798465823281,
+  "valid_until_ms": 1798452000000,
+  "when": "Сейчас выставить buy-лимитки 93.4–94.0 (цена 96.78, нужен откат 2.9–3.5%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 84,
+  "setup": "trend_pullback",
+  "confluence": [
+   "HH+HL на 4h и 1d, BOS вверх 96.71 на объёме 1.42x",
+   "Бычий OB 93.62–94.87, EMA20 4h 94.08, Фибо 0.618 = 94.11",
+   "Funding −0.0334% за 8ч при OI +1.2%: шорты платят лонгам",
+   "Стоп под равными лоями 91.13 и поддержкой 91.42 (8 касаний)",
+   "Сила к BTC за 30 дней +21.7"
+  ],
+  "votes_against": [
+   "GPT-OSS"
+  ],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "Gemma",
+   "Qwen"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
+ },
+ {
+  "id": "2026-12-25 15:31-ETH-long",
+  "report_id": "2026-12-25 15:31",
+  "created_ms": 1798206623281,
+  "checked_ms": 1798206623281,
+  "symbol": "ETH",
+  "pair": "ETHUSDT",
+  "basket": "swing",
+  "action": "long",
+  "entry": [
+   1516.0,
+   1526.0
+  ],
+  "stop": 1476.0,
+  "targets": [
+   1625.7,
+   1674.5,
+   1736.6
+  ],
+  "rr": 2.33,
+  "confidence": 60,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS",
+   "Nemotron"
+  ],
+  "expires_ms": 1799070623281,
+  "valid_until_ms": 1798452000000,
+  "when": "Сейчас выставить buy-лимитки 1516–1526 (цена 1586.9, нужен откат 3.8–4.5%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 78,
+  "setup": "trend_pullback",
+  "confluence": [
+   "HH+HL на 4h и 1d: дневная структура сильнее, чем у BTC",
+   "FVG 1519.3–1521.5, EMA50 4h 1518.6, Фибо 0.618 = 1514.8",
+   "Вход под равными лоями 1528.8, то есть после снятия ликвидности",
+   "Поддержка 1509.9 (4 касания)",
+   "Funding −0.002%: перегрева лонгов нет"
+  ],
+  "votes_against": [
+   "Qwen"
+  ],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
+ },
+ {
+  "id": "2026-12-25 15:31-RAY-long",
+  "report_id": "2026-12-25 15:31",
+  "created_ms": 1798206623281,
+  "checked_ms": 1798206623281,
+  "symbol": "RAY",
+  "pair": "RAYUSDT",
+  "basket": "swing",
+  "action": "long",
+  "entry": [
+   1.275,
+   1.29
+  ],
+  "stop": 1.236,
+  "targets": [
+   1.39,
+   1.442,
+   1.513
+  ],
+  "rr": 2.31,
+  "confidence": 60,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Nemotron",
+   "Gemma",
+   "Gemini"
+  ],
+  "expires_ms": 1799070623281,
+  "valid_until_ms": 1798452000000,
+  "when": "Сейчас выставить buy-лимитки 1.275–1.290 (цена 1.337, нужен откат 3.5–4.6%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 76,
+  "setup": "breakout_retest",
+  "confluence": [
+   "Пробой 1.331 удерживается, BOS вверх 1.321, объём 1.49x",
+   "Бычий OB 1.261–1.303, поддержка 1.279 (5 касаний)",
+   "EMA20 4h 1.279 и Фибо 0.5 = 1.281",
+   "ADX 4h 39.7 с +DI, сила к BTC за 30 дней +26.2"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Nemotron",
+   "Gemma"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
