@@ -4746,7 +4746,7 @@
   "id": "2026-12-25 20:03-VVV-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798222664958,
+  "checked_ms": 1798225200000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "swing",
@@ -4793,7 +4793,8 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 32.161
  },
  {
   "id": "2026-12-25 20:03-ZEC-long",
