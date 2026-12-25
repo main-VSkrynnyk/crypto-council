@@ -4153,7 +4153,7 @@
   "id": "2026-12-24 15:40-STRK-long",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798120605026,
-  "checked_ms": 1798203600000,
+  "checked_ms": 1798207200000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "early_alts",
@@ -4211,7 +4211,7 @@
     "изменена: стоп 0.0497 → 0.0505; цели 0.0609/0.0672/0.0729 → 0.06476/0.0684/0.0729; вход 0.0529–0.0539 → 0.0544–0.0552"
    ]
   ],
-  "last_px": 0.06368
+  "last_px": 0.06273
  },
  {
   "id": "2026-12-24 15:40-BTC-long-trg",
@@ -4267,7 +4267,7 @@
   "id": "2026-12-24 20:03-TRX-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798203600000,
+  "checked_ms": 1798207200000,
   "symbol": "TRX",
   "pair": "TRXUSDT",
   "basket": "swing",
@@ -4314,13 +4314,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.2861
+  "last_px": 0.2857
  },
  {
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798203600000,
+  "checked_ms": 1798207200000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4380,7 +4380,7 @@
     "безубыток: стоп 0.769 → 0.79"
    ]
   ],
-  "last_px": 0.8287,
+  "last_px": 0.8159,
   "entry_px": 0.79,
   "entry_ms": 1798142400000,
   "stop0": 0.769,
@@ -4390,7 +4390,7 @@
   "id": "2026-12-25 00:44-ALGO-long",
   "report_id": "2026-12-25 00:44",
   "created_ms": 1798153003695,
-  "checked_ms": 1798203600000,
+  "checked_ms": 1798207200000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -4440,13 +4440,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.108
+  "last_px": 0.1061
  },
  {
   "id": "2026-12-25 08:03-PUMP-long",
   "report_id": "2026-12-25 08:03",
   "created_ms": 1798179357050,
-  "checked_ms": 1798203600000,
+  "checked_ms": 1798207200000,
   "symbol": "PUMP",
   "pair": "PUMPUSDT",
   "basket": "early_alts",
@@ -4497,13 +4497,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.003115
+  "last_px": 0.003064
  },
  {
   "id": "2026-12-25 08:03-HYPE-long",
   "report_id": "2026-12-25 08:03",
   "created_ms": 1798179357050,
-  "checked_ms": 1798203600000,
+  "checked_ms": 1798207200000,
   "symbol": "HYPE",
   "pair": "HYPEUSDT",
   "basket": "futures",
@@ -4557,6 +4557,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 69.68
+  "last_px": 69.0
  }
 ]
