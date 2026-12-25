@@ -4153,7 +4153,7 @@
   "id": "2026-12-24 15:40-STRK-long",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798120605026,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "early_alts",
@@ -4180,10 +4180,10 @@
   ],
   "expires_ms": 1799935005026,
   "valid_until_ms": 1798365600000,
-  "when": "Держать выставленные buy-лимитки 0.0544–0.0552 (цена 0.06272, нужен откат 12.0–13.3%) до 27 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.0544–0.0552 (цена 0.0611, нужен откат 9.7–11.0%) до 27 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 88,
+  "quality": 90,
   "setup": "trend_pullback",
   "confluence": [
    "4h BOS up 0.0579 на объёме 1.7x",
@@ -4211,7 +4211,7 @@
     "изменена: стоп 0.0497 → 0.0505; цели 0.0609/0.0672/0.0729 → 0.06476/0.0684/0.0729; вход 0.0529–0.0539 → 0.0544–0.0552"
    ]
   ],
-  "last_px": 0.06138
+  "last_px": 0.0611
  },
  {
   "id": "2026-12-24 15:40-BTC-long-trg",
@@ -4267,7 +4267,7 @@
   "id": "2026-12-24 20:03-TRX-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "TRX",
   "pair": "TRXUSDT",
   "basket": "swing",
@@ -4292,10 +4292,10 @@
   ],
   "expires_ms": 1799000864619,
   "valid_until_ms": 1798308000000,
-  "when": "Держать выставленные buy-лимитки 0.2832–0.2842 (цена 0.286, нужен откат 0.6–1.0%) до 26 декабря 20:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.2832–0.2842 (цена 0.2867, нужен откат 0.9–1.2%) до 26 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 80,
+  "quality": 79,
   "setup": "trend_pullback",
   "confluence": [
    "BOS up 0.285, пробой 0.2854 с ретестом и удержанием",
@@ -4314,13 +4314,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.2861
+  "last_px": 0.2867
  },
  {
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4380,7 +4380,7 @@
     "безубыток: стоп 0.769 → 0.79"
    ]
   ],
-  "last_px": 0.8101,
+  "last_px": 0.81,
   "entry_px": 0.79,
   "entry_ms": 1798142400000,
   "stop0": 0.769,
@@ -4390,7 +4390,7 @@
   "id": "2026-12-25 00:44-ALGO-long",
   "report_id": "2026-12-25 00:44",
   "created_ms": 1798153003695,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -4416,10 +4416,10 @@
   ],
   "expires_ms": 1799017003695,
   "valid_until_ms": 1798394400000,
-  "when": "Держать выставленные buy-лимитки 0.1020–0.1044 (цена 0.1065, нужен откат 2.0–4.2%) до 27 декабря 20:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.1020–0.1044 (цена 0.1069, нужен откат 2.3–4.6%) до 27 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 65,
+  "quality": 77,
   "setup": "trend_pullback",
   "confluence": [
    "Фибо 0.5–0.618 на 0.1044–0.102",
@@ -4440,13 +4440,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1071
+  "last_px": 0.1069
  },
  {
   "id": "2026-12-25 08:03-PUMP-long",
   "report_id": "2026-12-25 08:03",
   "created_ms": 1798179357050,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "PUMP",
   "pair": "PUMPUSDT",
   "basket": "early_alts",
@@ -4473,10 +4473,10 @@
   ],
   "expires_ms": 1799993757050,
   "valid_until_ms": 1798365600000,
-  "when": "Держать выставленные buy-лимитки 0.00293–0.00297 (цена 0.003071, нужен откат 3.3–4.6%) до 27 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.00293–0.00297 (цена 0.003104, нужен откат 4.3–5.6%) до 27 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 68,
+  "quality": 82,
   "setup": "breakout_retest",
   "confluence": [
    "поддержка 0.00297 с 5 касаниями",
@@ -4497,13 +4497,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.003091
+  "last_px": 0.003105
  },
  {
   "id": "2026-12-25 08:03-HYPE-long",
   "report_id": "2026-12-25 08:03",
   "created_ms": 1798179357050,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "HYPE",
   "pair": "HYPEUSDT",
   "basket": "futures",
@@ -4530,10 +4530,10 @@
   ],
   "expires_ms": 1798438557050,
   "valid_until_ms": 1798394400000,
-  "when": "Держать выставленные buy-лимитки 66.9–67.4 (цена 69.03, нужен откат 2.4–3.1%) до 27 декабря 20:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 66.9–67.4 (цена 68.83, нужен откат 2.1–2.8%) до 27 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 68,
+  "quality": 87,
   "setup": "trend_pullback",
   "confluence": [
    "поддержка 67.17 с 7 касаниями",
@@ -4557,13 +4557,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 68.92
+  "last_px": 68.83
  },
  {
   "id": "2026-12-25 15:31-AAVE-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "AAVE",
   "pair": "AAVEUSDT",
   "basket": "futures",
@@ -4593,7 +4593,7 @@
   "when": "Сейчас выставить buy-лимитки 93.4–94.0 (цена 96.78, нужен откат 2.9–3.5%), держать до 28 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 84,
+  "quality": 73,
   "setup": "trend_pullback",
   "confluence": [
    "HH+HL на 4h и 1d, BOS вверх 96.71 на объёме 1.42x",
@@ -4623,7 +4623,7 @@
     "вход"
    ]
   ],
-  "last_px": 94.32,
+  "last_px": 94.3,
   "entry_px": 93.7,
   "entry_ms": 1798210800000,
   "stop0": 90.8,
@@ -4633,7 +4633,7 @@
   "id": "2026-12-25 15:31-ETH-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "ETH",
   "pair": "ETHUSDT",
   "basket": "swing",
@@ -4659,7 +4659,7 @@
   ],
   "expires_ms": 1799070623281,
   "valid_until_ms": 1798452000000,
-  "when": "Сейчас выставить buy-лимитки 1516–1526 (цена 1586.9, нужен откат 3.8–4.5%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 1516–1526 (цена 1571, нужен откат 2.9–3.5%) до 28 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
   "quality": 78,
@@ -4685,13 +4685,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 1568.61
+  "last_px": 1570.99
  },
  {
   "id": "2026-12-25 15:31-RAY-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798221600000,
+  "checked_ms": 1798225200000,
   "symbol": "RAY",
   "pair": "RAYUSDT",
   "basket": "swing",
@@ -4717,10 +4717,10 @@
   ],
   "expires_ms": 1799070623281,
   "valid_until_ms": 1798452000000,
-  "when": "Сейчас выставить buy-лимитки 1.275–1.290 (цена 1.337, нужен откат 3.5–4.6%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 1.275–1.290 (цена 1.335, нужен откат 3.4–4.5%) до 28 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 76,
+  "quality": 74,
   "setup": "breakout_retest",
   "confluence": [
    "Пробой 1.331 удерживается, BOS вверх 1.321, объём 1.49x",
@@ -4740,6 +4740,113 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 1.3346
+  "last_px": 1.3347
+ },
+ {
+  "id": "2026-12-25 20:03-VVV-long",
+  "report_id": "2026-12-25 20:03",
+  "created_ms": 1798222664958,
+  "checked_ms": 1798222664958,
+  "symbol": "VVV",
+  "pair": "HL:VVV",
+  "basket": "swing",
+  "action": "long",
+  "entry": [
+   30.6,
+   31.0
+  ],
+  "stop": 29.3,
+  "targets": [
+   34.5,
+   36.25,
+   38.43
+  ],
+  "rr": 2.47,
+  "confidence": 68,
+  "votes": [
+   "Claude",
+   "Gemini",
+   "Nemotron",
+   "ChatGPT"
+  ],
+  "expires_ms": 1799086664958,
+  "valid_until_ms": 1798452000000,
+  "when": "Сейчас выставить buy-лимитки 30.6–31.0 (цена 32.05, нужен откат 3.3–4.5%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 86,
+  "setup": "trend_pullback",
+  "confluence": [
+   "Поддержка 30.65 (4 касания)",
+   "Фибо 0.618 = 30.63",
+   "FVG 30.40–30.94",
+   "Тренд up на 4h и 1d, ADX 4h 43.5 с +DI",
+   "Funding −0.0297%, сила к BTC за 30д +44.1"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "Gemini",
+   "Nemotron"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
+ },
+ {
+  "id": "2026-12-25 20:03-ZEC-long",
+  "report_id": "2026-12-25 20:03",
+  "created_ms": 1798222664958,
+  "checked_ms": 1798222664958,
+  "symbol": "ZEC",
+  "pair": "ZECUSDT",
+  "basket": "early_alts",
+  "action": "long",
+  "entry": [
+   743.0,
+   752.0
+  ],
+  "stop": 700.0,
+  "targets": [
+   855.0,
+   893.0,
+   980.0
+  ],
+  "rr": 2.26,
+  "confidence": 63,
+  "votes": [
+   "Claude",
+   "Nemotron",
+   "GPT-OSS",
+   "ChatGPT",
+   "Gemini"
+  ],
+  "expires_ms": 1800037064958,
+  "valid_until_ms": 1798452000000,
+  "when": "Сейчас выставить buy-лимитки 743–752 (цена 799.8, нужен откат 6.0–7.1%), держать до 28 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 81,
+  "setup": "trend_pullback",
+  "confluence": [
+   "Поддержка 743 (4 касания)",
+   "FVG 729.6–747.6",
+   "EMA20 4h 752.1",
+   "Дневной sweep лоёв 593.6",
+   "ADX 4h 45.5 с +DI, сила к BTC за 7д +11.4"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "Nemotron",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
