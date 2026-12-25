@@ -3949,7 +3949,7 @@
   "id": "2026-12-22 08:03-GRAM-short",
   "report_id": "2026-12-22 08:03",
   "created_ms": 1797920143176,
-  "checked_ms": 1798178400000,
+  "checked_ms": 1798182000000,
   "symbol": "GRAM",
   "pair": "GRAMUSDT",
   "basket": "futures",
@@ -4011,7 +4011,7 @@
     "безубыток: стоп 0.778 → 0.754"
    ]
   ],
-  "last_px": 0.735,
+  "last_px": 0.737,
   "entry_px": 0.754,
   "entry_ms": 1797976800000,
   "stop0": 0.778,
@@ -4147,7 +4147,7 @@
   "id": "2026-12-24 15:40-STRK-long",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798120605026,
-  "checked_ms": 1798178400000,
+  "checked_ms": 1798182000000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "early_alts",
@@ -4174,10 +4174,10 @@
   ],
   "expires_ms": 1799935005026,
   "valid_until_ms": 1798365600000,
-  "when": "Держать выставленные buy-лимитки 0.0544–0.0552 (цена 0.0664, нужен откат 17–18%) до 27 декабря 12:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.0544–0.0552 (цена 0.0648, нужен откат 14.9–16.1%) до 27 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 79,
+  "quality": 87,
   "setup": "trend_pullback",
   "confluence": [
    "4h BOS up 0.0579 на объёме 1.7x",
@@ -4205,7 +4205,7 @@
     "изменена: стоп 0.0497 → 0.0505; цели 0.0609/0.0672/0.0729 → 0.06476/0.0684/0.0729; вход 0.0529–0.0539 → 0.0544–0.0552"
    ]
   ],
-  "last_px": 0.06626
+  "last_px": 0.06451
  },
  {
   "id": "2026-12-24 15:40-BTC-long-trg",
@@ -4261,7 +4261,7 @@
   "id": "2026-12-24 20:03-TRX-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798178400000,
+  "checked_ms": 1798182000000,
   "symbol": "TRX",
   "pair": "TRXUSDT",
   "basket": "swing",
@@ -4289,7 +4289,7 @@
   "when": "Держать выставленные buy-лимитки 0.2832–0.2842 (цена 0.286, нужен откат 0.6–1.0%) до 26 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 67,
+  "quality": 81,
   "setup": "trend_pullback",
   "confluence": [
    "BOS up 0.285, пробой 0.2854 с ретестом и удержанием",
@@ -4308,13 +4308,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.2859
+  "last_px": 0.286
  },
  {
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798178400000,
+  "checked_ms": 1798182000000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4374,7 +4374,7 @@
     "безубыток: стоп 0.769 → 0.79"
    ]
   ],
-  "last_px": 0.814,
+  "last_px": 0.8172,
   "entry_px": 0.79,
   "entry_ms": 1798142400000,
   "stop0": 0.769,
@@ -4384,7 +4384,7 @@
   "id": "2026-12-25 00:44-ALGO-long",
   "report_id": "2026-12-25 00:44",
   "created_ms": 1798153003695,
-  "checked_ms": 1798178400000,
+  "checked_ms": 1798182000000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -4410,10 +4410,10 @@
   ],
   "expires_ms": 1799017003695,
   "valid_until_ms": 1798394400000,
-  "when": "Сейчас выставить buy-лимитки 0.1020–0.1044 (цена 0.111, нужен откат 5.9–8.1%), держать до 27 декабря 20:00. По рынку не покупать.",
+  "when": "Держать выставленные buy-лимитки 0.1020–0.1044 (цена 0.1115, нужен откат 6.4–8.5%) до 27 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 86,
+  "quality": 82,
   "setup": "trend_pullback",
   "confluence": [
    "Фибо 0.5–0.618 на 0.1044–0.102",
@@ -4434,6 +4434,121 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1114
+  "last_px": 0.1115
+ },
+ {
+  "id": "2026-12-25 08:03-PUMP-long",
+  "report_id": "2026-12-25 08:03",
+  "created_ms": 1798179357050,
+  "checked_ms": 1798179357050,
+  "symbol": "PUMP",
+  "pair": "PUMPUSDT",
+  "basket": "early_alts",
+  "action": "long",
+  "entry": [
+   0.00293,
+   0.00297
+  ],
+  "stop": 0.00279,
+  "targets": [
+   0.003372,
+   0.003552,
+   0.003756
+  ],
+  "rr": 2.64,
+  "confidence": 61,
+  "votes": [
+   "Claude",
+   "Nemotron",
+   "Gemma",
+   "Qwen",
+   "ChatGPT",
+   "Gemini"
+  ],
+  "expires_ms": 1799993757050,
+  "valid_until_ms": 1798365600000,
+  "when": "Сейчас выставить buy-лимитки 0.00293–0.00297 (цена 0.003126, нужен откат 5.0–6.3%), держать до 27 декабря 12:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 85,
+  "setup": "breakout_retest",
+  "confluence": [
+   "поддержка 0.00297 с 5 касаниями",
+   "дневной CHoCH up на 0.002936",
+   "объём последней закрытой 4h-свечи 2.41x",
+   "ADX 4h 40.9 +DI",
+   "сила к BTC за 30 дней +45.2%"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "Nemotron",
+   "Gemma",
+   "Qwen"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
+ },
+ {
+  "id": "2026-12-25 08:03-HYPE-long",
+  "report_id": "2026-12-25 08:03",
+  "created_ms": 1798179357050,
+  "checked_ms": 1798179357050,
+  "symbol": "HYPE",
+  "pair": "HYPEUSDT",
+  "basket": "futures",
+  "action": "long",
+  "entry": [
+   66.9,
+   67.4
+  ],
+  "stop": 65.0,
+  "targets": [
+   72.21,
+   73.35,
+   76.38
+  ],
+  "rr": 2.35,
+  "confidence": 67,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "Gemma",
+   "GPT-OSS"
+  ],
+  "expires_ms": 1798438557050,
+  "valid_until_ms": 1798394400000,
+  "when": "Сейчас выставить buy-лимитки 66.9–67.4 (цена 70.86, нужен откат 4.9–5.6%), держать до 27 декабря 20:00. По рынку не покупать.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 83,
+  "setup": "trend_pullback",
+  "confluence": [
+   "поддержка 67.17 с 7 касаниями",
+   "4h FVG 66.93–67.33",
+   "Фибо 0.382 = 67.63 и 0.5 = 66.59",
+   "CHoCH up на 4h (69.58) и на дневке (65.0)",
+   "ADX 4h 33.2 +DI, сила к BTC за 30 дней +36.2%"
+  ],
+  "votes_against": [
+   "Qwen"
+  ],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Nemotron",
+   "Gemma"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
