@@ -4153,7 +4153,7 @@
   "id": "2026-12-24 15:40-STRK-long",
   "report_id": "2026-12-24 15:40",
   "created_ms": 1798120605026,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "early_alts",
@@ -4211,7 +4211,7 @@
     "изменена: стоп 0.0497 → 0.0505; цели 0.0609/0.0672/0.0729 → 0.06476/0.0684/0.0729; вход 0.0529–0.0539 → 0.0544–0.0552"
    ]
   ],
-  "last_px": 0.06161
+  "last_px": 0.06263
  },
  {
   "id": "2026-12-24 15:40-BTC-long-trg",
@@ -4267,7 +4267,7 @@
   "id": "2026-12-24 20:03-TRX-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "TRX",
   "pair": "TRXUSDT",
   "basket": "swing",
@@ -4314,13 +4314,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.2867
+  "last_px": 0.2864
  },
  {
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4380,7 +4380,7 @@
     "безубыток: стоп 0.769 → 0.79"
    ]
   ],
-  "last_px": 0.8135,
+  "last_px": 0.8129,
   "entry_px": 0.79,
   "entry_ms": 1798142400000,
   "stop0": 0.769,
@@ -4390,7 +4390,7 @@
   "id": "2026-12-25 00:44-ALGO-long",
   "report_id": "2026-12-25 00:44",
   "created_ms": 1798153003695,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -4440,13 +4440,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1075
+  "last_px": 0.1084
  },
  {
   "id": "2026-12-25 08:03-PUMP-long",
   "report_id": "2026-12-25 08:03",
   "created_ms": 1798179357050,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "PUMP",
   "pair": "PUMPUSDT",
   "basket": "early_alts",
@@ -4497,13 +4497,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.003097
+  "last_px": 0.003127
  },
  {
   "id": "2026-12-25 08:03-HYPE-long",
   "report_id": "2026-12-25 08:03",
   "created_ms": 1798179357050,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "HYPE",
   "pair": "HYPEUSDT",
   "basket": "futures",
@@ -4557,13 +4557,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 69.09
+  "last_px": 69.56
  },
  {
   "id": "2026-12-25 15:31-AAVE-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "AAVE",
   "pair": "AAVEUSDT",
   "basket": "futures",
@@ -4623,7 +4623,7 @@
     "вход"
    ]
   ],
-  "last_px": 94.2,
+  "last_px": 94.29,
   "entry_px": 93.7,
   "entry_ms": 1798210800000,
   "stop0": 90.8,
@@ -4633,7 +4633,7 @@
   "id": "2026-12-25 15:31-ETH-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "ETH",
   "pair": "ETHUSDT",
   "basket": "swing",
@@ -4685,13 +4685,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 1573.98
+  "last_px": 1575.11
  },
  {
   "id": "2026-12-25 15:31-RAY-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "RAY",
   "pair": "RAYUSDT",
   "basket": "swing",
@@ -4740,13 +4740,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 1.341
+  "last_px": 1.3534
  },
  {
   "id": "2026-12-25 20:03-VVV-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "swing",
@@ -4794,13 +4794,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 32.218
+  "last_px": 32.523
  },
  {
   "id": "2026-12-25 20:03-ZEC-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798232400000,
+  "checked_ms": 1798236000000,
   "symbol": "ZEC",
   "pair": "ZECUSDT",
   "basket": "early_alts",
@@ -4849,6 +4849,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 801.1
+  "last_px": 801.0
  }
 ]
