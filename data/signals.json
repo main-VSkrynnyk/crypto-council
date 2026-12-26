@@ -4994,7 +4994,7 @@
   "id": "2026-12-26 20:03-XMR-long",
   "report_id": "2026-12-26 20:03",
   "created_ms": 1798309682485,
-  "checked_ms": 1798309682485,
+  "checked_ms": 1798311600000,
   "symbol": "XMR",
   "pair": "HL:XMR",
   "basket": "futures",
@@ -5041,6 +5041,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 396.84
  }
 ]
