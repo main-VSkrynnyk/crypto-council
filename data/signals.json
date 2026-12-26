@@ -4862,7 +4862,7 @@
   "id": "2026-12-26 08:03-CC-long",
   "report_id": "2026-12-26 08:03",
   "created_ms": 1798265841821,
-  "checked_ms": 1798265841821,
+  "checked_ms": 1798268400000,
   "symbol": "CC",
   "pair": "HL:CC",
   "basket": "early_alts",
@@ -4912,6 +4912,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 0.090839
  }
 ]
