@@ -4329,7 +4329,7 @@
   "id": "2026-12-24 20:03-XRP-long",
   "report_id": "2026-12-24 20:03",
   "created_ms": 1798136864619,
-  "checked_ms": 1798398000000,
+  "checked_ms": 1798401600000,
   "symbol": "XRP",
   "pair": "XRPUSDT",
   "basket": "swing",
@@ -4389,7 +4389,7 @@
     "безубыток: стоп 0.769 → 0.79"
    ]
   ],
-  "last_px": 0.807,
+  "last_px": 0.8061,
   "entry_px": 0.79,
   "entry_ms": 1798142400000,
   "stop0": 0.769,
@@ -4589,7 +4589,7 @@
   "id": "2026-12-25 15:31-AAVE-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798398000000,
+  "checked_ms": 1798401600000,
   "symbol": "AAVE",
   "pair": "AAVEUSDT",
   "basket": "futures",
@@ -4649,7 +4649,7 @@
     "вход"
    ]
   ],
-  "last_px": 96.12,
+  "last_px": 95.83,
   "entry_px": 93.7,
   "entry_ms": 1798210800000,
   "stop0": 90.8,
@@ -4786,7 +4786,7 @@
   "id": "2026-12-25 20:03-VVV-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798398000000,
+  "checked_ms": 1798401600000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "swing",
@@ -4834,13 +4834,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 32.69
+  "last_px": 32.789
  },
  {
   "id": "2026-12-25 20:03-ZEC-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798398000000,
+  "checked_ms": 1798401600000,
   "symbol": "ZEC",
   "pair": "ZECUSDT",
   "basket": "early_alts",
@@ -4889,7 +4889,7 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 825.5
+  "last_px": 828.3
  },
  {
   "id": "2026-12-26 08:03-CC-long",
@@ -5083,7 +5083,7 @@
   "id": "2026-12-27 08:03-TAO-long",
   "report_id": "2026-12-27 08:03",
   "created_ms": 1798352265444,
-  "checked_ms": 1798398000000,
+  "checked_ms": 1798401600000,
   "symbol": "TAO",
   "pair": "TAOUSDT",
   "basket": "swing",
@@ -5137,13 +5137,13 @@
     "изменена: стоп 165.4 → 170.5; цели 187.4/199.8/211.3 → 197.2/205.4/218.9; вход 171.0–173.0 → 176.2–178.0"
    ]
   ],
-  "last_px": 184.5
+  "last_px": 186.9
  },
  {
   "id": "2026-12-27 15:00-UNI-long",
   "report_id": "2026-12-27 15:00",
   "created_ms": 1798377353562,
-  "checked_ms": 1798398000000,
+  "checked_ms": 1798401600000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5197,6 +5197,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 4.619
+  "last_px": 4.63
  }
 ]
