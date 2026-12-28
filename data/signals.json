@@ -4595,7 +4595,7 @@
   "id": "2026-12-25 15:31-AAVE-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798444800000,
+  "checked_ms": 1798448400000,
   "symbol": "AAVE",
   "pair": "AAVEUSDT",
   "basket": "futures",
@@ -4648,18 +4648,24 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "active",
+  "status": "stopped",
   "events": [
    [
     1798210800000,
     "вход"
+   ],
+   [
+    1798444800000,
+    "стоп"
    ]
   ],
   "last_px": 91.52,
   "entry_px": 93.7,
   "entry_ms": 1798210800000,
   "stop0": 90.8,
-  "exit_by_ms": 1799074800000
+  "exit_by_ms": 1799074800000,
+  "r": -1.0,
+  "closed_ms": 1798444800000
  },
  {
   "id": "2026-12-25 15:31-ETH-long",
@@ -5169,7 +5175,7 @@
   "id": "2026-12-27 15:00-UNI-long",
   "report_id": "2026-12-27 15:00",
   "created_ms": 1798377353562,
-  "checked_ms": 1798444800000,
+  "checked_ms": 1798448400000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5228,7 +5234,7 @@
     "вход"
    ]
   ],
-  "last_px": 4.396,
+  "last_px": 4.389,
   "entry_px": 4.525,
   "entry_ms": 1798412400000,
   "stop0": 4.38,
@@ -5238,7 +5244,7 @@
   "id": "2026-12-28 08:03-LINK-short",
   "report_id": "2026-12-28 08:03",
   "created_ms": 1798438611863,
-  "checked_ms": 1798444800000,
+  "checked_ms": 1798448400000,
   "symbol": "LINK",
   "pair": "LINKUSDT",
   "basket": "futures",
@@ -5289,6 +5295,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 7.475
+  "last_px": 7.459
  }
 ]
