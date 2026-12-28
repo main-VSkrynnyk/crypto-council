@@ -4595,7 +4595,7 @@
   "id": "2026-12-25 15:31-AAVE-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798441200000,
+  "checked_ms": 1798444800000,
   "symbol": "AAVE",
   "pair": "AAVEUSDT",
   "basket": "futures",
@@ -4655,7 +4655,7 @@
     "вход"
    ]
   ],
-  "last_px": 93.56,
+  "last_px": 91.52,
   "entry_px": 93.7,
   "entry_ms": 1798210800000,
   "stop0": 90.8,
@@ -5169,7 +5169,7 @@
   "id": "2026-12-27 15:00-UNI-long",
   "report_id": "2026-12-27 15:00",
   "created_ms": 1798377353562,
-  "checked_ms": 1798441200000,
+  "checked_ms": 1798444800000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5228,7 +5228,7 @@
     "вход"
    ]
   ],
-  "last_px": 4.499,
+  "last_px": 4.396,
   "entry_px": 4.525,
   "entry_ms": 1798412400000,
   "stop0": 4.38,
@@ -5238,7 +5238,7 @@
   "id": "2026-12-28 08:03-LINK-short",
   "report_id": "2026-12-28 08:03",
   "created_ms": 1798438611863,
-  "checked_ms": 1798438611863,
+  "checked_ms": 1798444800000,
   "symbol": "LINK",
   "pair": "LINKUSDT",
   "basket": "futures",
@@ -5288,6 +5288,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 7.475
  }
 ]
