@@ -4595,7 +4595,7 @@
   "id": "2026-12-25 15:31-AAVE-long",
   "report_id": "2026-12-25 15:31",
   "created_ms": 1798206623281,
-  "checked_ms": 1798437600000,
+  "checked_ms": 1798441200000,
   "symbol": "AAVE",
   "pair": "AAVEUSDT",
   "basket": "futures",
@@ -4625,7 +4625,7 @@
   "when": "Сейчас выставить buy-лимитки 93.4–94.0 (цена 96.78, нужен откат 2.9–3.5%), держать до 28 декабря 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 59,
+  "quality": 50,
   "setup": "trend_pullback",
   "confluence": [
    "HH+HL на 4h и 1d, BOS вверх 96.71 на объёме 1.42x",
@@ -4655,7 +4655,7 @@
     "вход"
    ]
   ],
-  "last_px": 94.02,
+  "last_px": 93.56,
   "entry_px": 93.7,
   "entry_ms": 1798210800000,
   "stop0": 90.8,
@@ -4792,7 +4792,7 @@
   "id": "2026-12-25 20:03-VVV-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798437600000,
+  "checked_ms": 1798441200000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "swing",
@@ -4838,15 +4838,22 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "pending",
-  "events": [],
-  "last_px": 32.899
+  "status": "cancelled",
+  "events": [
+   [
+    1798438611863,
+    "отменена советом"
+   ]
+  ],
+  "last_px": 33.258,
+  "closed_ms": 1798438611863,
+  "cancel_reason": "Фильтр BTC против новых лонгов альтов. Цена 33.25, до зоны 30.6–31.0 нужно падение 6.8–8.0%, а срок заявки истекает сегодня в 12:00."
  },
  {
   "id": "2026-12-25 20:03-ZEC-long",
   "report_id": "2026-12-25 20:03",
   "created_ms": 1798222664958,
-  "checked_ms": 1798437600000,
+  "checked_ms": 1798441200000,
   "symbol": "ZEC",
   "pair": "ZECUSDT",
   "basket": "early_alts",
@@ -4893,9 +4900,16 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "pending",
-  "events": [],
-  "last_px": 786.8
+  "status": "cancelled",
+  "events": [
+   [
+    1798438611863,
+    "отменена советом"
+   ]
+  ],
+  "last_px": 783.5,
+  "closed_ms": 1798438611863,
+  "cancel_reason": "Фильтр BTC против новых лонгов альтов. Цена 783.4, до зоны 743–752 ещё 4.0–5.2%, срок истекает сегодня в 12:00 и по плану не продлевается."
  },
  {
   "id": "2026-12-26 08:03-CC-long",
@@ -5089,7 +5103,7 @@
   "id": "2026-12-27 08:03-TAO-long",
   "report_id": "2026-12-27 08:03",
   "created_ms": 1798352265444,
-  "checked_ms": 1798437600000,
+  "checked_ms": 1798441200000,
   "symbol": "TAO",
   "pair": "TAOUSDT",
   "basket": "swing",
@@ -5136,20 +5150,26 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "pending",
+  "status": "cancelled",
   "events": [
    [
     1798377353562,
     "изменена: стоп 165.4 → 170.5; цели 187.4/199.8/211.3 → 197.2/205.4/218.9; вход 171.0–173.0 → 176.2–178.0"
+   ],
+   [
+    1798438611863,
+    "отменена советом"
    ]
   ],
-  "last_px": 178.7
+  "last_px": 178.9,
+  "closed_ms": 1798438611863,
+  "cancel_reason": "Сменился режим: BTC упал с 49 677 до 48 407, CHoCH вниз 48 688, фильтр закрыл новые лонги альтов. Цена 178.9 всего на 0.5% выше зоны, заявка может исполниться на падении рынка. OI TAO -11.2%."
  },
  {
   "id": "2026-12-27 15:00-UNI-long",
   "report_id": "2026-12-27 15:00",
   "created_ms": 1798377353562,
-  "checked_ms": 1798437600000,
+  "checked_ms": 1798441200000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5180,7 +5200,7 @@
   "when": "Держать выставленные buy-лимитки 4.50–4.55 (цена 4.58, нужен откат 0.7–1.7%) до 29 декабря 20:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 84,
+  "quality": 54,
   "setup": "breakout_retest",
   "confluence": [
    "Пробой 4.619 и CHoCH up 4h на объёме 2.4x, пробой удерживается",
@@ -5208,10 +5228,66 @@
     "вход"
    ]
   ],
-  "last_px": 4.515,
+  "last_px": 4.499,
   "entry_px": 4.525,
   "entry_ms": 1798412400000,
   "stop0": 4.38,
   "exit_by_ms": 1799276400000
+ },
+ {
+  "id": "2026-12-28 08:03-LINK-short",
+  "report_id": "2026-12-28 08:03",
+  "created_ms": 1798438611863,
+  "checked_ms": 1798438611863,
+  "symbol": "LINK",
+  "pair": "LINKUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   7.78,
+   7.84
+  ],
+  "stop": 8.0,
+  "targets": [
+   7.33,
+   7.11,
+   6.71
+  ],
+  "rr": 2.53,
+  "confidence": 60,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS",
+   "Nemotron",
+   "Qwen"
+  ],
+  "expires_ms": 1798697811863,
+  "valid_until_ms": 1798653600000,
+  "when": "Сейчас выставить sell-лимитки 7.78–7.84 (цена 7.607, нужен рост 2.3–3.1%), держать до 30 декабря 20:00. По рынку не шортить.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 86,
+  "setup": "trend_pullback",
+  "confluence": [
+   "BOS down на 4h (7.739), пробой вниз с удержанным ретестом",
+   "Зона входа: EMA20 4h 7.798, Фибо 0.5 = 7.81, верх FVG 7.731–7.843",
+   "Стоп над медвежьим OB 7.843–7.96 и VAH 7.941",
+   "Дневной тренд вниз, ADX 25.3 по -DI, слабее BTC на 8.5 п.п. за 7 дней",
+   "Funding +0.01%: шорт не переполнен"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
