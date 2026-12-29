@@ -5275,10 +5275,10 @@
   ],
   "expires_ms": 1798697811863,
   "valid_until_ms": 1798653600000,
-  "when": "Держать уже выставленные sell-лимитки 7.78–7.84 (цена 7.701, нужен рост 1.0–1.8%) до 30 декабря 20:00. По рынку не шортить, вторую заявку не ставить.",
+  "when": "Держать уже выставленные sell-лимитки 7.78–7.84 (цена 7.561, нужен рост 2.9–3.7%) до 30 декабря 20:00. Вторую заявку не ставить.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 65,
+  "quality": 63,
   "setup": "trend_pullback",
   "confluence": [
    "BOS down на 4h (7.739), пробой вниз с удержанным ретестом",
@@ -5353,8 +5353,128 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
+  "status": "cancelled",
+  "events": [
+   [
+    1798556893616,
+    "отменена советом"
+   ]
+  ],
+  "last_px": 0.17993,
+  "closed_ms": 1798556893616,
+  "cancel_reason": "Цена ушла от зоны: 0.1801 против 0.1670–0.1682, нужен откат 6.6–7.3% (около 5 ATR 4h). Максимум 0.1814 уже выше первых двух целей 0.176 и 0.1779, движение прошло без нас. Возврат в зону означал бы срыв пробоя 0.1741. Заявку снять."
+ },
+ {
+  "id": "2026-12-29 16:53-ZRO-short",
+  "report_id": "2026-12-29 16:53",
+  "created_ms": 1798556893616,
+  "checked_ms": 1798556893616,
+  "symbol": "ZRO",
+  "pair": "ZROUSDT",
+  "basket": "swing",
+  "action": "short",
+  "entry": [
+   0.576,
+   0.582
+  ],
+  "stop": 0.609,
+  "targets": [
+   0.509,
+   0.466,
+   0.4114
+  ],
+  "rr": 2.33,
+  "confidence": 60,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Gemma",
+   "Qwen",
+   "Nemotron",
+   "GPT-OSS"
+  ],
+  "expires_ms": 1799420893616,
+  "valid_until_ms": 1798740000000,
+  "when": "Сейчас выставить sell-лимитки 0.576–0.582 (цена 0.522, нужен отскок 10.3–11.5%) и держать до 31 декабря 20:00. По текущей цене не шортить.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 86,
+  "setup": "breakout_retest",
+  "confluence": [
+   "BOS вниз на 4h (0.540) и CHoCH вниз на 1d (0.601)",
+   "Пробой 0.533 на объёме 2.38x удерживается",
+   "EMA20 4h 0.574 и сопротивление 0.5875 (4 касания) вокруг зоны",
+   "ADX 1d 32.6 по -DI",
+   "Слабее BTC на 24.8 п.п. за 7 дней"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "Gemma",
+   "Qwen"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
   "status": "pending",
-  "events": [],
-  "last_px": 0.17993
+  "events": []
+ },
+ {
+  "id": "2026-12-29 16:53-ONDO-short",
+  "report_id": "2026-12-29 16:53",
+  "created_ms": 1798556893616,
+  "checked_ms": 1798556893616,
+  "symbol": "ONDO",
+  "pair": "ONDOUSDT",
+  "basket": "swing",
+  "action": "short",
+  "entry": [
+   0.1545,
+   0.156
+  ],
+  "stop": 0.1613,
+  "targets": [
+   0.1403,
+   0.1353,
+   0.126
+  ],
+  "rr": 2.47,
+  "confidence": 64,
+  "votes": [
+   "Claude",
+   "Gemini",
+   "Qwen",
+   "ChatGPT",
+   "Nemotron",
+   "GPT-OSS"
+  ],
+  "expires_ms": 1799420893616,
+  "valid_until_ms": 1798653600000,
+  "when": "Сейчас выставить sell-лимитки 0.1545–0.1560 (цена 0.1479, нужен рост 4.5–5.5%) и держать до 30 декабря 20:00. По рынку не шортить.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 83,
+  "setup": "trend_pullback",
+  "confluence": [
+   "Структура LH+LL на 1d и 4h",
+   "ADX 1d 45.7 и 4h 31.5, оба по -DI",
+   "Фибо 0.5 = 0.1562 у верхней границы зоны",
+   "POC 4h 0.1539 и FVG 0.1524–0.1536 на подходе к зоне",
+   "Слабее BTC на 28.1 п.п. за 30 дней"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "Gemini",
+   "Qwen"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
