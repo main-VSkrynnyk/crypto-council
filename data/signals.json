@@ -5254,7 +5254,7 @@
   "id": "2026-12-28 08:03-LINK-short",
   "report_id": "2026-12-28 08:03",
   "created_ms": 1798438611863,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "LINK",
   "pair": "LINKUSDT",
   "basket": "futures",
@@ -5305,7 +5305,7 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 7.517
+  "last_px": 7.457
  },
  {
   "id": "2026-12-29 08:03-JST-long",
@@ -5374,7 +5374,7 @@
   "id": "2026-12-29 16:53-ZRO-short",
   "report_id": "2026-12-29 16:53",
   "created_ms": 1798556893616,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "ZRO",
   "pair": "ZROUSDT",
   "basket": "swing",
@@ -5427,13 +5427,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.558
+  "last_px": 0.557
  },
  {
   "id": "2026-12-29 16:53-ONDO-short",
   "report_id": "2026-12-29 16:53",
   "created_ms": 1798556893616,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "swing",
@@ -5483,13 +5483,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1458
+  "last_px": 0.1444
  },
  {
   "id": "2026-12-30 16:02-ALGO-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -5542,13 +5542,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1193
+  "last_px": 0.1198
  },
  {
   "id": "2026-12-30 16:02-VVV-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "early_alts",
@@ -5599,13 +5599,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 36.228
+  "last_px": 35.153
  },
  {
   "id": "2026-12-30 16:02-NIGHT-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "NIGHT",
   "pair": "NIGHTUSDT",
   "basket": "swing",
@@ -5658,13 +5658,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.04277
+  "last_px": 0.04219
  },
  {
   "id": "2026-12-30 16:02-UNI-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798646400000,
+  "checked_ms": 1798650000000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
