@@ -5379,7 +5379,7 @@
   "id": "2026-12-29 16:53-ZRO-short",
   "report_id": "2026-12-29 16:53",
   "created_ms": 1798556893616,
-  "checked_ms": 1798664400000,
+  "checked_ms": 1798668000000,
   "symbol": "ZRO",
   "pair": "ZROUSDT",
   "basket": "swing",
@@ -5432,7 +5432,7 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.55
+  "last_px": 0.549
  },
  {
   "id": "2026-12-29 16:53-ONDO-short",
@@ -5499,7 +5499,7 @@
   "id": "2026-12-30 16:02-ALGO-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798664400000,
+  "checked_ms": 1798668000000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -5552,13 +5552,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1161
+  "last_px": 0.1164
  },
  {
   "id": "2026-12-30 16:02-VVV-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798664400000,
+  "checked_ms": 1798668000000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "early_alts",
@@ -5609,13 +5609,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 35.544
+  "last_px": 35.438
  },
  {
   "id": "2026-12-30 16:02-NIGHT-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798664400000,
+  "checked_ms": 1798668000000,
   "symbol": "NIGHT",
   "pair": "NIGHTUSDT",
   "basket": "swing",
@@ -5668,13 +5668,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.04211
+  "last_px": 0.04203
  },
  {
   "id": "2026-12-30 16:02-UNI-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798664400000,
+  "checked_ms": 1798668000000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5725,6 +5725,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 4.756
+  "last_px": 4.776
  }
 ]
