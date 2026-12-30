@@ -5547,7 +5547,7 @@
   "id": "2026-12-30 16:02-VVV-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798640415841,
+  "checked_ms": 1798642800000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "early_alts",
@@ -5597,7 +5597,8 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 36.365
  },
  {
   "id": "2026-12-30 16:02-NIGHT-long",
