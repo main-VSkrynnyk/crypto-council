@@ -5506,7 +5506,7 @@
   "id": "2026-12-30 16:02-ALGO-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798696800000,
+  "checked_ms": 1798700400000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -5559,13 +5559,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1213
+  "last_px": 0.1187
  },
  {
   "id": "2026-12-30 16:02-VVV-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798696800000,
+  "checked_ms": 1798700400000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "early_alts",
@@ -5616,13 +5616,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 36.413
+  "last_px": 36.549
  },
  {
   "id": "2026-12-30 16:02-NIGHT-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798696800000,
+  "checked_ms": 1798700400000,
   "symbol": "NIGHT",
   "pair": "NIGHTUSDT",
   "basket": "swing",
@@ -5675,13 +5675,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.04391
+  "last_px": 0.04414
  },
  {
   "id": "2026-12-30 16:02-UNI-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798696800000,
+  "checked_ms": 1798700400000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5741,6 +5741,6 @@
     "изменена: стоп 4.42 → 4.54; вход 4.58–4.62 → 4.69–4.72"
    ]
   ],
-  "last_px": 4.976
+  "last_px": 4.982
  }
 ]
