@@ -5506,7 +5506,7 @@
   "id": "2026-12-30 16:02-ALGO-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798783200000,
+  "checked_ms": 1798786800000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -5537,7 +5537,7 @@
   "when": "Держать уже выставленные buy-лимитки 0.1100–0.1108 (цена 0.1143, нужен откат 3,1–3,8%) до 2 января 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 72,
+  "quality": 71,
   "setup": "trend_pullback",
   "confluence": [
    "Тренд вверх на 4h и 1d, ADX 30,9 и 26,1 (+DI)",
@@ -5564,7 +5564,7 @@
     "вход"
    ]
   ],
-  "last_px": 0.1115,
+  "last_px": 0.1118,
   "entry_px": 0.1104,
   "entry_ms": 1798732800000,
   "stop0": 0.1051,
@@ -5574,7 +5574,7 @@
   "id": "2026-12-30 16:02-VVV-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798783200000,
+  "checked_ms": 1798786800000,
   "symbol": "VVV",
   "pair": "HL:VVV",
   "basket": "early_alts",
@@ -5604,7 +5604,7 @@
   "when": "Держать уже выставленные buy-лимитки 34.2–34.6 (цена 36.01, нужен откат 3,9–5,0%) до 2 января 12:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 59,
+  "quality": 72,
   "setup": "trend_pullback",
   "confluence": [
    "Тренд вверх на 4h и 1d, HH+HL, ADX 34,4 и 33,9 (+DI)",
@@ -5630,7 +5630,7 @@
     "вход"
    ]
   ],
-  "last_px": 35.273,
+  "last_px": 35.34,
   "entry_px": 34.400000000000006,
   "entry_ms": 1798729200000,
   "stop0": 32.6,
@@ -5640,7 +5640,7 @@
   "id": "2026-12-30 16:02-NIGHT-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798783200000,
+  "checked_ms": 1798786800000,
   "symbol": "NIGHT",
   "pair": "NIGHTUSDT",
   "basket": "swing",
@@ -5649,7 +5649,7 @@
    0.0402,
    0.0406
   ],
-  "stop": 0.0384,
+  "stop": 0.0404,
   "targets": [
    0.04503,
    0.04846,
@@ -5696,9 +5696,13 @@
    [
     1798732800000,
     "вход"
+   ],
+   [
+    1798783200000,
+    "безубыток: стоп 0.0384 → 0.0404"
    ]
   ],
-  "last_px": 0.04123,
+  "last_px": 0.04257,
   "entry_px": 0.0404,
   "entry_ms": 1798732800000,
   "stop0": 0.0384,
@@ -5708,7 +5712,7 @@
   "id": "2026-12-30 16:02-UNI-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798783200000,
+  "checked_ms": 1798786800000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5768,13 +5772,13 @@
     "изменена: стоп 4.42 → 4.54; вход 4.58–4.62 → 4.69–4.72"
    ]
   ],
-  "last_px": 4.799
+  "last_px": 4.809
  },
  {
   "id": "2026-12-31 19:17-STRK-long",
   "report_id": "2026-12-31 19:17",
   "created_ms": 1798737861671,
-  "checked_ms": 1798783200000,
+  "checked_ms": 1798786800000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "swing",
@@ -5801,10 +5805,10 @@
   ],
   "expires_ms": 1799601861671,
   "valid_until_ms": 1798992000000,
-  "when": "Держать уже выставленные buy-лимитки 0.0682–0.0700 (цена 0.0775, нужен откат 9,6–12%) до 3 января 18:00. По рынку не покупать.",
+  "when": "Держать уже выставленные buy-лимитки 0.0682–0.0700 (цена 0.0764, нужен откат 8,4–10,7%) до 3 января 18:00. По рынку не покупать.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 80,
+  "quality": 84,
   "setup": "trend_pullback",
   "confluence": [
    "Дневной BOS up 0.06841 и поддержка 0.06816 (3 касания)",
@@ -5829,6 +5833,122 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.07869
+  "last_px": 0.07638
+ },
+ {
+  "id": "2027-01-01 08:03-HBAR-short",
+  "report_id": "2027-01-01 08:03",
+  "created_ms": 1798784032717,
+  "checked_ms": 1798784032717,
+  "symbol": "HBAR",
+  "pair": "HBARUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   0.044,
+   0.0442
+  ],
+  "stop": 0.0454,
+  "targets": [
+   0.04117,
+   0.03958,
+   0.03915
+  ],
+  "rr": 2.25,
+  "confidence": 62,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Nemotron",
+   "Gemma",
+   "GPT-OSS",
+   "Gemini",
+   "Qwen"
+  ],
+  "expires_ms": 1799043232717,
+  "valid_until_ms": 1798912800000,
+  "when": "Сейчас выставить sell-лимитки 0.0440–0.0442 (цена 0.0432, нужен отскок 1,9–2,3%), держать до 2 января 20:00. По рынку не шортить.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 86,
+  "setup": "breakout_retest",
+  "confluence": [
+   "1d BOS down 0.04378, структура LH+LL",
+   "4ч CHoCH down 0.04391, пробой 0.04345 удерживается",
+   "Сопротивление 0.04403 (8 касаний) внутри FVG 0.0438–0.04495",
+   "ADX 1d 31.8 по -DI, EMA20 4ч 0.04455 сверху",
+   "−9.4% к BTC за 7 дней"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Nemotron",
+   "Gemma",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
+ },
+ {
+  "id": "2027-01-01 08:03-ONDO-short",
+  "report_id": "2027-01-01 08:03",
+  "created_ms": 1798784032717,
+  "checked_ms": 1798784032717,
+  "symbol": "ONDO",
+  "pair": "ONDOUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   0.1466,
+   0.15
+  ],
+  "stop": 0.1556,
+  "targets": [
+   0.1305,
+   0.1198,
+   0.1062
+  ],
+  "rr": 2.44,
+  "confidence": 60,
+  "votes": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS",
+   "Nemotron",
+   "Qwen"
+  ],
+  "expires_ms": 1799043232717,
+  "valid_until_ms": 1798992000000,
+  "when": "Сейчас выставить sell-лимитки 0.1466–0.1500 (цена 0.1372, нужен отскок 6,9–9,3%), держать до 3 января 18:00. По рынку не шортить.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 78,
+  "setup": "smc_bos",
+  "confluence": [
+   "1d BOS down 0.1403, структура LH+LL",
+   "Медвежий OB 4ч 0.1466–0.1522",
+   "Фибо 0.382–0.5 отскока: 0.1455–0.1502",
+   "ADX 1d 48.6 и 4ч 30.7 по -DI",
+   "−32.9% к BTC за 30 дней"
+  ],
+  "votes_against": [
+   "Gemma"
+  ],
+  "votes_authors": [
+   "Claude",
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
