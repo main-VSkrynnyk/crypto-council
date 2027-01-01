@@ -5506,7 +5506,7 @@
   "id": "2026-12-30 16:02-ALGO-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -5564,7 +5564,7 @@
     "вход"
    ]
   ],
-  "last_px": 0.11,
+  "last_px": 0.1095,
   "entry_px": 0.1104,
   "entry_ms": 1798732800000,
   "stop0": 0.1051,
@@ -5654,7 +5654,7 @@
   "id": "2026-12-30 16:02-NIGHT-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "NIGHT",
   "pair": "NIGHTUSDT",
   "basket": "swing",
@@ -5716,7 +5716,7 @@
     "безубыток: стоп 0.0384 → 0.0404"
    ]
   ],
-  "last_px": 0.04198,
+  "last_px": 0.04141,
   "entry_px": 0.0404,
   "entry_ms": 1798732800000,
   "stop0": 0.0384,
@@ -5726,7 +5726,7 @@
   "id": "2026-12-30 16:02-UNI-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5790,7 +5790,7 @@
     "вход"
    ]
   ],
-  "last_px": 4.71,
+  "last_px": 4.666,
   "entry_px": 4.705,
   "entry_ms": 1798837200000,
   "stop0": 4.54,
@@ -5800,7 +5800,7 @@
   "id": "2026-12-31 19:17-STRK-long",
   "report_id": "2026-12-31 19:17",
   "created_ms": 1798737861671,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "STRK",
   "pair": "STRKUSDT",
   "basket": "swing",
@@ -5855,13 +5855,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.07732
+  "last_px": 0.07552
  },
  {
   "id": "2027-01-01 08:03-HBAR-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "HBAR",
   "pair": "HBARUSDT",
   "basket": "futures",
@@ -5923,7 +5923,7 @@
     "безубыток: стоп 0.0454 → 0.0441"
    ]
   ],
-  "last_px": 0.04271,
+  "last_px": 0.04259,
   "entry_px": 0.0441,
   "entry_ms": 1798801200000,
   "stop0": 0.0454,
@@ -5933,7 +5933,7 @@
   "id": "2027-01-01 08:03-ONDO-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "futures",
@@ -5986,13 +5986,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1373
+  "last_px": 0.136
  },
  {
   "id": "2027-01-01 16:51-PUMP-long",
   "report_id": "2027-01-01 16:51",
   "created_ms": 1798815482383,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "PUMP",
   "pair": "PUMPUSDT",
   "basket": "futures",
@@ -6045,13 +6045,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.003684
+  "last_px": 0.003581
  },
  {
   "id": "2027-01-01 20:03-HYPE-long",
   "report_id": "2027-01-01 20:03",
   "created_ms": 1798827234838,
-  "checked_ms": 1798840800000,
+  "checked_ms": 1798844400000,
   "symbol": "HYPE",
   "pair": "HYPEUSDT",
   "basket": "swing",
@@ -6102,6 +6102,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 72.09
+  "last_px": 71.28
  }
 ]
