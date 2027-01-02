@@ -6160,7 +6160,7 @@
   "id": "2027-01-02 00:44-BTC-short",
   "report_id": "2027-01-02 00:44",
   "created_ms": 1798844050120,
-  "checked_ms": 1798898400000,
+  "checked_ms": 1798902000000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -6208,13 +6208,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 46993.05
+  "last_px": 46713.47
  },
  {
   "id": "2027-01-02 08:03-TAO-short",
   "report_id": "2027-01-02 08:03",
   "created_ms": 1798870753477,
-  "checked_ms": 1798898400000,
+  "checked_ms": 1798902000000,
   "symbol": "TAO",
   "pair": "TAOUSDT",
   "basket": "futures",
@@ -6264,13 +6264,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 144.4
+  "last_px": 143.8
  },
  {
   "id": "2027-01-02 15:29-ONDO-short",
   "report_id": "2027-01-02 15:29",
   "created_ms": 1798897208751,
-  "checked_ms": 1798897208751,
+  "checked_ms": 1798902000000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "swing",
@@ -6323,6 +6323,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 0.1271
  }
 ]
