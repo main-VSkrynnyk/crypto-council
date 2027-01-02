@@ -5886,7 +5886,7 @@
   "id": "2027-01-01 08:03-HBAR-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798873200000,
+  "checked_ms": 1798876800000,
   "symbol": "HBAR",
   "pair": "HBARUSDT",
   "basket": "futures",
@@ -5937,7 +5937,7 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "active",
+  "status": "tp",
   "events": [
    [
     1798801200000,
@@ -5946,13 +5946,19 @@
    [
     1798837200000,
     "безубыток: стоп 0.0454 → 0.0441"
+   ],
+   [
+    1798873200000,
+    "цель 1"
    ]
   ],
   "last_px": 0.04127,
   "entry_px": 0.0441,
   "entry_ms": 1798801200000,
   "stop0": 0.0454,
-  "exit_by_ms": 1799665200000
+  "exit_by_ms": 1799665200000,
+  "r": 2.25,
+  "closed_ms": 1798873200000
  },
  {
   "id": "2027-01-01 08:03-ONDO-short",
@@ -6154,7 +6160,7 @@
   "id": "2027-01-02 00:44-BTC-short",
   "report_id": "2027-01-02 00:44",
   "created_ms": 1798844050120,
-  "checked_ms": 1798873200000,
+  "checked_ms": 1798876800000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -6202,13 +6208,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 46847.73
+  "last_px": 46960.04
  },
  {
   "id": "2027-01-02 08:03-TAO-short",
   "report_id": "2027-01-02 08:03",
   "created_ms": 1798870753477,
-  "checked_ms": 1798870753477,
+  "checked_ms": 1798876800000,
   "symbol": "TAO",
   "pair": "TAOUSDT",
   "basket": "futures",
@@ -6257,6 +6263,7 @@
   "hold_h": 240,
   "hold_text": "10 дн",
   "status": "pending",
-  "events": []
+  "events": [],
+  "last_px": 146.9
  }
 ]
