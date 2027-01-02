@@ -5886,7 +5886,7 @@
   "id": "2027-01-01 08:03-HBAR-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798866000000,
+  "checked_ms": 1798869600000,
   "symbol": "HBAR",
   "pair": "HBARUSDT",
   "basket": "futures",
@@ -5948,7 +5948,7 @@
     "безубыток: стоп 0.0454 → 0.0441"
    ]
   ],
-  "last_px": 0.04147,
+  "last_px": 0.04148,
   "entry_px": 0.0441,
   "entry_ms": 1798801200000,
   "stop0": 0.0454,
@@ -5958,7 +5958,7 @@
   "id": "2027-01-01 08:03-ONDO-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798866000000,
+  "checked_ms": 1798869600000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "futures",
@@ -6011,7 +6011,7 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1321
+  "last_px": 0.1315
  },
  {
   "id": "2027-01-01 16:51-PUMP-long",
@@ -6147,7 +6147,7 @@
   "id": "2027-01-02 00:44-BTC-short",
   "report_id": "2027-01-02 00:44",
   "created_ms": 1798844050120,
-  "checked_ms": 1798866000000,
+  "checked_ms": 1798869600000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -6195,6 +6195,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 47151.94
+  "last_px": 47047.09
  }
 ]
