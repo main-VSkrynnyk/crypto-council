@@ -5886,7 +5886,7 @@
   "id": "2027-01-01 08:03-HBAR-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798869600000,
+  "checked_ms": 1798873200000,
   "symbol": "HBAR",
   "pair": "HBARUSDT",
   "basket": "futures",
@@ -5948,7 +5948,7 @@
     "безубыток: стоп 0.0454 → 0.0441"
    ]
   ],
-  "last_px": 0.04148,
+  "last_px": 0.04127,
   "entry_px": 0.0441,
   "entry_ms": 1798801200000,
   "stop0": 0.0454,
@@ -5958,7 +5958,7 @@
   "id": "2027-01-01 08:03-ONDO-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798869600000,
+  "checked_ms": 1798873200000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "futures",
@@ -6009,9 +6009,16 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "pending",
-  "events": [],
-  "last_px": 0.1315
+  "status": "cancelled",
+  "events": [
+   [
+    1798870753476,
+    "отменена советом"
+   ]
+  ],
+  "last_px": 0.1293,
+  "closed_ms": 1798870753476,
+  "cancel_reason": "Цена ушла от зоны: 0.1293 против входа 0.1466–0.1500, нужен отскок 13,4–16,0% до 3 января 18:00. Первая цель 0.1305 пройдена без нашего входа, дневной RSI 22,5. Заявку снять."
  },
  {
   "id": "2027-01-01 16:51-PUMP-long",
@@ -6147,7 +6154,7 @@
   "id": "2027-01-02 00:44-BTC-short",
   "report_id": "2027-01-02 00:44",
   "created_ms": 1798844050120,
-  "checked_ms": 1798869600000,
+  "checked_ms": 1798873200000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -6173,10 +6180,10 @@
   ],
   "expires_ms": 1799103250120,
   "valid_until_ms": 1799085600000,
-  "when": "Сейчас выставить sell-лимитки 48 500–48 850 (цена 47 439, нужен отскок 2,2–3,0%), держать до 4 января 20:00. По рынку не шортить.",
+  "when": "Держать уже выставленные sell-лимитки 48 500–48 850 (цена 46 850, нужен отскок 3,5–4,3%) до 4 января 20:00. Вторую заявку не ставить, по рынку не шортить.",
   "entry_mode": "limit",
   "trade_type": "swing",
-  "quality": 78,
+  "quality": 84,
   "setup": "trend_pullback",
   "confluence": [
    "Дневной тренд down: цена ниже EMA50 54 075 и EMA200 66 125",
@@ -6195,6 +6202,61 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 47047.09
+  "last_px": 46847.73
+ },
+ {
+  "id": "2027-01-02 08:03-TAO-short",
+  "report_id": "2027-01-02 08:03",
+  "created_ms": 1798870753477,
+  "checked_ms": 1798870753477,
+  "symbol": "TAO",
+  "pair": "TAOUSDT",
+  "basket": "futures",
+  "action": "short",
+  "entry": [
+   156.5,
+   158.5
+  ],
+  "stop": 164.6,
+  "targets": [
+   143.0,
+   140.6,
+   132.2
+  ],
+  "rr": 2.04,
+  "confidence": 62,
+  "votes": [
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS",
+   "Claude",
+   "Nemotron",
+   "Gemma"
+  ],
+  "expires_ms": 1799129953477,
+  "valid_until_ms": 1799085600000,
+  "when": "Сейчас выставить sell-лимитки 156.5–158.5 (цена 146.8, нужен отскок 6,6–8,0%), держать до 4 января 20:00. По рынку не шортить.",
+  "entry_mode": "limit",
+  "trade_type": "swing",
+  "quality": 80,
+  "setup": "trend_pullback",
+  "confluence": [
+   "Сопротивление 156.6 (5 касаний), POC 158.1 и Фибо 0.382 на 158.1",
+   "Верх медвежьего OB 153.0–156.2 и EMA20 4ч 156.3 рядом с зоной",
+   "ADX 4ч 31,8 и 1д 25,4, оба с -DI; тренд вниз на обоих ТФ",
+   "CHoCH вниз на 4ч (150.1) и 1д (157.7), пробой 150.1 с ретестом",
+   "Слабее BTC на 9,8 п.п. за 7 дней"
+  ],
+  "votes_against": [],
+  "votes_authors": [
+   "ChatGPT",
+   "Gemini",
+   "GPT-OSS"
+  ],
+  "filter_bypass": null,
+  "hold_h": 240,
+  "hold_text": "10 дн",
+  "status": "pending",
+  "events": []
  }
 ]
