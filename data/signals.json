@@ -5506,7 +5506,7 @@
   "id": "2026-12-30 16:02-ALGO-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798848000000,
+  "checked_ms": 1798855200000,
   "symbol": "ALGO",
   "pair": "ALGOUSDT",
   "basket": "swing",
@@ -5557,18 +5557,24 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "active",
+  "status": "stopped",
   "events": [
    [
     1798732800000,
     "вход"
+   ],
+   [
+    1798848000000,
+    "стоп"
    ]
   ],
   "last_px": 0.1062,
   "entry_px": 0.1104,
   "entry_ms": 1798732800000,
   "stop0": 0.1051,
-  "exit_by_ms": 1799596800000
+  "exit_by_ms": 1799596800000,
+  "r": -1.0,
+  "closed_ms": 1798848000000
  },
  {
   "id": "2026-12-30 16:02-VVV-long",
@@ -5654,7 +5660,7 @@
   "id": "2026-12-30 16:02-NIGHT-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798848000000,
+  "checked_ms": 1798855200000,
   "symbol": "NIGHT",
   "pair": "NIGHTUSDT",
   "basket": "swing",
@@ -5705,7 +5711,7 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "active",
+  "status": "stopped",
   "events": [
    [
     1798732800000,
@@ -5714,19 +5720,25 @@
    [
     1798783200000,
     "безубыток: стоп 0.0384 → 0.0404"
+   ],
+   [
+    1798848000000,
+    "стоп"
    ]
   ],
   "last_px": 0.04097,
   "entry_px": 0.0404,
   "entry_ms": 1798732800000,
   "stop0": 0.0384,
-  "exit_by_ms": 1799596800000
+  "exit_by_ms": 1799596800000,
+  "r": 0.0,
+  "closed_ms": 1798848000000
  },
  {
   "id": "2026-12-30 16:02-UNI-long",
   "report_id": "2026-12-30 16:02",
   "created_ms": 1798640415841,
-  "checked_ms": 1798848000000,
+  "checked_ms": 1798855200000,
   "symbol": "UNI",
   "pair": "UNIUSDT",
   "basket": "swing",
@@ -5775,7 +5787,7 @@
   "filter_bypass": null,
   "hold_h": 240,
   "hold_text": "10 дн",
-  "status": "active",
+  "status": "stopped",
   "events": [
    [
     1798674341950,
@@ -5788,13 +5800,19 @@
    [
     1798837200000,
     "вход"
+   ],
+   [
+    1798848000000,
+    "стоп"
    ]
   ],
   "last_px": 4.637,
   "entry_px": 4.705,
   "entry_ms": 1798837200000,
   "stop0": 4.54,
-  "exit_by_ms": 1799701200000
+  "exit_by_ms": 1799701200000,
+  "r": -1.0,
+  "closed_ms": 1798848000000
  },
  {
   "id": "2026-12-31 19:17-STRK-long",
@@ -5868,7 +5886,7 @@
   "id": "2027-01-01 08:03-HBAR-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798848000000,
+  "checked_ms": 1798855200000,
   "symbol": "HBAR",
   "pair": "HBARUSDT",
   "basket": "futures",
@@ -5930,7 +5948,7 @@
     "безубыток: стоп 0.0454 → 0.0441"
    ]
   ],
-  "last_px": 0.04212,
+  "last_px": 0.04167,
   "entry_px": 0.0441,
   "entry_ms": 1798801200000,
   "stop0": 0.0454,
@@ -5940,7 +5958,7 @@
   "id": "2027-01-01 08:03-ONDO-short",
   "report_id": "2027-01-01 08:03",
   "created_ms": 1798784032717,
-  "checked_ms": 1798848000000,
+  "checked_ms": 1798855200000,
   "symbol": "ONDO",
   "pair": "ONDOUSDT",
   "basket": "futures",
@@ -5993,7 +6011,7 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 0.1337
+  "last_px": 0.1329
  },
  {
   "id": "2027-01-01 16:51-PUMP-long",
@@ -6129,7 +6147,7 @@
   "id": "2027-01-02 00:44-BTC-short",
   "report_id": "2027-01-02 00:44",
   "created_ms": 1798844050120,
-  "checked_ms": 1798848000000,
+  "checked_ms": 1798855200000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -6177,6 +6195,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 47251.69
+  "last_px": 46956.99
  }
 ]
