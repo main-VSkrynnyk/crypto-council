@@ -6160,7 +6160,7 @@
   "id": "2027-01-02 00:44-BTC-short",
   "report_id": "2027-01-02 00:44",
   "created_ms": 1798844050120,
-  "checked_ms": 1798880400000,
+  "checked_ms": 1798884000000,
   "symbol": "BTC",
   "pair": "BTCUSDT",
   "basket": "futures",
@@ -6208,13 +6208,13 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 46899.51
+  "last_px": 47016.47
  },
  {
   "id": "2027-01-02 08:03-TAO-short",
   "report_id": "2027-01-02 08:03",
   "created_ms": 1798870753477,
-  "checked_ms": 1798880400000,
+  "checked_ms": 1798884000000,
   "symbol": "TAO",
   "pair": "TAOUSDT",
   "basket": "futures",
@@ -6264,6 +6264,6 @@
   "hold_text": "10 дн",
   "status": "pending",
   "events": [],
-  "last_px": 144.5
+  "last_px": 145.7
  }
 ]
